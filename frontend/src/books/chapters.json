@@ -1,0 +1,906 @@
+[
+  {
+    "id": "ATLA-B01-E01",
+    "book": "Water",
+    "title": "The Boy in the Iceberg",
+    "airdate": "2005-02-21",
+    "source": "https://www.tvmaze.com/episodes/51716/avatar-the-last-airbender-1x01-book-one-water-chapter-one-the-boy-in-the-iceberg",
+    "summary": "Katara and Sokka crack open an iceberg. The boy inside has missed a century of war."
+  },
+  {
+    "id": "ATLA-B01-E02",
+    "book": "Water",
+    "title": "The Avatar Returns",
+    "airdate": "2005-02-21",
+    "source": "https://www.tvmaze.com/episodes/51717/avatar-the-last-airbender-1x02-book-one-water-chapter-two-the-avatar-returns",
+    "summary": "Zuko arrives at the South Pole, and Aang must decide how to protect his new friends."
+  },
+  {
+    "id": "ATLA-B01-E03",
+    "book": "Water",
+    "title": "The Southern Air Temple",
+    "airdate": "2005-02-25",
+    "source": "https://www.tvmaze.com/episodes/51718/avatar-the-last-airbender-1x03-book-one-water-chapter-three-the-southern-air-temple",
+    "summary": "A homecoming at the temple brings Aang face to face with what happened to the Air Nomads."
+  },
+  {
+    "id": "ATLA-B01-E04",
+    "book": "Water",
+    "title": "The Warriors of Kyoshi",
+    "airdate": "2005-03-04",
+    "source": "https://www.tvmaze.com/episodes/51719/avatar-the-last-airbender-1x04-book-one-water-chapter-four-the-warriors-of-kyoshi",
+    "summary": "Sokka’s pride takes a beating when he meets the warriors who guard Kyoshi Island."
+  },
+  {
+    "id": "ATLA-B01-E05",
+    "book": "Water",
+    "title": "The King of Omashu",
+    "airdate": "2005-03-18",
+    "source": "https://www.tvmaze.com/episodes/51720/avatar-the-last-airbender-1x05-book-one-water-chapter-five-the-king-of-omashu",
+    "summary": "An eccentric king puts Aang through a series of tests in a city he once knew well."
+  },
+  {
+    "id": "ATLA-B01-E06",
+    "book": "Water",
+    "title": "Imprisoned",
+    "airdate": "2005-03-25",
+    "source": "https://www.tvmaze.com/episodes/51721/avatar-the-last-airbender-1x06-book-one-water-chapter-six-imprisoned",
+    "summary": "A young earthbender’s arrest sends Katara aboard a prison rig far from solid ground."
+  },
+  {
+    "id": "ATLA-B01-E07",
+    "book": "Water",
+    "title": "The Spirit World (Winter Solstice, Part 1)",
+    "airdate": "2005-04-08",
+    "source": "https://www.tvmaze.com/episodes/51722/avatar-the-last-airbender-1x07-book-one-water-chapter-seven-the-spirit-world-winter-solstice-part-1",
+    "summary": "A village under attack needs an Avatar who can cross into the world of spirits."
+  },
+  {
+    "id": "ATLA-B01-E08",
+    "book": "Water",
+    "title": "Avatar Roku (Winter Solstice, Part 2)",
+    "airdate": "2005-04-15",
+    "source": "https://www.tvmaze.com/episodes/51723/avatar-the-last-airbender-1x08-book-one-water-chapter-eight-avatar-roku-winter-solstice-part-2",
+    "summary": "Aang races the setting sun to reach Roku’s sanctuary inside the Fire Nation."
+  },
+  {
+    "id": "ATLA-B01-E09",
+    "book": "Water",
+    "title": "The Waterbending Scroll",
+    "airdate": "2005-04-29",
+    "source": "https://www.tvmaze.com/episodes/51724/avatar-the-last-airbender-1x09-book-one-water-chapter-nine-the-waterbending-scroll",
+    "summary": "A stolen scroll offers Katara a shortcut in her training and puts pirates on the group’s trail."
+  },
+  {
+    "id": "ATLA-B01-E10",
+    "book": "Water",
+    "title": "Jet",
+    "airdate": "2005-05-06",
+    "source": "https://www.tvmaze.com/episodes/51725/avatar-the-last-airbender-1x10-book-one-water-chapter-ten-jet",
+    "summary": "A charismatic resistance leader wins Katara’s trust, but Sokka questions the cost of his plan."
+  },
+  {
+    "id": "ATLA-B01-E11",
+    "book": "Water",
+    "title": "The Great Divide",
+    "airdate": "2005-05-20",
+    "source": "https://www.tvmaze.com/episodes/51726/avatar-the-last-airbender-1x11-book-one-water-chapter-eleven-the-great-divide",
+    "summary": "Two feuding clans need safe passage through a canyon. Aang has to keep them moving together."
+  },
+  {
+    "id": "ATLA-B01-E12",
+    "book": "Water",
+    "title": "The Storm",
+    "airdate": "2005-06-03",
+    "source": "https://www.tvmaze.com/episodes/51727/avatar-the-last-airbender-1x12-book-one-water-chapter-twelve-the-storm",
+    "summary": "A storm at sea brings back memories of the choices that drove Aang and Zuko from home."
+  },
+  {
+    "id": "ATLA-B01-E13",
+    "book": "Water",
+    "title": "The Blue Spirit",
+    "airdate": "2005-06-17",
+    "source": "https://www.tvmaze.com/episodes/51728/avatar-the-last-airbender-1x13-book-one-water-chapter-thirteen-the-blue-spirit",
+    "summary": "Captured while seeking medicine, Aang finds an unlikely ally behind a blue mask."
+  },
+  {
+    "id": "ATLA-B01-E14",
+    "book": "Water",
+    "title": "The Fortuneteller",
+    "airdate": "2005-09-23",
+    "source": "https://www.tvmaze.com/episodes/51729/avatar-the-last-airbender-1x14-book-one-water-chapter-fourteen-the-fortuneteller",
+    "summary": "A village trusts a prediction of safety even as the volcano above it stirs."
+  },
+  {
+    "id": "ATLA-B01-E15",
+    "book": "Water",
+    "title": "Bato of the Water Tribe",
+    "airdate": "2005-10-07",
+    "source": "https://www.tvmaze.com/episodes/51730/avatar-the-last-airbender-1x15-book-one-water-chapter-fifteen-bato-of-the-water-tribe",
+    "summary": "A message from home leaves Aang afraid that his friends will choose their father over him."
+  },
+  {
+    "id": "ATLA-B01-E16",
+    "book": "Water",
+    "title": "The Deserter",
+    "airdate": "2005-10-21",
+    "source": "https://www.tvmaze.com/episodes/51731/avatar-the-last-airbender-1x16-book-one-water-chapter-sixteen-the-deserter",
+    "summary": "An impatient Aang persuades a reluctant teacher to show him the power of fire."
+  },
+  {
+    "id": "ATLA-B01-E17",
+    "book": "Water",
+    "title": "The Northern Air Temple",
+    "airdate": "2005-11-04",
+    "source": "https://www.tvmaze.com/episodes/51732/avatar-the-last-airbender-1x17-book-one-water-chapter-seventeen-the-northern-air-temple",
+    "summary": "Rumors of flying people lead Aang to a temple transformed by a family of inventors."
+  },
+  {
+    "id": "ATLA-B01-E18",
+    "book": "Water",
+    "title": "The Waterbending Master",
+    "airdate": "2005-11-18",
+    "source": "https://www.tvmaze.com/episodes/51733/avatar-the-last-airbender-1x18-book-one-water-chapter-eighteen-the-waterbending-master",
+    "summary": "At the North Pole, Katara challenges a rule that keeps her out of combat training."
+  },
+  {
+    "id": "ATLA-B01-E19",
+    "book": "Water",
+    "title": "The Siege of the North, Part 1",
+    "airdate": "2005-12-02",
+    "source": "https://www.tvmaze.com/episodes/51734/avatar-the-last-airbender-1x19-book-one-water-chapter-nineteen-the-siege-of-the-north-part-1",
+    "summary": "As Zhao’s fleet closes in, Aang seeks answers beyond the walls of the ice city."
+  },
+  {
+    "id": "ATLA-B01-E20",
+    "book": "Water",
+    "title": "The Siege of the North, Part 2",
+    "airdate": "2005-12-02",
+    "source": "https://www.tvmaze.com/episodes/51735/avatar-the-last-airbender-1x20-book-one-water-chapter-twenty-the-siege-of-the-north-part-2",
+    "summary": "The fate of the moon hangs on a choice that only Yue can make."
+  },
+  {
+    "id": "ATLA-B02-E01",
+    "book": "Earth",
+    "title": "The Avatar State",
+    "airdate": "2006-03-17",
+    "source": "https://www.tvmaze.com/episodes/51736/avatar-the-last-airbender-2x01-book-two-earth-chapter-one-the-avatar-state",
+    "summary": "A general wants to turn Aang’s most frightening power into a shortcut to victory."
+  },
+  {
+    "id": "ATLA-B02-E02",
+    "book": "Earth",
+    "title": "The Cave of Two Lovers",
+    "airdate": "2006-03-24",
+    "source": "https://www.tvmaze.com/episodes/51737/avatar-the-last-airbender-2x02-book-two-earth-chapter-two-the-cave-of-two-lovers",
+    "summary": "Traveling musicians lead the friends beneath a mountain where love once carved a secret route."
+  },
+  {
+    "id": "ATLA-B02-E03",
+    "book": "Earth",
+    "title": "Return to Omashu",
+    "airdate": "2006-04-07",
+    "source": "https://www.tvmaze.com/episodes/51738/avatar-the-last-airbender-2x03-book-two-earth-chapter-three-return-to-omashu",
+    "summary": "Aang searches occupied Omashu for Bumi while a missing child complicates the evacuation."
+  },
+  {
+    "id": "ATLA-B02-E04",
+    "book": "Earth",
+    "title": "The Swamp",
+    "airdate": "2006-04-14",
+    "source": "https://www.tvmaze.com/episodes/51739/avatar-the-last-airbender-2x04-book-two-earth-chapter-four-the-swamp",
+    "summary": "Separated in a vast wetland, the travelers see people from their past and hints of their future."
+  },
+  {
+    "id": "ATLA-B02-E05",
+    "book": "Earth",
+    "title": "Avatar Day",
+    "airdate": "2006-04-28",
+    "source": "https://www.tvmaze.com/episodes/51740/avatar-the-last-airbender-2x05-book-two-earth-chapter-five-avatar-day",
+    "summary": "A festival puts Aang on trial for a death attributed to Avatar Kyoshi."
+  },
+  {
+    "id": "ATLA-B02-E06",
+    "book": "Earth",
+    "title": "The Blind Bandit",
+    "airdate": "2006-05-05",
+    "source": "https://www.tvmaze.com/episodes/51741/avatar-the-last-airbender-2x06-book-two-earth-chapter-six-the-blind-bandit",
+    "summary": "A champion in an underground arena senses the world through the ground beneath her feet."
+  },
+  {
+    "id": "ATLA-B02-E07",
+    "book": "Earth",
+    "title": "Zuko Alone",
+    "airdate": "2006-05-12",
+    "source": "https://www.tvmaze.com/episodes/51742/avatar-the-last-airbender-2x07-book-two-earth-chapter-seven-zuko-alone",
+    "summary": "A lonely road and a family in trouble stir memories of Zuko’s childhood."
+  },
+  {
+    "id": "ATLA-B02-E08",
+    "book": "Earth",
+    "title": "The Chase",
+    "airdate": "2006-05-26",
+    "source": "https://www.tvmaze.com/episodes/51743/avatar-the-last-airbender-2x08-book-two-earth-chapter-eight-the-chase",
+    "summary": "A relentless pursuit leaves the group sleepless and turns small disagreements into open conflict."
+  },
+  {
+    "id": "ATLA-B02-E09",
+    "book": "Earth",
+    "title": "Bitter Work",
+    "airdate": "2006-06-02",
+    "source": "https://www.tvmaze.com/episodes/51744/avatar-the-last-airbender-2x09-book-two-earth-chapter-nine-bitter-work",
+    "summary": "Toph asks Aang to stand his ground while Iroh teaches Zuko to redirect lightning."
+  },
+  {
+    "id": "ATLA-B02-E10",
+    "book": "Earth",
+    "title": "The Library",
+    "airdate": "2006-07-14",
+    "source": "https://www.tvmaze.com/episodes/51745/avatar-the-last-airbender-2x10-book-two-earth-chapter-ten-the-library",
+    "summary": "In a buried archive, Sokka finds a weakness in the Fire Nation’s defenses."
+  },
+  {
+    "id": "ATLA-B02-E11",
+    "book": "Earth",
+    "title": "The Desert",
+    "airdate": "2006-07-14",
+    "source": "https://www.tvmaze.com/episodes/51746/avatar-the-last-airbender-2x11-book-two-earth-chapter-eleven-the-desert",
+    "summary": "With Appa missing and water running low, Katara must guide her friends across the sand."
+  },
+  {
+    "id": "ATLA-B02-E12",
+    "book": "Earth",
+    "title": "The Serpent's Pass",
+    "airdate": "2006-09-15",
+    "source": "https://www.tvmaze.com/episodes/51747/avatar-the-last-airbender-2x12-book-two-earth-chapter-twelve-the-serpents-pass",
+    "summary": "A family expecting a child joins the dangerous crossing to Ba Sing Se."
+  },
+  {
+    "id": "ATLA-B02-E13",
+    "book": "Earth",
+    "title": "The Drill",
+    "airdate": "2006-09-15",
+    "source": "https://www.tvmaze.com/episodes/51748/avatar-the-last-airbender-2x13-book-two-earth-chapter-thirteen-the-drill",
+    "summary": "An enormous drill threatens the city wall, and the team looks for a way to break it from within."
+  },
+  {
+    "id": "ATLA-B02-E14",
+    "book": "Earth",
+    "title": "City of Walls and Secrets",
+    "airdate": "2006-09-22",
+    "source": "https://www.tvmaze.com/episodes/51749/avatar-the-last-airbender-2x14-book-two-earth-chapter-fourteen-city-of-walls-and-secrets",
+    "summary": "A smiling guide introduces the newcomers to a capital where nobody will discuss the war."
+  },
+  {
+    "id": "ATLA-B02-E15",
+    "book": "Earth",
+    "title": "The Tales of Ba Sing Se",
+    "airdate": "2006-09-29",
+    "source": "https://www.tvmaze.com/episodes/51750/avatar-the-last-airbender-2x15-book-two-earth-chapter-fifteen-the-tales-of-ba-sing-se",
+    "summary": "Small journeys through the city reveal how each traveler spends a day away from the quest."
+  },
+  {
+    "id": "ATLA-B02-E16",
+    "book": "Earth",
+    "title": "Appa's Lost Days",
+    "airdate": "2006-10-13",
+    "source": "https://www.tvmaze.com/episodes/51751/avatar-the-last-airbender-2x16-book-two-earth-chapter-sixteen-appas-lost-days",
+    "summary": "Appa’s journey from the desert reveals who helped him and who kept him from Aang."
+  },
+  {
+    "id": "ATLA-B02-E17",
+    "book": "Earth",
+    "title": "Lake Laogai",
+    "airdate": "2006-11-03",
+    "source": "https://www.tvmaze.com/episodes/51752/avatar-the-last-airbender-2x17-book-two-earth-chapter-seventeen-lake-laogai",
+    "summary": "A familiar face offers a lead in the search for Appa, but his memories refuse to fit together."
+  },
+  {
+    "id": "ATLA-B02-E18",
+    "book": "Earth",
+    "title": "The Earth King",
+    "airdate": "2006-11-17",
+    "source": "https://www.tvmaze.com/episodes/51753/avatar-the-last-airbender-2x18-book-two-earth-chapter-eighteen-the-earth-king",
+    "summary": "The friends try to show the king what his advisers have hidden outside the palace."
+  },
+  {
+    "id": "ATLA-B02-E19",
+    "book": "Earth",
+    "title": "The Guru",
+    "airdate": "2006-12-01",
+    "source": "https://www.tvmaze.com/episodes/51754/avatar-the-last-airbender-2x19-book-two-earth-chapter-nineteen-the-guru",
+    "summary": "Aang seeks control of the Avatar State while his friends follow separate invitations."
+  },
+  {
+    "id": "ATLA-B02-E20",
+    "book": "Earth",
+    "title": "The Crossroads of Destiny",
+    "airdate": "2006-12-01",
+    "source": "https://www.tvmaze.com/episodes/51755/avatar-the-last-airbender-2x20-book-two-earth-chapter-twenty-the-crossroads-of-destiny",
+    "summary": "Alliances shift beneath Ba Sing Se as Zuko faces two very different visions of his future."
+  },
+  {
+    "id": "ATLA-B03-E01",
+    "book": "Fire",
+    "title": "The Awakening",
+    "airdate": "2007-09-21",
+    "source": "https://www.tvmaze.com/episodes/51756/avatar-the-last-airbender-3x01-book-three-fire-chapter-one-the-awakening",
+    "summary": "Aang wakes on an enemy ship to learn why the world must believe he died."
+  },
+  {
+    "id": "ATLA-B03-E02",
+    "book": "Fire",
+    "title": "The Headband",
+    "airdate": "2007-09-28",
+    "source": "https://www.tvmaze.com/episodes/51757/avatar-the-last-airbender-3x02-book-three-fire-chapter-two-the-headband",
+    "summary": "A borrowed uniform lands Aang in a classroom where even dancing breaks the rules."
+  },
+  {
+    "id": "ATLA-B03-E03",
+    "book": "Fire",
+    "title": "The Painted Lady",
+    "airdate": "2007-10-05",
+    "source": "https://www.tvmaze.com/episodes/51758/avatar-the-last-airbender-3x03-book-three-fire-chapter-three-the-painted-lady",
+    "summary": "A polluted river draws Katara into a fishing village’s legend of a healing spirit."
+  },
+  {
+    "id": "ATLA-B03-E04",
+    "book": "Fire",
+    "title": "Sokka's Master",
+    "airdate": "2007-10-12",
+    "source": "https://www.tvmaze.com/episodes/51759/avatar-the-last-airbender-3x04-book-three-fire-chapter-four-sokkas-master",
+    "summary": "Feeling left behind among benders, Sokka seeks a master who can teach him the sword."
+  },
+  {
+    "id": "ATLA-B03-E05",
+    "book": "Fire",
+    "title": "The Beach",
+    "airdate": "2007-10-19",
+    "source": "https://www.tvmaze.com/episodes/51760/avatar-the-last-airbender-3x05-book-three-fire-chapter-five-the-beach",
+    "summary": "A holiday on Ember Island exposes old wounds among four young visitors from the Fire Nation."
+  },
+  {
+    "id": "ATLA-B03-E06",
+    "book": "Fire",
+    "title": "The Avatar and the Firelord",
+    "airdate": "2007-10-26",
+    "source": "https://www.tvmaze.com/episodes/51761/avatar-the-last-airbender-3x06-book-three-fire-chapter-six-the-avatar-and-the-firelord",
+    "summary": "Aang and Zuko uncover the friendship that preceded a century of war."
+  },
+  {
+    "id": "ATLA-B03-E07",
+    "book": "Fire",
+    "title": "The Runaway",
+    "airdate": "2007-11-02",
+    "source": "https://www.tvmaze.com/episodes/51762/avatar-the-last-airbender-3x07-book-three-fire-chapter-seven-the-runaway",
+    "summary": "Toph’s talent for easy money puts her at odds with Katara and attracts unwanted attention."
+  },
+  {
+    "id": "ATLA-B03-E08",
+    "book": "Fire",
+    "title": "The Puppetmaster",
+    "airdate": "2007-11-09",
+    "source": "https://www.tvmaze.com/episodes/51763/avatar-the-last-airbender-3x08-book-three-fire-chapter-eighth-the-puppetmaster",
+    "summary": "A welcoming innkeeper shares what she learned about water during years of captivity."
+  },
+  {
+    "id": "ATLA-B03-E09",
+    "book": "Fire",
+    "title": "Nightmares and Daydreams",
+    "airdate": "2007-11-16",
+    "source": "https://www.tvmaze.com/episodes/51764/avatar-the-last-airbender-3x09-book-three-fire-chapter-nine-nightmares-and-daydreams",
+    "summary": "As the invasion approaches, Aang’s fears begin to follow him into waking life."
+  },
+  {
+    "id": "ATLA-B03-E10",
+    "book": "Fire",
+    "title": "The Day of Black Sun, Part 1: The Invasion",
+    "airdate": "2007-11-30",
+    "source": "https://www.tvmaze.com/episodes/51765/avatar-the-last-airbender-3x10-book-three-fire-chapter-ten-the-day-of-black-sun-part-1-the-invasion",
+    "summary": "Sokka’s plan brings a makeshift fleet to the capital on the morning of an eclipse."
+  },
+  {
+    "id": "ATLA-B03-E11",
+    "book": "Fire",
+    "title": "The Day of Black Sun, Part 2: The Eclipse",
+    "airdate": "2007-11-30",
+    "source": "https://www.tvmaze.com/episodes/51766/avatar-the-last-airbender-3x11-book-three-fire-chapter-eleven-the-day-of-black-sun-part-2-the-eclipse",
+    "summary": "With firebending briefly silenced, the invaders must find Ozai before the sun returns."
+  },
+  {
+    "id": "ATLA-B03-E12",
+    "book": "Fire",
+    "title": "The Western Air Temple",
+    "airdate": "2008-07-14",
+    "source": "https://www.tvmaze.com/episodes/51767/avatar-the-last-airbender-3x12-book-three-fire-chapter-twelve-the-western-air-temple",
+    "summary": "Zuko comes to the cliffside refuge with an offer nobody is ready to trust."
+  },
+  {
+    "id": "ATLA-B03-E13",
+    "book": "Fire",
+    "title": "The Firebending Masters",
+    "airdate": "2008-07-15",
+    "source": "https://www.tvmaze.com/episodes/51768/avatar-the-last-airbender-3x13-book-three-fire-chapter-thirteen-the-firebending-masters",
+    "summary": "When anger fails him, Zuko takes Aang to seek the original source of firebending."
+  },
+  {
+    "id": "ATLA-B03-E14",
+    "book": "Fire",
+    "title": "The Boiling Rock, Part 1",
+    "airdate": "2008-07-16",
+    "source": "https://www.tvmaze.com/episodes/51769/avatar-the-last-airbender-3x14-book-three-fire-chapter-fourteen-the-boiling-rock-part-1",
+    "summary": "Sokka and Zuko slip into a prison surrounded by boiling water in search of Hakoda."
+  },
+  {
+    "id": "ATLA-B03-E15",
+    "book": "Fire",
+    "title": "The Boiling Rock, Part 2",
+    "airdate": "2008-07-16",
+    "source": "https://www.tvmaze.com/episodes/51770/avatar-the-last-airbender-3x15-book-three-fire-chapter-fifteen-the-boiling-rock-part-2",
+    "summary": "An escape by gondola forces old friends to choose where their loyalties lie."
+  },
+  {
+    "id": "ATLA-B03-E16",
+    "book": "Fire",
+    "title": "The Southern Raiders",
+    "airdate": "2008-07-17",
+    "source": "https://www.tvmaze.com/episodes/51771/avatar-the-last-airbender-3x16-book-three-fire-chapter-sixteen-the-southern-raiders",
+    "summary": "Zuko helps Katara track down the officer behind the raid that took her mother."
+  },
+  {
+    "id": "ATLA-B03-E17",
+    "book": "Fire",
+    "title": "The Ember Island Players",
+    "airdate": "2008-07-18",
+    "source": "https://www.tvmaze.com/episodes/51772/avatar-the-last-airbender-3x17-book-three-fire-chapter-seventeen-the-ember-island-players",
+    "summary": "A theater troupe stages the group’s adventures, giving the travelers an unsettling look at themselves."
+  },
+  {
+    "id": "ATLA-B03-E18",
+    "book": "Fire",
+    "title": "Sozin's Comet, Part 1: The Phoenix King",
+    "airdate": "2008-07-19",
+    "source": "https://www.tvmaze.com/episodes/51773/avatar-the-last-airbender-3x18-book-three-fire-chapter-eighteen-sozins-comet-part-1-the-phoenix-king",
+    "summary": "Ozai’s plans for the comet force Aang to confront a decision he has been putting off."
+  },
+  {
+    "id": "ATLA-B03-E19",
+    "book": "Fire",
+    "title": "Sozin's Comet, Part 2: The Old Masters",
+    "airdate": "2008-07-19",
+    "source": "https://www.tvmaze.com/episodes/51774/avatar-the-last-airbender-3x19-book-three-fire-chapter-nineteen-sozins-comet-part-2-the-old-masters",
+    "summary": "While the others search for him, Aang asks his past lives how to end the war."
+  },
+  {
+    "id": "ATLA-B03-E20",
+    "book": "Fire",
+    "title": "Sozin's Comet, Part 3: Into the Inferno",
+    "airdate": "2008-07-19",
+    "source": "https://www.tvmaze.com/episodes/51775/avatar-the-last-airbender-3x20-book-three-fire-chapter-twenty-sozins-comet-part-3-into-the-inferno",
+    "summary": "The comet lights the sky as Aang meets Ozai and Zuko challenges Azula for the throne."
+  },
+  {
+    "id": "ATLA-B03-E21",
+    "book": "Fire",
+    "title": "Sozin's Comet, Part 4: Avatar Aang",
+    "airdate": "2008-07-19",
+    "source": "https://www.tvmaze.com/episodes/51776/avatar-the-last-airbender-3x21-book-three-fire-chapter-twenty-one-sozins-comet-part-4-avatar-aang",
+    "summary": "Aang seeks a way to stop Ozai without abandoning the principles of his people."
+  },
+  {
+    "id": "LOK-B01-E01",
+    "book": "Air",
+    "title": "Welcome to Republic City",
+    "airdate": "2012-04-14",
+    "source": "https://www.tvmaze.com/episodes/12891/the-legend-of-korra-1x01-welcome-to-republic-city",
+    "summary": "Korra leaves the South Pole for Republic City, where a public fight gives her a difficult introduction."
+  },
+  {
+    "id": "LOK-B01-E02",
+    "book": "Air",
+    "title": "A Leaf in the Wind",
+    "airdate": "2012-04-14",
+    "source": "https://www.tvmaze.com/episodes/12892/the-legend-of-korra-1x02-a-leaf-in-the-wind",
+    "summary": "A chance encounter at the arena gives Korra a new way to understand airbending footwork."
+  },
+  {
+    "id": "LOK-B01-E03",
+    "book": "Air",
+    "title": "The Revelation",
+    "airdate": "2012-04-21",
+    "source": "https://www.tvmaze.com/episodes/12889/the-legend-of-korra-1x03-the-revelation",
+    "summary": "Bolin’s disappearance draws Mako and Korra to a rally where Amon demonstrates a terrifying power."
+  },
+  {
+    "id": "LOK-B01-E04",
+    "book": "Air",
+    "title": "The Voice in the Night",
+    "airdate": "2012-04-28",
+    "source": "https://www.tvmaze.com/episodes/12888/the-legend-of-korra-1x04-the-voice-in-the-night",
+    "summary": "Korra joins Tarrlok’s task force and makes a public challenge that tests her courage."
+  },
+  {
+    "id": "LOK-B01-E05",
+    "book": "Air",
+    "title": "The Spirit of Competition",
+    "airdate": "2012-05-05",
+    "source": "https://www.tvmaze.com/episodes/12890/the-legend-of-korra-1x05-the-spirit-of-competition",
+    "summary": "Romantic tensions threaten the Fire Ferrets’ chances of surviving the tournament."
+  },
+  {
+    "id": "LOK-B01-E06",
+    "book": "Air",
+    "title": "And the Winner is...",
+    "airdate": "2012-05-12",
+    "source": "https://www.tvmaze.com/episodes/12893/the-legend-of-korra-1x06-and-the-winner-is",
+    "summary": "Amon’s warning hangs over the final as the Fire Ferrets step into the ring."
+  },
+  {
+    "id": "LOK-B01-E07",
+    "book": "Air",
+    "title": "The Aftermath",
+    "airdate": "2012-05-19",
+    "source": "https://www.tvmaze.com/episodes/12894/the-legend-of-korra-1x07-the-aftermath",
+    "summary": "A suspicious conversation forces Asami to question what her father has been building."
+  },
+  {
+    "id": "LOK-B01-E08",
+    "book": "Air",
+    "title": "When Extremes Meet",
+    "airdate": "2012-06-02",
+    "source": "https://www.tvmaze.com/episodes/12895/the-legend-of-korra-1x08-when-extremes-meet",
+    "summary": "A crackdown on nonbenders brings Korra into direct conflict with Tarrlok."
+  },
+  {
+    "id": "LOK-B01-E09",
+    "book": "Air",
+    "title": "Out of the Past",
+    "airdate": "2012-06-09",
+    "source": "https://www.tvmaze.com/episodes/12896/the-legend-of-korra-1x09-out-of-the-past",
+    "summary": "In captivity, Korra pieces together Aang’s memories while her friends search for her."
+  },
+  {
+    "id": "LOK-B01-E10",
+    "book": "Air",
+    "title": "Turning the Tides",
+    "airdate": "2012-06-16",
+    "source": "https://www.tvmaze.com/episodes/12897/the-legend-of-korra-1x10-turning-the-tides",
+    "summary": "An assault on the city puts Tenzin’s family in danger and tests Lin’s resolve."
+  },
+  {
+    "id": "LOK-B01-E11",
+    "book": "Air",
+    "title": "Skeletons in the Closet",
+    "airdate": "2012-06-23",
+    "source": "https://www.tvmaze.com/episodes/12898/the-legend-of-korra-1x11-skeletons-in-the-closet",
+    "summary": "An unexpected prisoner reveals the family history behind Amon’s rise."
+  },
+  {
+    "id": "LOK-B01-E12",
+    "book": "Air",
+    "title": "Endgame",
+    "airdate": "2012-06-23",
+    "source": "https://www.tvmaze.com/episodes/12899/the-legend-of-korra-1x12-endgame",
+    "summary": "Korra challenges Amon in front of his followers and faces the loss of her powers."
+  },
+  {
+    "id": "LOK-B02-E01",
+    "book": "Spirits",
+    "title": "Rebel Spirit",
+    "airdate": "2013-09-13",
+    "source": "https://www.tvmaze.com/episodes/12900/the-legend-of-korra-2x01-rebel-spirit",
+    "summary": "A disturbance at the southern festival makes Korra reconsider who should guide her spiritual training."
+  },
+  {
+    "id": "LOK-B02-E02",
+    "book": "Spirits",
+    "title": "The Southern Lights",
+    "airdate": "2013-09-13",
+    "source": "https://www.tvmaze.com/episodes/12901/the-legend-of-korra-2x02-the-southern-lights",
+    "summary": "Unalaq leads Korra toward a portal hidden in the ice of the South Pole."
+  },
+  {
+    "id": "LOK-B02-E03",
+    "book": "Spirits",
+    "title": "Civil Wars, Part 1",
+    "airdate": "2013-09-20",
+    "source": "https://www.tvmaze.com/episodes/12902/the-legend-of-korra-2x03-civil-wars-part-1",
+    "summary": "Northern troops arrive in the South, testing Korra’s ability to stand between two sides of her family."
+  },
+  {
+    "id": "LOK-B02-E04",
+    "book": "Spirits",
+    "title": "Civil Wars, Part 2",
+    "airdate": "2013-09-27",
+    "source": "https://www.tvmaze.com/episodes/12903/the-legend-of-korra-2x04-civil-wars-part-2",
+    "summary": "A trial drives Korra to investigate the story behind her father’s banishment."
+  },
+  {
+    "id": "LOK-B02-E05",
+    "book": "Spirits",
+    "title": "Peacekeepers",
+    "airdate": "2013-10-04",
+    "source": "https://www.tvmaze.com/episodes/12904/the-legend-of-korra-2x05-peacekeepers",
+    "summary": "Refused military aid, Korra looks for another way to bring support to the South."
+  },
+  {
+    "id": "LOK-B02-E06",
+    "book": "Spirits",
+    "title": "The Sting",
+    "airdate": "2013-10-11",
+    "source": "https://www.tvmaze.com/episodes/12905/the-legend-of-korra-2x06-the-sting",
+    "summary": "Mako follows a trail of stolen shipments while Asami fights to keep her company alive."
+  },
+  {
+    "id": "LOK-B02-E07",
+    "book": "Spirits",
+    "title": "Beginnings, Part 1",
+    "airdate": "2013-10-18",
+    "source": "https://www.tvmaze.com/episodes/12906/the-legend-of-korra-2x07-beginnings-part-1",
+    "summary": "Korra enters the memories of Wan, a young man who carried fire beyond his city’s walls."
+  },
+  {
+    "id": "LOK-B02-E08",
+    "book": "Spirits",
+    "title": "Beginnings, Part 2",
+    "airdate": "2013-10-18",
+    "source": "https://www.tvmaze.com/episodes/12916/the-legend-of-korra-2x08-beginnings-part-2",
+    "summary": "Wan’s alliance with Raava changes the relationship between humans and spirits for generations."
+  },
+  {
+    "id": "LOK-B02-E09",
+    "book": "Spirits",
+    "title": "The Guide",
+    "airdate": "2013-11-01",
+    "source": "https://www.tvmaze.com/episodes/12950/the-legend-of-korra-2x09-the-guide",
+    "summary": "Korra asks Tenzin for a way into the Spirit World, but another guide can see the path."
+  },
+  {
+    "id": "LOK-B02-E10",
+    "book": "Spirits",
+    "title": "A New Spiritual Age",
+    "airdate": "2013-11-08",
+    "source": "https://www.tvmaze.com/episodes/12964/the-legend-of-korra-2x10-a-new-spiritual-age",
+    "summary": "Separated from Jinora, Korra discovers how strongly her surroundings respond to her fears."
+  },
+  {
+    "id": "LOK-B02-E11",
+    "book": "Spirits",
+    "title": "Night of a Thousand Stars",
+    "airdate": "2013-11-15",
+    "source": "https://www.tvmaze.com/episodes/12970/the-legend-of-korra-2x11-night-of-a-thousand-stars",
+    "summary": "At a film premiere, Bolin spots a real attack unfolding beyond the screen."
+  },
+  {
+    "id": "LOK-B02-E12",
+    "book": "Spirits",
+    "title": "Harmonic Convergence",
+    "airdate": "2013-11-15",
+    "source": "https://www.tvmaze.com/episodes/12971/the-legend-of-korra-2x12-harmonic-convergence",
+    "summary": "The team launches a rescue at the South Pole as the planets move into alignment."
+  },
+  {
+    "id": "LOK-B02-E13",
+    "book": "Spirits",
+    "title": "Darkness Falls",
+    "airdate": "2013-11-15",
+    "source": "https://www.tvmaze.com/episodes/12972/the-legend-of-korra-2x13-darkness-falls",
+    "summary": "Unalaq reaches for Vaatu’s power while Tenzin searches the fog for his daughter."
+  },
+  {
+    "id": "LOK-B02-E14",
+    "book": "Spirits",
+    "title": "Light in the Dark",
+    "airdate": "2013-11-15",
+    "source": "https://www.tvmaze.com/episodes/12973/the-legend-of-korra-2x14-light-in-the-dark",
+    "summary": "At the Tree of Time, Korra must discover what remains of her strength without her past lives."
+  },
+  {
+    "id": "LOK-B03-E01",
+    "book": "Change",
+    "title": "A Breath of Fresh Air",
+    "airdate": "2014-06-27",
+    "source": "https://www.tvmaze.com/episodes/12974/the-legend-of-korra-3x01-a-breath-of-fresh-air",
+    "summary": "New airbenders appear as Republic City struggles to live with its spirit vines."
+  },
+  {
+    "id": "LOK-B03-E02",
+    "book": "Change",
+    "title": "Rebirth",
+    "airdate": "2014-06-27",
+    "source": "https://www.tvmaze.com/episodes/12975/the-legend-of-korra-3x02-rebirth",
+    "summary": "The search for willing airbenders takes Korra on the road and brings a young thief into the group."
+  },
+  {
+    "id": "LOK-B03-E03",
+    "book": "Change",
+    "title": "The Earth Queen",
+    "airdate": "2014-06-27",
+    "source": "https://www.tvmaze.com/episodes/12976/the-legend-of-korra-3x03-the-earth-queen",
+    "summary": "A royal errand in Ba Sing Se distracts Korra from the queen’s secret recruitment program."
+  },
+  {
+    "id": "LOK-B03-E04",
+    "book": "Change",
+    "title": "In Harm's Way",
+    "airdate": "2014-07-11",
+    "source": "https://www.tvmaze.com/episodes/12977/the-legend-of-korra-3x04-in-harms-way",
+    "summary": "The team plans a breakout for airbenders held beneath the royal compound."
+  },
+  {
+    "id": "LOK-B03-E05",
+    "book": "Change",
+    "title": "The Metal Clan",
+    "airdate": "2014-07-11",
+    "source": "https://www.tvmaze.com/episodes/12978/the-legend-of-korra-3x05-the-metal-clan",
+    "summary": "An airbender in Zaofu brings Lin back into the orbit of her estranged sister."
+  },
+  {
+    "id": "LOK-B03-E06",
+    "book": "Change",
+    "title": "Old Wounds",
+    "airdate": "2014-07-18",
+    "source": "https://www.tvmaze.com/episodes/12979/the-legend-of-korra-3x06-old-wounds",
+    "summary": "An old scar draws Lin back to the night that split the Beifong family."
+  },
+  {
+    "id": "LOK-B03-E07",
+    "book": "Change",
+    "title": "Original Airbenders",
+    "airdate": "2014-07-18",
+    "source": "https://www.tvmaze.com/episodes/12980/the-legend-of-korra-3x07-original-airbenders",
+    "summary": "Tenzin tries a stricter approach to training his unruly class at the Northern Air Temple."
+  },
+  {
+    "id": "LOK-B03-E08",
+    "book": "Change",
+    "title": "The Terror Within",
+    "airdate": "2014-07-25",
+    "source": "https://www.tvmaze.com/episodes/12981/the-legend-of-korra-3x08-the-terror-within",
+    "summary": "A nighttime raid on Zaofu points to a betrayal inside the city’s defenses."
+  },
+  {
+    "id": "LOK-B03-E09",
+    "book": "Change",
+    "title": "The Stakeout",
+    "airdate": "2014-08-01",
+    "source": "https://www.tvmaze.com/episodes/12982/the-legend-of-korra-3x09-the-stakeout",
+    "summary": "Korra follows a suspect into the Spirit World and hears Zaheer’s vision for a world without rulers."
+  },
+  {
+    "id": "LOK-B03-E10",
+    "book": "Change",
+    "title": "Long Live the Queen",
+    "airdate": "2014-08-08",
+    "source": "https://www.tvmaze.com/episodes/12983/the-legend-of-korra-3x10-long-live-the-queen",
+    "summary": "Korra and Asami struggle to escape an airship as the Red Lotus confronts the queen."
+  },
+  {
+    "id": "LOK-B03-E11",
+    "book": "Change",
+    "title": "The Ultimatum",
+    "airdate": "2014-08-15",
+    "source": "https://www.tvmaze.com/episodes/12984/the-legend-of-korra-3x11-the-ultimatum",
+    "summary": "A threat to the new Air Nation forces Korra to weigh surrender against the lives of her friends."
+  },
+  {
+    "id": "LOK-B03-E12",
+    "book": "Change",
+    "title": "Enter the Void",
+    "airdate": "2014-08-22",
+    "source": "https://www.tvmaze.com/episodes/12985/the-legend-of-korra-3x12-enter-the-void",
+    "summary": "Korra agrees to an exchange while her allies search for the missing airbenders."
+  },
+  {
+    "id": "LOK-B03-E13",
+    "book": "Change",
+    "title": "Venom of the Red Lotus",
+    "airdate": "2014-08-22",
+    "source": "https://www.tvmaze.com/episodes/12986/the-legend-of-korra-3x13-venom-of-the-red-lotus",
+    "summary": "The Red Lotus tries to force Korra into the Avatar State, and the new airbenders rally to her aid."
+  },
+  {
+    "id": "LOK-B04-E01",
+    "book": "Balance",
+    "title": "After All These Years",
+    "airdate": "2014-10-03",
+    "source": "https://www.tvmaze.com/episodes/12988/the-legend-of-korra-4x01-after-all-these-years",
+    "summary": "Three years later, a struggling state receives an offer of protection with a steep political price."
+  },
+  {
+    "id": "LOK-B04-E02",
+    "book": "Balance",
+    "title": "Korra Alone",
+    "airdate": "2014-10-10",
+    "source": "https://www.tvmaze.com/episodes/12989/the-legend-of-korra-4x02-korra-alone",
+    "summary": "Korra’s long recovery takes her away from home and into the path of a familiar earthbender."
+  },
+  {
+    "id": "LOK-B04-E03",
+    "book": "Balance",
+    "title": "The Coronation",
+    "airdate": "2014-10-17",
+    "source": "https://www.tvmaze.com/episodes/14074/the-legend-of-korra-4x03-the-coronation",
+    "summary": "Wu expects a crown, but Kuvira has a different future in mind for the Earth Kingdom."
+  },
+  {
+    "id": "LOK-B04-E04",
+    "book": "Balance",
+    "title": "The Calling",
+    "airdate": "2014-10-24",
+    "source": "https://www.tvmaze.com/episodes/14891/the-legend-of-korra-4x04-the-calling",
+    "summary": "Tenzin’s children follow clues to the swamp where Korra has been hiding."
+  },
+  {
+    "id": "LOK-B04-E05",
+    "book": "Balance",
+    "title": "Enemy at the Gates",
+    "airdate": "2014-10-31",
+    "source": "https://www.tvmaze.com/episodes/39560/the-legend-of-korra-4x05-enemy-at-the-gates",
+    "summary": "Kuvira brings her army to Zaofu and asks Suyin to surrender the city."
+  },
+  {
+    "id": "LOK-B04-E06",
+    "book": "Balance",
+    "title": "The Battle of Zaofu",
+    "airdate": "2014-11-07",
+    "source": "https://www.tvmaze.com/episodes/40388/the-legend-of-korra-4x06-the-battle-of-zaofu",
+    "summary": "Korra tries to settle the siege of Zaofu in single combat."
+  },
+  {
+    "id": "LOK-B04-E07",
+    "book": "Balance",
+    "title": "Reunion",
+    "airdate": "2014-11-14",
+    "source": "https://www.tvmaze.com/episodes/40389/the-legend-of-korra-4x07-reunion",
+    "summary": "A kidnapping disrupts Korra’s reunion with her friends in Republic City."
+  },
+  {
+    "id": "LOK-B04-E08",
+    "book": "Balance",
+    "title": "Remembrances",
+    "airdate": "2014-11-21",
+    "source": "https://www.tvmaze.com/episodes/45770/the-legend-of-korra-4x08-remembrances",
+    "summary": "Mako, Korra and Varrick revisit the past through very different kinds of storytelling."
+  },
+  {
+    "id": "LOK-B04-E09",
+    "book": "Balance",
+    "title": "Beyond the Wilds",
+    "airdate": "2014-11-28",
+    "source": "https://www.tvmaze.com/episodes/45771/the-legend-of-korra-4x09-beyond-the-wilds",
+    "summary": "When the vines take Jinora, Korra seeks help from the man who poisoned her."
+  },
+  {
+    "id": "LOK-B04-E10",
+    "book": "Balance",
+    "title": "Operation Beifong",
+    "airdate": "2014-12-05",
+    "source": "https://www.tvmaze.com/episodes/46323/the-legend-of-korra-4x10-operation-beifong",
+    "summary": "Three generations of Beifongs converge on the facility where Kuvira is testing a weapon."
+  },
+  {
+    "id": "LOK-B04-E11",
+    "book": "Balance",
+    "title": "Kuvira's Gambit",
+    "airdate": "2014-12-12",
+    "source": "https://www.tvmaze.com/episodes/46324/the-legend-of-korra-4x11-kuviras-gambit",
+    "summary": "Kuvira reaches Republic City sooner than expected with a weapon her opponents have never seen."
+  },
+  {
+    "id": "LOK-B04-E12",
+    "book": "Balance",
+    "title": "Day of the Colossus",
+    "airdate": "2014-12-19",
+    "source": "https://www.tvmaze.com/episodes/58139/the-legend-of-korra-4x12-day-of-the-colossus",
+    "summary": "The defenders try to bring down a towering machine before it tears through the city."
+  },
+  {
+    "id": "LOK-B04-E13",
+    "book": "Balance",
+    "title": "The Last Stand",
+    "airdate": "2014-12-19",
+    "source": "https://www.tvmaze.com/episodes/58140/the-legend-of-korra-4x13-the-last-stand",
+    "summary": "A final confrontation with Kuvira opens a new passage between the human and spirit worlds."
+  }
+]

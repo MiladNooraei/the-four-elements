@@ -9,3 +9,5 @@ dist/
 !/src/assets/atlas.webp
 !/src/assets/harbor.webp
 !/src/assets/grove.webp
+!/src/assets/library.webp
+!/src/assets/covers.webp
