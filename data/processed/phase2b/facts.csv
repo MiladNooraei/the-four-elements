@@ -1,0 +1,47 @@
+subject,relation,target,source,locator,url,basis
+C001,ability,earthbending,TV,ATLA-B01-E06,https://www.tvmaze.com/episodes/51721/avatar-the-last-airbender-1x06-book-one-water-chapter-six-imprisoned,synopsis
+C004,kind,spirit,TV,ATLA-B02-E10,https://www.tvmaze.com/episodes/51745/avatar-the-last-airbender-2x10-book-two-earth-chapter-ten-the-library,synopsis
+C004,ally,Unalaq,W,Wan Shi Tong,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C006,kind,spirit,W,Hei Bai,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C007,guide,Roku,W,Fang,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C008,office,Ba Sing Se,W,Grand Secretariat Long Feng,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C009,mother_of,Toph Beifong,W,Poppy Beifong,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C010,mentor,Toph Beifong,W,Master Yu,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C010,ability,earthbending,W,Master Yu,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C011,ability,earthbending,W,The Boulder,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C012,mentor,Aang,W,Aang,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C012,ability,waterbending,W,Master Pakku,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C012,affiliation,Northern Water Tribe,W,Master Pakku,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C012,spouse,Kanna,W,Master Pakku,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C014,opponent,Kyoshi,O,Kyoshi peninsula,https://www.avatarstudiosofficial.com/timeline/,official
+C015,office,United Republic of Nations,W,President Raiko,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C016,great_nephew_of,Hou-Ting,W,Prince Wu,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C017,daughter_of,Kuei,W,Earth Queen Hou-Ting,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C017,office,Earth Kingdom,W,Earth Queen Hou-Ting,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C018,companion,Korra,W,Naga,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C019,kind,spirit,W,Aye-aye Spirit,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C019,guardian,Spirit Oasis,W,Aye-aye Spirit,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C020,ability,waterbending,W,Ming-Hua,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C020,ally,Zaheer,W,Ming-Hua,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C020,member,Red Lotus,W,Ming-Hua,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C021,ability,earthbending,W,Ghazan,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C021,ability,lavabending,W,Ghazan,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C021,member,Red Lotus,W,Ghazan,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C021,ally,Zaheer,W,Ghazan,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C022,ability,firebending,W,P'Li,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C022,ability,combustionbending,W,P'Li,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C022,ally,Zaheer,W,P'Li,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C023,ability,waterbending,W,Tahno,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C023,captain,Wolf-bats,W,Tahno,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C024,role,pro-bending announcer,W,Shiro Shinobi,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C025,ability,earthbending,W,Aiwei,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+C025,adviser,Suyin Beifong,W,Aiwei,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+Q21233533,leader,Earth Empire,O,Korra Book 4,https://www.avatarstudiosofficial.com/timeline/,official
+Q1640011,affiliation,Air Nomads,O,Aang Book 1,https://www.avatarstudiosofficial.com/timeline/,official
+Q3439891,childhood_friend,Sozin,O,Roku and Sozin,https://www.avatarstudiosofficial.com/timeline/,official
+Q19841105,leader,Red Lotus,W,Zaheer,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+Q2536755,opponent,Red Lotus,O,Korra Book 3,https://www.avatarstudiosofficial.com/timeline/,official
+Q2536755,opponent,Kuvira,TV,LOK-B04-E06,https://www.tvmaze.com/episodes/40388/the-legend-of-korra-4x06-the-battle-of-zaofu,synopsis
+Q1997841,cofounder,United Republic of Nations,W,Zuko,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+Q1640011,cofounder,United Republic of Nations,W,Zuko,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary
+Q19610299,kind,spirit,O,Wan and Vaatu,https://www.avatarstudiosofficial.com/timeline/,official

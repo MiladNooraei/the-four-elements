@@ -1,0 +1,46 @@
+{
+  "models": {
+    "features": 3044,
+    "svd25_variance": 0.31,
+    "recall25": 0.63,
+    "recall2": 0.1,
+    "5": {
+      "seed": 1.0,
+      "subset": 0.93,
+      "weakest": 0.88
+    },
+    "8": {
+      "seed": 0.84,
+      "subset": 0.84,
+      "weakest": 0.65
+    },
+    "12": {
+      "seed": 0.91,
+      "subset": 0.85,
+      "weakest": 0.51
+    }
+  },
+  "affect": {
+    "book_proxy": {
+      "ATLA-B01": 0.07,
+      "ATLA-B02": 0.08,
+      "ATLA-B03": 0.07,
+      "LOK-B01": 0.1,
+      "LOK-B02": 0.08,
+      "LOK-B03": 0.09,
+      "LOK-B04": 0.1
+    },
+    "cue_check": {
+      "ATLA": {
+        "neutral": 253,
+        "agree": 319,
+        "opposite": 152
+      },
+      "LOK": {
+        "agree": 200,
+        "neutral": 150,
+        "opposite": 113
+      }
+    }
+  }
+}

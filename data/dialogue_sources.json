@@ -1,0 +1,44 @@
+{
+  "avatar.csv": {
+    "url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/16d1730d725ebda7d60573a4732284675c8b2447/data/2020/2020-08-11/avatar.csv",
+    "bytes": 3661874,
+    "sha256": "23e82f78b617e7cb8cd5e70fa64491c9e848ee9f63457ed8d2423594506b8477",
+    "local_mtime": "2026-12-29T07:55:07.171304+00:00"
+  },
+  "scene_description.csv": {
+    "url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/16d1730d725ebda7d60573a4732284675c8b2447/data/2020/2020-08-11/scene_description.csv",
+    "bytes": 358453,
+    "sha256": "20489e5e248b510b5792b53322f1f5854f8594b3d721991dd41e00130bf4fc81",
+    "local_mtime": "2026-12-29T07:55:07.619695+00:00"
+  },
+  "ATLA-episodes-scripts.csv": {
+    "url": "https://raw.githubusercontent.com/BrunoBVR/projectATLA/699a23266d36c86124bf7d94e8353c3b4ff6c5cb/data/ATLA-episodes-scripts.csv",
+    "bytes": 1997776,
+    "sha256": "25004779ddabf6291ed550d1fd5fba39a98ab373968c22e897d5c8ad23700511",
+    "local_mtime": "2026-12-29T07:55:08.466355+00:00"
+  },
+  "korra_episodes_dict.data": {
+    "url": "https://raw.githubusercontent.com/BrunoBVR/projectATLA/699a23266d36c86124bf7d94e8353c3b4ff6c5cb/data/korra_episodes_dict.data",
+    "bytes": 1562261,
+    "sha256": "5e1c9f47e6e5533fb5e154c2301f90cc6218499e7e791788f1eae7d0e81119be",
+    "local_mtime": "2026-12-29T07:56:27.013988+00:00"
+  },
+  "df_atlk.data": {
+    "url": "https://raw.githubusercontent.com/BrunoBVR/projectATLA/699a23266d36c86124bf7d94e8353c3b4ff6c5cb/data/df_atlk.data",
+    "bytes": 1608368,
+    "sha256": "456faea4fe64ebb5e74608e43fe2274d1d919a1e0fb5ccf71a723416b6c63245",
+    "local_mtime": "2026-12-29T07:55:09.518348+00:00"
+  },
+  "korra_ep_names.data": {
+    "url": "https://raw.githubusercontent.com/BrunoBVR/projectATLA/699a23266d36c86124bf7d94e8353c3b4ff6c5cb/data/korra_ep_names.data",
+    "bytes": 2084,
+    "sha256": "57c2f7e84c70de07518856894a0b902e65387553743360fac7c621f9594f8d58",
+    "local_mtime": "2026-12-29T07:55:10.041325+00:00"
+  },
+  "ep_names.data": {
+    "url": "https://raw.githubusercontent.com/BrunoBVR/projectATLA/699a23266d36c86124bf7d94e8353c3b4ff6c5cb/data/ep_names.data",
+    "bytes": 2529,
+    "sha256": "a42e0cc2052c0c20728f6fba54f92693884672bcdc973fbb28f0c91445058f58",
+    "local_mtime": "2026-12-29T07:55:10.473900+00:00"
+  }
+}

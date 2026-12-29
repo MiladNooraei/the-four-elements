@@ -1,0 +1,539 @@
+subject,category,property,predicate,target,target_label,statement,rank,references,qualified,qualifiers
+Q10293549,attribute,P172,ethnic group,Q2319572,Water Tribe,Q10293549$5301807b-4cea-10da-df27-592c1fcbc238,normal,0,0,{}
+Q10293549,attribute,P106,occupation,Q1250916,warrior,Q10293549$bb0d1371-411a-d825-fd10-020c620bd9ff,normal,0,0,{}
+Q10293549,attribute,P106,occupation,Q1259323,traditional leader or chief,Q10293549$17d41cfb-481b-626f-79e5-f73ea8777d8a,normal,0,0,{}
+Q10293549,relationship,P26,spouse,Q125597065,Kya,Q10293549$1d2fb369-4adb-ec32-8cdf-c0beac9624f8,normal,0,0,{}
+Q10293549,relationship,P40,child,Q2060477,Sokka,Q10293549$9c892e3e-4466-4a2d-8a71-96479d61aacc,normal,0,0,{}
+Q10293549,relationship,P40,child,Q1758871,Katara,Q10293549$a4a3441e-4517-40fb-f25a-4535933b4620,normal,0,0,{}
+Q10293616,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q10293616$6a1d37a3-49dc-6897-2902-60ffc4b4995d,normal,0,0,{}
+Q10293616,ability,P2563,superhuman feature or ability,Q63609589,bloodbending,Q10293616$73450409-4a6c-6721-6d7c-b6a4b26e08fb,normal,0,0,{}
+Q10293616,attribute,P172,ethnic group,Q2319572,Water Tribe,Q10293616$b4040a8b-4cd6-d592-399c-1f1cea44f37a,normal,0,0,{}
+Q10293616,attribute,P106,occupation,Q16513769,innkeeper,Q10293616$985e21c6-43ed-4f05-0050-3f7c7b3ab46e,normal,0,0,{}
+Q10293616,attribute,P106,occupation,Q777952,instructor,Q10293616$ed5dadb4-4508-d9df-e2ed-c38b8a5a9dfc,normal,0,0,{}
+Q10293616,relationship,P802,student,Q1758871,Katara,Q10293616$025d027c-4fe0-c149-b395-213833a86207,normal,0,0,{}
+Q10331821,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q10331821$b27ca4d1-4b3b-095b-0ec1-7417e9f95c33,normal,0,0,{}
+Q10331821,attribute,P106,occupation,Q733786,monk,Q10331821$ab992e70-48a6-e77f-8acc-5fa9a9798cd7,normal,0,0,{}
+Q10331821,attribute,P106,occupation,Q777952,instructor,Q10331821$44eefa91-4266-46cb-e4ed-42875744d2a6,normal,0,0,{}
+Q10331821,relationship,P802,student,Q1640011,Aang,Q10331821$45597a9d-4cb9-f536-c8d0-d3aafe67721c,normal,0,0,{}
+Q104651486,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q104651486$d04543c6-44fc-03b7-cd8d-1224273c3737,normal,0,0,{}
+Q104651486,relationship,P451,unmarried partner,Q104651974,Jinora,Q104651486$102979f1-4818-fb83-d3c4-7802ae5c5904,normal,0,0,{}
+Q104651798,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q104651798$94df924c-409a-0f52-4c03-3eec59f6041f,normal,0,0,{}
+Q104651798,relationship,P22,father,Q2417573,Tenzin,Q104651798$4b3689d5-499e-d4ca-87ea-ac5d682288ca,normal,0,0,{}
+Q104651798,relationship,P25,mother,Q125379943,Pema,Q104651798$298f38f1-48e5-e3e0-65d7-7e96471f7c9f,normal,0,0,{}
+Q104651798,relationship,P3373,sibling,Q104651974,Jinora,Q104651798$c95f81eb-4e48-0a72-1309-ab40cdb9a733,normal,0,0,{}
+Q104651798,relationship,P3373,sibling,Q104652156,Ikki,Q104651798$08741c7f-4fcc-245e-6fb9-7cde3d73e66e,normal,0,0,{}
+Q104651798,relationship,P3373,sibling,Q125379809,Rohan,Q104651798$2dbf1601-4b43-3e88-9aee-8d667f8136d0,normal,0,0,{}
+Q104651974,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q104651974$b63e4593-43c2-7884-bfd6-bcaa56f80757,normal,0,0,{}
+Q104651974,ability,P2563,superhuman feature or ability,Q818844,astral projection,Q104651974$a8b2fab2-4cd3-30e3-ca36-fa896fcf1e72,normal,0,0,{}
+Q104651974,relationship,P22,father,Q2417573,Tenzin,Q104651974$d39edfc4-447e-b891-b00f-8a0039e5cd95,normal,0,0,{}
+Q104651974,relationship,P25,mother,Q125379943,Pema,Q104651974$aaf91bcb-4d91-aea2-833c-c1410a80e62a,normal,0,0,{}
+Q104651974,relationship,P3373,sibling,Q104652156,Ikki,Q104651974$e8b35acc-4ff9-30e1-e03f-d2e4382a763c,normal,0,0,{}
+Q104651974,relationship,P3373,sibling,Q104651798,Meelo,Q104651974$4cdc0013-4b1f-0a55-62c7-a43c31a8c5d4,normal,0,0,{}
+Q104651974,relationship,P3373,sibling,Q125379809,Rohan,Q104651974$c1c8a7c5-4d9e-17fa-3204-6be7d92ba4d9,normal,0,0,{}
+Q104651974,relationship,P451,unmarried partner,Q104651486,Kai,Q104651974$af73d713-4b64-9778-c0fe-631cbff22959,normal,0,0,{}
+Q104652156,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q104652156$e5a9356e-40c4-8d5e-2096-e6664439c3d8,normal,0,0,{}
+Q104652156,relationship,P22,father,Q2417573,Tenzin,Q104652156$8211ceae-4906-e68b-66f0-0263cad102f6,normal,0,0,{}
+Q104652156,relationship,P25,mother,Q125379943,Pema,Q104652156$c0f06c61-417b-46a3-84b8-76306a0c0de7,normal,0,0,{}
+Q104652156,relationship,P3373,sibling,Q104651974,Jinora,Q104652156$ed9bacdf-47ff-9b7a-1f1b-e89441fb7e98,normal,0,0,{}
+Q104652156,relationship,P3373,sibling,Q104651798,Meelo,Q104652156$94da0dbe-410a-ee83-5899-76c9f95d9bb4,normal,0,0,{}
+Q104652156,relationship,P3373,sibling,Q125379809,Rohan,Q104652156$30e09a11-47db-8ccf-279e-bb73231e3ccc,normal,0,0,{}
+Q104831857,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q104831857$0edf8fce-44c6-69e2-1240-0c9c8d79adb3,normal,0,0,{}
+Q104831857,attribute,P27,country of citizenship,Q2344484,Earth Kingdom,Q104831857$3933ae98-452d-6e0d-3c36-4a4e1895cb5d,normal,0,0,{}
+Q104831857,relationship,P25,mother,Q104831881,Suyin Beifong,Q104831857$2ed5be05-4dbf-b1ac-1c13-e0fdd7f28fa3,normal,0,0,{}
+Q104831857,relationship,P3373,sibling,Q130359057,Baatar Jr.,Q104831857$5f935e6a-4fda-ca42-c634-8bb4ad33fc10,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q104831857,relationship,P3373,sibling,Q130359059,Huan,Q104831857$b97f6b61-4535-e506-39c1-3c1c28c1f4b4,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q104831857,relationship,P3373,sibling,Q130359061,Wei,Q104831857$88bb93c3-44ff-ff9f-ff52-4eab2c504038,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q104831857,relationship,P3373,sibling,Q130359062,Wing,Q104831857$7aed57d5-4e10-417a-0d63-71bdc41f6876,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q104831857,relationship,P451,unmarried partner,Q19839921,Bolin,Q104831857$2f8c40d6-426e-c442-5255-5df06cbba499,normal,1,0,{}
+Q104831881,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q104831881$7c5410f3-4670-b5c9-03e3-b038d0858a76,normal,0,0,{}
+Q104831881,ability,P2563,superhuman feature or ability,Q104831889,metalbending,Q104831881$4c89069b-4d5a-3674-e4e6-b061388d0966,normal,0,0,{}
+Q104831881,attribute,P106,occupation,Q5716684,dancer,Q104831881$73173482-46c3-c6c1-f288-314c13f759d0,normal,0,0,{}
+Q104831881,attribute,P106,occupation,Q777952,instructor,Q104831881$f897a930-4d96-56cc-51c2-69092c4c9ef7,normal,0,0,{}
+Q104831881,relationship,P25,mother,Q12879,Toph Beifong,Q104831881$02ffcc7b-421b-f83e-afbf-4d2d54d88db6,normal,1,0,{}
+Q104831881,relationship,P26,spouse,Q104831909,Baatar,Q104831881$44d6adae-49c3-6749-80f5-f93791f6b772,normal,1,0,{}
+Q104831881,relationship,P40,child,Q104831857,Opal Beifong,Q104831881$77b33571-4871-1d08-9085-f23b819c9b68,normal,0,0,{}
+Q104831881,relationship,P40,child,Q130359059,Huan,Q104831881$7c55b6fa-4c87-3030-9b04-b32d8cf39b73,normal,0,0,{}
+Q104831881,relationship,P40,child,Q130359057,Baatar Jr.,Q104831881$64d57004-4dad-3c33-4ae2-51bb7b43298b,normal,0,0,{}
+Q104831881,relationship,P40,child,Q130359061,Wei,Q104831881$cc0bdf77-43b5-28d2-c6e4-5109f9ec5cfd,normal,0,0,{}
+Q104831881,relationship,P40,child,Q130359062,Wing,Q104831881$dbde1552-46ce-22ac-f912-b9da572dca77,normal,0,0,{}
+Q104831881,relationship,P3373,sibling,Q5976592,Lin Beifong,Q104831881$9ed9bf91-4327-8e59-ed9b-e7446ebe7e3d,normal,0,0,{}
+Q104831909,attribute,P27,country of citizenship,Q2344484,Earth Kingdom,Q104831909$4aaeb69b-41d6-8977-5800-e6708bc930bd,normal,0,0,{}
+Q104831909,attribute,P106,occupation,Q42973,architect,Q104831909$a4a73944-4d4f-5c93-8afb-3f1462c2f030,normal,0,0,{}
+Q104831909,relationship,P26,spouse,Q104831881,Suyin Beifong,Q104831909$99de03a3-4fbd-eff8-0c9b-5df0b4046294,normal,1,0,{}
+Q104831909,relationship,P40,child,Q130359057,Baatar Jr.,Q104831909$b492922b-4ba1-299a-e9cb-06fad6d37a22,normal,0,0,{}
+Q104831909,relationship,P40,child,Q130359059,Huan,Q104831909$b764c565-4691-041a-b4e9-fd799c35aaf7,normal,0,0,{}
+Q104831909,relationship,P40,child,Q104831857,Opal Beifong,Q104831909$6dd592a2-4673-0c6b-6cbc-e3995562f37f,normal,0,0,{}
+Q104831909,relationship,P40,child,Q130359061,Wei,Q104831909$ff580a06-4aba-9f71-141b-f4bb885b2261,normal,0,0,{}
+Q104831909,relationship,P40,child,Q130359062,Wing,Q104831909$b7abf7b0-4aa6-f1b6-9602-efa9dabe064f,normal,0,0,{}
+Q104832757,attribute,P172,ethnic group,Q2319572,Water Tribe,Q104832757$06e77e10-4cbe-face-0068-59e943ac0e87,normal,0,0,{}
+Q104832757,attribute,P106,occupation,Q205375,inventor,Q104832757$1061ae37-4f4b-334d-3abc-8b91a3d28f63,normal,0,0,{}
+Q104832757,attribute,P106,occupation,Q911554,business magnate,Q104832757$cee0d639-4322-e2c1-c97a-b4420d9e2f05,normal,0,0,{}
+Q104832757,relationship,P26,spouse,Q104832796,Zhu Li,Q104832757$4d1a9891-4732-c1b0-de19-0a2e745579db,normal,1,0,{}
+Q104832796,attribute,P106,occupation,Q1096316,personal assistant,Q104832796$514f9c19-4bcb-57a0-0162-465b185f92d1,normal,0,0,{}
+Q104832796,attribute,P106,occupation,Q82955,politician,Q104832796$0226d633-4420-594b-1025-2200ee414978,normal,0,0,{}
+Q104832796,relationship,P26,spouse,Q104832757,Varrick,Q104832796$f50604aa-4df3-6fd9-4f67-b75975d098e5,normal,1,0,{}
+Q104910813,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q104910813$11403299-4457-f3dc-59fb-1cf0ec96f69b,normal,0,0,{}
+Q104910813,attribute,P172,ethnic group,Q2319572,Water Tribe,Q104910813$f74f8cb3-4804-3916-d403-7a46948e27ed,normal,0,0,{}
+Q104910813,attribute,P106,occupation,Q1250916,warrior,Q104910813$f8860a14-4d9f-f2aa-f6f1-0a9ed1c90f0e,normal,0,0,{}
+Q104910813,attribute,P106,occupation,Q1259323,traditional leader or chief,Q104910813$47e9b0d7-4a8e-fffa-79bf-ec0783adb250,normal,0,0,{}
+Q104910813,relationship,P26,spouse,Q125537777,Senna,Q104910813$22bd4db3-40bb-bb3a-001c-3d62c47cd525,normal,0,0,{}
+Q104910813,relationship,P40,child,Q2536755,Korra,Q104910813$39f2eb81-4cf5-3f3b-23d8-5a4b3a0e9734,normal,0,0,{}
+Q104910813,relationship,P3373,sibling,Q104963797,Unalaq,Q104910813$612dc3cf-4b90-acae-b84f-9b695108ea91,normal,0,0,{}
+Q104963797,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q104963797$48c880a0-45f8-34a4-499d-4d70ffc7f5b4,normal,0,0,{}
+Q104963797,attribute,P172,ethnic group,Q2319572,Water Tribe,Q104963797$71319904-425b-9925-eb4b-1ca594d94af9,normal,0,0,{}
+Q104963797,membership,P463,member of,Q97195570,Red Lotus,Q104963797$e8aed433-4b95-b877-3079-73ccffd118e8,normal,0,0,{}
+Q104963797,attribute,P106,occupation,Q1259323,traditional leader or chief,Q104963797$14f69a15-4dde-5349-4ba3-52ab73171a71,normal,0,1,"{""P1366"": [{""entity-type"": ""item"", ""id"": ""Q130494430"", ""numeric-id"": 130494430}, {""entity-type"": ""item"", ""id"": ""Q130494429"", ""numeric-id"": 130494429}]}"
+Q104963797,relationship,P40,child,Q130494429,Eska,Q104963797$9b6b6bde-493e-8bc7-0532-c92ece349546,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q308194"", ""numeric-id"": 308194}]}"
+Q104963797,relationship,P40,child,Q130494430,Desna,Q104963797$0a30831e-47b1-104b-350f-bc0d555a34e8,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q177232"", ""numeric-id"": 177232}]}"
+Q104963797,relationship,P3373,sibling,Q104910813,Tonraq,Q104963797$2d66f877-4c11-618a-c8fc-979e2db9afe1,normal,0,0,{}
+Q105027826,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q105027826$f8cab254-4dc9-2e8f-2d0a-97c2e32e1463,normal,0,0,{}
+Q105027826,attribute,P106,occupation,Q4991371,soldier,Q105027826$1e10639c-49ae-937c-c444-c34df147ae86,normal,0,0,{}
+Q105027826,relationship,P22,father,Q1640011,Aang,Q105027826$31fbd44b-41ac-6a74-c7b7-1e0fcba9c0d1,normal,0,0,{}
+Q105027826,relationship,P25,mother,Q1758871,Katara,Q105027826$ccfe708a-47fc-6237-0d62-0407c6bb939d,normal,0,0,{}
+Q105027826,relationship,P3373,sibling,Q2417573,Tenzin,Q105027826$88a706c3-4b6c-4ccf-1dd2-04ea014b5b68,normal,0,0,{}
+Q105027826,relationship,P3373,sibling,Q105273534,Kya,Q105027826$d5c9a038-4dc9-54a9-7fc4-9c94dde25703,normal,0,0,{}
+Q105273534,relationship,P22,father,Q1640011,Aang,Q105273534$141270de-4fc6-8920-4332-88e1588fbab7,normal,0,0,{}
+Q105273534,relationship,P25,mother,Q1758871,Katara,Q105273534$32b3901b-4af2-888b-db19-b021be78fa09,normal,0,0,{}
+Q105273534,relationship,P3373,sibling,Q2417573,Tenzin,Q105273534$753dafc7-46c9-2cea-65e8-762da8ed400b,normal,0,0,{}
+Q105273534,relationship,P3373,sibling,Q105027826,Bumi,Q105273534$bd22e661-483d-8f20-fd20-8555ce15853b,normal,0,0,{}
+Q1122316,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q1122316$0e988297-4e47-87f4-b19d-c4703469dbd3,normal,0,0,{}
+Q1122316,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q1122316$fbe99afe-4a51-c071-9f58-43aa1bda8447,normal,0,0,{}
+Q1122316,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q1122316$900e2117-4e26-bbf8-14c9-25227e2037d6,normal,0,0,{}
+Q1122316,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q1122316$b6d2c300-4548-ec20-19e3-7888ba5b7f61,normal,0,0,{}
+Q1122316,ability,P2563,superhuman feature or ability,Q3591819,Avatar State,Q1122316$4ba9d02c-415a-76d0-1411-214865d38b5c,normal,0,0,{}
+Q1122316,attribute,P172,ethnic group,Q2319572,Water Tribe,Q1122316$58cd8f2c-4a9a-551d-6c09-2616b395f0e2,normal,0,0,{}
+Q1122316,history,P1365,replaces,Q125599249,Yangchen,Q1122316$6c2d89de-4026-e063-328c-f17f277572ca,normal,0,0,{}
+Q1122316,history,P1366,replaced by,Q12683026,Kyoshi,Q1122316$ed3cc2dd-416b-4493-4372-b682dfb333c0,normal,0,0,{}
+Q1122316,history,P3701,incarnation of,Q55686820,Avatar,Q1122316$32a3cfbf-4229-7df6-0c14-c3f96e40668a,normal,0,1,"{""P1365"": [{""entity-type"": ""item"", ""id"": ""Q125599249"", ""numeric-id"": 125599249}], ""P1366"": [{""entity-type"": ""item"", ""id"": ""Q12683026"", ""numeric-id"": 12683026}]}"
+Q1122316,attribute,P9071,character type,Q113946608,The Chosen One,Q1122316$5c504261-4a00-eb4c-7cd2-e083bbf59f96,normal,0,0,{}
+Q113227995,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q113227995$6f3da3ec-4605-9737-1eed-f4018e54f9b0,normal,0,0,{}
+Q113227995,attribute,P172,ethnic group,Q2320556,Fire Nation,Q113227995$62e53984-47fb-ee36-126a-12351d1e5df2,normal,0,0,{}
+Q113227995,membership,P463,member of,Q114099753,Order of the White Lotus,Q113227995$eeac1a89-4706-31ab-bde0-42094a8e7536,normal,0,0,{}
+Q113227995,attribute,P106,occupation,Q885444,bladesmith,Q113227995$8af39377-4ac7-40ec-d51f-8e3ebb522503,normal,0,0,{}
+Q113227995,attribute,P106,occupation,Q11397897,swordfighter,Q113227995$42d1136d-4bee-fb0a-ad0d-1511a1617f54,normal,0,0,{}
+Q113227995,attribute,P106,occupation,Q3303330,calligrapher,Q113227995$72602bdc-4c05-9bdb-4282-f5c1cfa22d06,normal,0,0,{}
+Q113227995,relationship,P802,student,Q2060477,Sokka,Q113227995$79f87fd6-478b-0e07-da67-bfd1ed0fb83e,normal,0,0,{}
+Q125149528,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q125149528$ae430587-4c09-6610-c76a-cc60581be232,normal,0,0,{}
+Q125149528,attribute,P172,ethnic group,Q2320556,Fire Nation,Q125149528$88664010-4d84-ba35-baea-95a0d4b9a90b,normal,0,0,{}
+Q125149528,attribute,P106,occupation,Q1097498,ruler,Q125149528$588d97cd-4ff8-b790-fcbd-91ef299f2540,normal,0,0,{}
+Q125149528,relationship,P22,father,Q1997841,Zuko,Q125149528$aa0f2741-4638-b15c-7e4a-e2f3583a2ea4,normal,0,0,{}
+Q125149528,relationship,P25,mother,Q18277165,Mai,Q125149528$a9dbae34-4cee-d83d-d276-f033ce4f50f6,normal,0,0,{}
+Q125149528,relationship,P40,child,Q125537676,Iroh,Q125149528$37c10b2f-4acd-34eb-37a4-6fabebf685dc,normal,0,0,{}
+Q125149528,relationship,P1038,relative,Q1995776,Azula,Q125149528$9e787400-4b59-ef37-2106-4d3c0ec384da,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q76507"", ""numeric-id"": 76507}]}"
+Q125149528,relationship,P1038,relative,Q2008721,Iroh,Q125149528$e58c58d6-41b9-e19c-4981-111bbc3d7a0a,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q3813877"", ""numeric-id"": 3813877}]}"
+Q125149528,relationship,P1038,relative,Q3887810,Ozai,Q125149528$f4c2945a-47ae-de78-5b24-9e36f1ad711b,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q19682162"", ""numeric-id"": 19682162}]}"
+Q125149528,relationship,P1038,relative,Q3552465,Ursa,Q125149528$ffe7b8b3-45c1-e86b-266a-dc64dddb7546,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q12433519"", ""numeric-id"": 12433519}]}"
+Q125149528,relationship,P1038,relative,Q3439891,Roku,Q125149528$81b0cf65-4a77-1855-51a1-7f9566ad8bff,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q58837291"", ""numeric-id"": 58837291}]}"
+Q125379809,relationship,P22,father,Q2417573,Tenzin,Q125379809$7dc541b8-40a2-ac66-e1a6-a6bb8a526b15,normal,0,0,{}
+Q125379809,relationship,P25,mother,Q125379943,Pema,Q125379809$4010bd4b-4012-1827-722d-f3b2f16179fa,normal,0,0,{}
+Q125379809,relationship,P3373,sibling,Q104651974,Jinora,Q125379809$5b9b8a7d-4a0e-ec59-9453-2e373162dd46,normal,0,0,{}
+Q125379809,relationship,P3373,sibling,Q104652156,Ikki,Q125379809$9485e158-45b2-6178-c089-08cf33bb7841,normal,0,0,{}
+Q125379809,relationship,P3373,sibling,Q104651798,Meelo,Q125379809$20162f1f-4621-5683-198d-cda0c6ae7cd5,normal,0,0,{}
+Q125379943,relationship,P26,spouse,Q2417573,Tenzin,Q125379943$8b01f57a-4a2d-09fc-1d64-59f9526a1990,normal,0,0,{}
+Q125379943,relationship,P40,child,Q104651974,Jinora,Q125379943$fcc2a5ad-4939-d085-ad1e-5f9da624694e,normal,0,0,{}
+Q125379943,relationship,P40,child,Q104652156,Ikki,Q125379943$f80e7f49-41a9-3632-de46-204d9db5eeff,normal,0,0,{}
+Q125379943,relationship,P40,child,Q104651798,Meelo,Q125379943$4e3a287b-4d75-6fb0-4bc9-4f74d5a255fe,normal,0,0,{}
+Q125379943,relationship,P40,child,Q125379809,Rohan,Q125379943$7131ff46-4d47-d19d-5d7a-3ebd246aa9a4,normal,0,0,{}
+Q125506116,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q125506116$82e87ac5-4693-27f4-a668-b136b1aebcc6,normal,0,0,{}
+Q125506116,attribute,P27,country of citizenship,Q2344484,Earth Kingdom,Q125506116$85c28a68-4bed-2a3f-9501-91a83f84019a,normal,0,0,{}
+Q125506116,attribute,P106,occupation,Q1097498,ruler,Q125506116$ffb515f4-4252-5f8a-4547-bae046b3077e,normal,0,0,{}
+Q125506116,geography,P1001,applies to jurisdiction,Q12135878,Omashu,Q125506116$01993949-31C6-486C-BE15-3187EAF1D4A2,normal,0,0,{}
+Q125506116,attribute,P39,position held,Q12097,king,Q125506116$3f43957f-4fc9-8299-49aa-eff3423b5370,normal,0,0,{}
+Q125537676,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q125537676$5e062214-4a2e-551a-fcbb-b12dc5158ad4,normal,0,0,{}
+Q125537676,attribute,P172,ethnic group,Q2320556,Fire Nation,Q125537676$a42aa6e1-4a89-470f-4376-01b2ebc28f35,normal,0,0,{}
+Q125537676,attribute,P106,occupation,Q4991371,soldier,Q125537676$77f2d689-41e5-33d7-0f0d-dea55bf04c65,normal,0,0,{}
+Q125537676,relationship,P25,mother,Q125149528,Izumi,Q125537676$0f36c981-4187-b02b-fb94-6d6766a89949,normal,0,0,{}
+Q125537676,relationship,P1038,relative,Q1997841,Zuko,Q125537676$379a0ef6-4e61-52dc-87f7-89f9ad1fe904,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q4994791"", ""numeric-id"": 4994791}]}"
+Q125537676,relationship,P1038,relative,Q1995776,Azula,Q125537676$62db4fda-483f-6508-c939-c204e459b4a6,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q11972456"", ""numeric-id"": 11972456}]}"
+Q125537676,relationship,P1038,relative,Q125149528,Izumi,Q125537676$aefa3864-4c26-e0e2-74b4-33390ce3c620,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q7560"", ""numeric-id"": 7560}]}"
+Q125537676,relationship,P1038,relative,Q2008721,Iroh,Q125537676$13499bc4-4bbf-94e2-8bfc-49fd230acfd1,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q26181623"", ""numeric-id"": 26181623}]}"
+Q125537676,relationship,P1038,relative,Q3887810,Ozai,Q125537676$8bf3327a-43b0-4c48-6098-a806987cf6ea,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q2500621"", ""numeric-id"": 2500621}]}"
+Q125537676,relationship,P1038,relative,Q3552465,Ursa,Q125537676$80d176b6-4c7c-b051-862c-2c84ed2c732a,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q2500620"", ""numeric-id"": 2500620}]}"
+Q125537777,attribute,P172,ethnic group,Q2319572,Water Tribe,Q125537777$fe717f32-4d79-430c-bba2-84f9ccfeaf2c,normal,0,0,{}
+Q125537777,relationship,P26,spouse,Q104910813,Tonraq,Q125537777$f530013e-4490-83c1-3256-ceb5e9c74188,normal,0,0,{}
+Q125537777,relationship,P40,child,Q2536755,Korra,Q125537777$77cf5c4d-4d0b-3c13-4f8f-e8fd608c2209,normal,0,0,{}
+Q125621836,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q125621836$dfab1b47-4d64-95ef-024e-8a56eace4b1b,normal,0,0,{}
+Q125621836,attribute,P172,ethnic group,Q2320556,Fire Nation,Q125621836$aa319d6a-4f69-497e-34f4-74fc36b01983,normal,0,0,{}
+Q125621836,attribute,P106,occupation,Q621613,bounty hunter,Q125621836$39eef0fa-4889-7e28-4bc6-b1f286f9c9b8,normal,0,0,{}
+Q125621893,attribute,P27,country of citizenship,Q2344484,Earth Kingdom,Q125621893$2a6d731a-4082-fc33-4121-c7783747d8ec,normal,0,0,{}
+Q125621893,geography,P551,residence,Q12135878,Omashu,Q125621893$01053b7d-4e64-568e-7f07-3077621dbfb9,normal,0,1,"{""P10663"": [{""entity-type"": ""item"", ""id"": ""Q109608844"", ""numeric-id"": 109608844}]}"
+Q12683026,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q12683026$5447aa3d-4738-6fde-ac77-2f3a1fcb8cd9,normal,0,0,{}
+Q12683026,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q12683026$db661d56-453b-a4d3-06cb-795ca5888f11,normal,0,0,{}
+Q12683026,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q12683026$ab92e53f-48cb-332a-18b8-930d490930dc,normal,0,0,{}
+Q12683026,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q12683026$384901ba-42e6-7a09-0b26-fb48ae165187,normal,0,0,{}
+Q12683026,ability,P2563,superhuman feature or ability,Q3591819,Avatar State,Q12683026$b147757c-4dea-17ba-27ac-a0a89fd9bf9e,normal,0,0,{}
+Q12683026,attribute,P27,country of citizenship,Q2344484,Earth Kingdom,Q12683026$b5d17790-43fa-64c7-dda2-c8295de31624,normal,0,0,{}
+Q12683026,history,P1365,replaces,Q1122316,Kuruk,Q12683026$155a7ee8-4f56-a7dd-d6a4-24560a6b1716,normal,0,0,{}
+Q12683026,history,P1366,replaced by,Q3439891,Roku,Q12683026$f05b74d5-4b94-da5c-f5fa-84698c9b18e7,normal,0,0,{}
+Q12683026,attribute,P106,occupation,Q777952,instructor,Q12683026$2257c476-4a2d-2766-d3d9-9c34286b2bd7,normal,0,0,{}
+Q12683026,attribute,P106,occupation,Q132050,governor,Q12683026$f0c54f53-43ff-79d3-c8dd-08fc4b0ef1ea,normal,0,0,{}
+Q12683026,attribute,P106,occupation,Q4479442,founder,Q12683026$66a3b798-4e34-b41f-a7e2-3754eea923ee,normal,0,0,{}
+Q12683026,history,P3701,incarnation of,Q55686820,Avatar,Q12683026$d69292ee-4268-4841-86cf-b07144875ce7,normal,0,1,"{""P1365"": [{""entity-type"": ""item"", ""id"": ""Q1122316"", ""numeric-id"": 1122316}], ""P1366"": [{""entity-type"": ""item"", ""id"": ""Q3439891"", ""numeric-id"": 3439891}]}"
+Q12683026,attribute,P9071,character type,Q113946608,The Chosen One,Q12683026$51acb215-4627-829b-7619-a481e6c99c86,normal,0,0,{}
+Q12687367,attribute,P106,occupation,Q484260,guru,Q12687367$eb19e518-495a-ce6e-03cf-8c1869fcfdbc,normal,0,0,{}
+Q12701488,attribute,P172,ethnic group,Q2319572,Water Tribe,Q12701488$a5d60c72-45c1-9419-c283-85c853f85b99,normal,0,0,{}
+Q12701488,relationship,P22,father,Q3930867,Arnook,Q12701488$32efaa19-4ede-d593-f18e-84c78bdc5be2,normal,0,0,{}
+Q12701488,relationship,P451,unmarried partner,Q2060477,Sokka,Q12701488$ee1a92db-471f-fda9-c4a9-e616298ce998,normal,0,0,{}
+Q12879,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q12879$31a9cfc9-4c5e-13a9-c0fa-2ccebdd8492e,normal,0,0,{}
+Q12879,ability,P2563,superhuman feature or ability,Q104831889,metalbending,Q12879$d4dad351-4ee9-d676-c640-469ac6f7fe36,normal,0,0,{}
+Q12879,attribute,P27,country of citizenship,Q2344484,Earth Kingdom,Q12879$0d382291-431d-ef12-4c96-6fc346c32ddf,normal,0,0,{}
+Q12879,attribute,P106,occupation,Q777952,instructor,Q12879$7022a478-4f0f-a367-cd48-975078e4030f,normal,0,0,{}
+Q12879,attribute,P106,occupation,Q12369333,amateur wrestler,Q12879$e6f33e29-4ae8-b343-c7bf-97fa510e3a36,normal,0,0,{}
+Q12879,attribute,P106,occupation,Q384593,police officer,Q12879$bc25e3c7-469b-c61f-2562-ae803265e67c,normal,0,0,{}
+Q12879,attribute,P106,occupation,Q1250916,warrior,Q12879$ba425155-46a0-aecc-200c-57738a14baf1,normal,0,0,{}
+Q12879,relationship,P22,father,Q142437984,Lao Beifong,Q12879$0A196451-05B2-49BB-9A94-B4629CF6C4FD,normal,1,0,{}
+Q12879,relationship,P40,child,Q5976592,Lin Beifong,Q12879$b9cb0a36-4ef8-d8bb-aa38-7c459e484f48,normal,0,0,{}
+Q12879,relationship,P40,child,Q104831881,Suyin Beifong,Q12879$f0b52ae0-445d-4546-e4a6-a8ee1ffa8058,normal,0,0,{}
+Q12879,relationship,P802,student,Q1640011,Aang,Q12879$8f515d06-44e8-b2ff-bc15-b994c49688e5,normal,0,0,{}
+Q1640011,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q1640011$e9f054b5-4b8d-bc5a-0052-c63226afdeb1,normal,0,0,{}
+Q1640011,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q1640011$a6d9d3bf-40be-e548-049f-27e3bb5d1c19,normal,0,0,{}
+Q1640011,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q1640011$9fec01f0-492d-9a36-0573-2e7612dc7328,normal,0,0,{}
+Q1640011,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q1640011$a8f8682e-4fb2-a062-f679-aeb4849b06d0,normal,0,0,{}
+Q1640011,ability,P2563,superhuman feature or ability,Q114099198,lightning redirection,Q1640011$5b7caa95-4bf4-5aa2-f681-c4fb18824bd8,normal,0,0,{}
+Q1640011,ability,P2563,superhuman feature or ability,Q12120319,energybending,Q1640011$1f378768-4f23-e97f-933e-15435ac70593,normal,1,0,{}
+Q1640011,ability,P2563,superhuman feature or ability,Q3591819,Avatar State,Q1640011$ebe5b1a4-4e3f-14b6-c5a9-a96a717403eb,normal,0,0,{}
+Q1640011,history,P1365,replaces,Q3439891,Roku,Q1640011$1fbeacc6-4ff4-b470-4a85-aa90ab0d6cf1,normal,0,0,{}
+Q1640011,history,P1366,replaced by,Q2536755,Korra,Q1640011$7832f720-4347-e195-65e0-407bac9684bb,normal,0,0,{}
+Q1640011,attribute,P106,occupation,Q733786,monk,Q1640011$22cd9d7c-49d2-5cb5-4131-616293af89cd,normal,0,0,{}
+Q1640011,attribute,P106,occupation,Q777952,instructor,Q1640011$3def1cb8-476d-a567-2b5a-eb299bf74671,normal,0,0,{}
+Q1640011,attribute,P106,occupation,Q37226,teacher,Q1640011$bc31d252-4ccb-b4aa-67d0-932bb0cae117,normal,0,0,{}
+Q1640011,attribute,P106,occupation,Q1250916,warrior,Q1640011$ef335fd8-421c-636d-9521-b2cd3b82d46f,normal,0,0,{}
+Q1640011,relationship,P26,spouse,Q1758871,Katara,Q1640011$A25AD703-1EAF-401D-A224-654642A3D32D,normal,1,0,{}
+Q1640011,relationship,P40,child,Q2417573,Tenzin,Q1640011$2153d42a-4b29-1ee2-9f89-ca47c8bd0bcf,normal,0,0,{}
+Q1640011,relationship,P40,child,Q105027826,Bumi,Q1640011$3cfeb19b-4634-6089-8457-73bcdfc91ba7,normal,0,0,{}
+Q1640011,relationship,P40,child,Q105273534,Kya,Q1640011$ee0ca922-42d9-b579-ce44-959ae03a08d2,normal,0,0,{}
+Q1640011,relationship,P1038,relative,Q104651974,Jinora,Q1640011$93733719-462d-75ed-6712-9ab01e31f99d,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q19756330"", ""numeric-id"": 19756330}]}"
+Q1640011,relationship,P1038,relative,Q104652156,Ikki,Q1640011$710d10ee-4355-6c52-fcd2-9e375b5d0a4e,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q19756330"", ""numeric-id"": 19756330}]}"
+Q1640011,relationship,P1038,relative,Q104651798,Meelo,Q1640011$728da87c-4702-f6d1-7ddb-391e5da1e748,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q11921506"", ""numeric-id"": 11921506}]}"
+Q1640011,relationship,P1038,relative,Q125379809,Rohan,Q1640011$6a65fe5c-45d5-0cd3-f071-f2232bfbaef3,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q11921506"", ""numeric-id"": 11921506}]}"
+Q1640011,relationship,P1066,student of,Q10331821,Gyatso,Q1640011$e780e09d-490f-f230-ff30-93b2f503a230,normal,0,0,{}
+Q1640011,relationship,P1066,student of,Q1758871,Katara,Q1640011$14c07c7a-4450-29aa-c9fb-d9f5a9be8c0a,normal,0,0,{}
+Q1640011,relationship,P1066,student of,Q18276080,Jeong Jeong,Q1640011$5bc8e946-4b52-1179-438d-84bc30cb390a,normal,0,0,{}
+Q1640011,relationship,P1066,student of,Q12879,Toph Beifong,Q1640011$8b96dea5-485a-d5be-cbe5-236221d5a419,normal,0,0,{}
+Q1640011,relationship,P1066,student of,Q1997841,Zuko,Q1640011$d9388419-4dbf-0241-3b71-33ec8b372b5f,normal,0,1,"{""P10663"": [{""entity-type"": ""item"", ""id"": ""Q13517027"", ""numeric-id"": 13517027}]}"
+Q1640011,relationship,P7047,enemy,Q1997841,Zuko,Q1640011$27D82485-92BB-4434-98F3-CF1097DEC493,normal,1,0,{}
+Q1640011,relationship,P7047,enemy,Q3887810,Ozai,Q1640011$4abbebab-479f-4f51-243f-4785ff9f7164,normal,0,0,{}
+Q1640011,relationship,P7047,enemy,Q1808839,Zhao,Q1640011$1896488e-4dde-e7b5-a4f0-596d1eeeeac3,normal,0,0,{}
+Q1640011,relationship,P7047,enemy,Q1995776,Azula,Q1640011$8a9482fd-4b7a-44e3-b5ab-2880f5807751,normal,0,0,{}
+Q1640011,history,P3701,incarnation of,Q55686820,Avatar,Q1640011$0f584651-4a62-cab6-99a7-9e0b726306f0,normal,0,1,"{""P1365"": [{""entity-type"": ""item"", ""id"": ""Q3439891"", ""numeric-id"": 3439891}], ""P1366"": [{""entity-type"": ""item"", ""id"": ""Q2536755"", ""numeric-id"": 2536755}]}"
+Q1640011,attribute,P9071,character type,Q113946608,The Chosen One,Q1640011$3198b789-4923-9a64-8964-4d1bf9c7664c,normal,0,0,{}
+Q1758871,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q1758871$f3b8c661-4ced-580c-a270-3696f330b640,normal,0,0,{}
+Q1758871,ability,P2563,superhuman feature or ability,Q63609589,bloodbending,Q1758871$d4bc4090-4b04-d4d4-fba4-7a72325a6b2f,normal,0,0,{}
+Q1758871,attribute,P172,ethnic group,Q2319572,Water Tribe,Q1758871$840a5ca9-42d4-c26e-e8d0-a5f01582ba64,normal,0,0,{}
+Q1758871,attribute,P106,occupation,Q777952,instructor,Q1758871$1dff6e9b-48ff-2a8a-8928-59eef1375397,normal,0,0,{}
+Q1758871,attribute,P106,occupation,Q2518689,healer,Q1758871$f1f40df4-4050-d34b-d3cd-6d6cd031b374,normal,0,0,{}
+Q1758871,attribute,P106,occupation,Q1250916,warrior,Q1758871$9f0fd26c-4b61-303b-ad46-3b49999a43ab,normal,0,0,{}
+Q1758871,relationship,P22,father,Q10293549,Hakoda,Q1758871$e8f968b7-4258-febc-15c6-53ca7dc59ef6,normal,0,0,{}
+Q1758871,relationship,P25,mother,Q125597065,Kya,Q1758871$bbd2f98e-426c-d366-45c3-18af2e474227,normal,0,0,{}
+Q1758871,relationship,P26,spouse,Q1640011,Aang,Q1758871$08816B7D-A1C4-4947-A178-5F55B028C20A,normal,1,0,{}
+Q1758871,relationship,P40,child,Q2417573,Tenzin,Q1758871$2724b9ca-4911-483d-9f82-1d373e26a7ac,normal,0,0,{}
+Q1758871,relationship,P40,child,Q105027826,Bumi,Q1758871$2eda126b-4a7b-309e-46f6-21279534f5b5,normal,0,0,{}
+Q1758871,relationship,P40,child,Q105273534,Kya,Q1758871$71c44a06-4f7d-a7b1-7a99-1d5ba61e69e1,normal,0,0,{}
+Q1758871,relationship,P3373,sibling,Q2060477,Sokka,Q1758871$9644ee0f-4ddb-f60b-cc3d-f951156b4b2d,normal,0,0,{}
+Q1758871,relationship,P802,student,Q1640011,Aang,Q1758871$7d545156-424c-e27c-9d8a-db9b448b1820,normal,0,0,{}
+Q1758871,relationship,P802,student,Q2536755,Korra,Q1758871$6477c7f4-4431-8070-eaaf-b58179dffc92,normal,0,0,{}
+Q1758871,relationship,P1066,student of,Q10293616,Hama,Q1758871$179b7a1a-4c40-28b9-682b-fcec0e27d948,normal,0,0,{}
+Q1758871,relationship,P7047,enemy,Q1995776,Azula,Q1758871$f49cf9f6-4981-0da3-9fd0-e335e3ae1908,normal,0,0,{}
+Q1758871,relationship,P7047,enemy,Q1997841,Zuko,Q1758871$06539114-421a-f8e6-565a-f067330340ca,normal,0,0,{}
+Q1808839,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q1808839$557d63ac-40ff-66ad-c679-7ac463c74bff,normal,0,0,{}
+Q1808839,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q1808839$314339f8-4bd3-dd15-ece2-37addc35107f,normal,0,0,{}
+Q1808839,attribute,P172,ethnic group,Q2320556,Fire Nation,Q1808839$080f524b-488f-edce-bdd4-0891cf543e7e,normal,0,0,{}
+Q1808839,attribute,P106,occupation,Q189290,military officer,Q1808839$1bb40af3-46b0-2477-531d-3dbfa21da4c5,normal,0,0,{}
+Q1808839,relationship,P1066,student of,Q18276080,Jeong Jeong,Q1808839$0480af62-4899-1314-7ab4-ca1b1c4bd9b4,normal,0,0,{}
+Q1808839,relationship,P7047,enemy,Q1997841,Zuko,Q1808839$2970efc5-4327-3bee-7380-922235083a11,normal,0,0,{}
+Q1808839,relationship,P7047,enemy,Q1640011,Aang,Q1808839$cc243097-4dd0-83d2-2fff-eac78a0accf4,normal,0,0,{}
+Q1808839,relationship,P7047,enemy,Q2008721,Iroh,Q1808839$ddf9aa0a-4a6e-ae18-b6fc-ad44c02ffdd5,normal,0,0,{}
+Q18276080,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q18276080$63231ad5-46f3-aa35-988a-b549e46fcc89,normal,0,0,{}
+Q18276080,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q18276080$bb030583-4e57-5e1d-b7b5-a117c34a6db4,normal,0,0,{}
+Q18276080,attribute,P172,ethnic group,Q2320556,Fire Nation,Q18276080$ddcb94f7-42b2-a3f7-03e3-a66cb52474e8,normal,0,0,{}
+Q18276080,membership,P463,member of,Q114099753,Order of the White Lotus,Q18276080$4fb8ee27-416c-0e9a-ba13-f4340fb29151,normal,0,0,{}
+Q18276080,attribute,P106,occupation,Q777952,instructor,Q18276080$cb530940-4e50-e846-e8fc-1a07e1072790,normal,0,0,{}
+Q18276080,attribute,P106,occupation,Q1251441,leader,Q18276080$edb5dab2-42eb-8118-ff4f-30f75526c27e,normal,0,0,{}
+Q18276080,attribute,P106,occupation,Q11612246,deserter,Q18276080$37e9a0e0-4b7a-f4e9-5268-a6e01739145f,normal,0,0,{}
+Q18276080,relationship,P802,student,Q1808839,Zhao,Q18276080$5cb353c4-4378-2377-817e-6021157318b2,normal,0,0,{}
+Q18276080,relationship,P802,student,Q1640011,Aang,Q18276080$b036f0e3-4918-5a92-5e70-c642acedca73,normal,0,0,{}
+Q18277165,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q18277165$c38e701a-4f78-1f99-2479-c5bf7b1d9d6e,normal,0,0,{}
+Q18277165,attribute,P172,ethnic group,Q2320556,Fire Nation,Q18277165$de11ddf8-4503-f688-6182-04989809604d,normal,0,0,{}
+Q18277165,attribute,P106,occupation,Q23835475,assistant,Q18277165$fd8ae93e-49de-39fd-2305-351cbc1aa331,normal,0,0,{}
+Q18277165,attribute,P106,occupation,Q1250916,warrior,Q18277165$901a49d7-4c0a-be17-11b7-f68e244ad4bb,normal,0,0,{}
+Q18277165,relationship,P40,child,Q125149528,Izumi,Q18277165$3374a496-4b74-6b10-3e14-7c313fcf8e56,normal,0,0,{}
+Q18277165,relationship,P451,unmarried partner,Q1997841,Zuko,Q18277165$f9632bd1-4c2e-6ba3-5fb7-5790a4f7ab32,normal,0,0,{}
+Q19007298,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q19007298$9977e9d1-4291-1412-bf39-264019b20791,normal,0,0,{}
+Q19007298,ability,P2563,superhuman feature or ability,Q63608973,lightning generation,Q19007298$bf59144d-4abb-a2f6-584b-5907655923ca,normal,0,0,{}
+Q19007298,relationship,P3373,sibling,Q19839921,Bolin,Q19007298$00ada070-48be-bef9-5682-715fa7476ce5,normal,0,0,{}
+Q19610299,relationship,P3373,sibling,Q55686787,Raava,Q19610299$ff0d0f20-4c48-b554-3bd3-fcc4cce6abac,normal,0,0,{}
+Q19839921,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q19839921$cb5ac5dd-422d-34d8-24d6-d8dcca41f0e5,normal,0,0,{}
+Q19839921,ability,P2563,superhuman feature or ability,Q113991136,lavabending,Q19839921$5d58cacc-4c7d-eb61-427f-d30083bb88a2,normal,0,0,{}
+Q19839921,relationship,P3373,sibling,Q19007298,Mako,Q19839921$1843477d-4714-56c9-880e-5e82fc0d42df,normal,0,0,{}
+Q19839921,relationship,P451,unmarried partner,Q104831857,Opal Beifong,Q19839921$139ee385-473b-ff45-190f-b27da19cb5f5,normal,1,0,{}
+Q19841105,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q19841105$a46fe3e3-408d-ed0c-d3b7-17e1cf277475,normal,0,0,{}
+Q19841105,membership,P463,member of,Q97195570,Red Lotus,Q19841105$00563b35-4713-1e4e-53a5-b75de1d501c2,normal,0,0,{}
+Q1995776,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q1995776$1d1c0439-4311-1b78-7ed6-c1ca3d1a9df1,normal,0,0,{}
+Q1995776,ability,P2563,superhuman feature or ability,Q63608973,lightning generation,Q1995776$4ce0ea6d-4394-4b47-b332-3163f06a0d06,normal,0,0,{}
+Q1995776,ability,P2563,superhuman feature or ability,Q114099198,lightning redirection,Q1995776$2dfe717e-4f31-cee7-a5a4-f6f709196cef,normal,0,1,"{""P10663"": [{""entity-type"": ""item"", ""id"": ""Q22678025"", ""numeric-id"": 22678025}]}"
+Q1995776,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q1995776$3687d4f5-4979-9188-62a5-59eda0ae62eb,normal,0,0,{}
+Q1995776,attribute,P172,ethnic group,Q2320556,Fire Nation,Q1995776$53f5700a-4d23-349f-25b3-9bcfa6fa5889,normal,0,0,{}
+Q1995776,attribute,P106,occupation,Q1250916,warrior,Q1995776$c8bd0b5e-4e26-23ff-aae2-910abbd0c53c,normal,0,0,{}
+Q1995776,relationship,P22,father,Q3887810,Ozai,Q1995776$C2A5DB7B-0202-4B56-9F10-BB65F865A33F,normal,1,0,{}
+Q1995776,relationship,P25,mother,Q3552465,Ursa,Q1995776$2573586a-4772-6d11-3d28-6e2dfa416496,normal,0,0,{}
+Q1995776,relationship,P3373,sibling,Q1997841,Zuko,Q1995776$CAA57562-650E-4883-B623-FB0D08310751,normal,0,0,{}
+Q1995776,relationship,P1038,relative,Q2008721,Iroh,Q1995776$942d1e6e-4304-0e6b-18ba-64f38f52f71f,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q6715170"", ""numeric-id"": 6715170}]}"
+Q1995776,relationship,P1038,relative,Q3439891,Roku,Q1995776$0fe66ee3-4449-199c-511a-21d279e390d0,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q2500621"", ""numeric-id"": 2500621}]}"
+Q1995776,relationship,P1038,relative,Q6054594,Sozin,Q1995776$51917c5b-4f6d-eda4-b559-ade175a7a2df,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q2500621"", ""numeric-id"": 2500621}]}"
+Q1995776,relationship,P1038,relative,Q125149528,Izumi,Q1995776$801566d4-4b0a-0f7a-484d-9e30ee8a0e8d,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q3403377"", ""numeric-id"": 3403377}]}"
+Q1995776,relationship,P1038,relative,Q125537676,Iroh,Q1995776$cd868c4d-4501-4aa0-8a73-a4640f183945,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q4113832"", ""numeric-id"": 4113832}]}"
+Q1995776,relationship,P7047,enemy,Q1640011,Aang,Q1995776$F8263E68-102C-464E-9101-B88BC7CC1611,normal,1,0,{}
+Q1995776,relationship,P7047,enemy,Q1997841,Zuko,Q1995776$db7fa3db-4962-afa9-060e-fffa3d78043b,normal,0,0,{}
+Q1995776,relationship,P7047,enemy,Q1758871,Katara,Q1995776$96c9a344-4783-f9b2-8f43-6b3faa75fa7b,normal,0,0,{}
+Q1997841,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q1997841$48d1d6a9-4d39-3242-d07e-61682443eee3,normal,0,0,{}
+Q1997841,ability,P2563,superhuman feature or ability,Q114099198,lightning redirection,Q1997841$3cf35a1b-4f74-042d-93d0-b48e46862b29,normal,0,0,{}
+Q1997841,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q1997841$a1098e71-416e-f4f2-dd11-07e2156b29c7,normal,0,0,{}
+Q1997841,attribute,P172,ethnic group,Q2320556,Fire Nation,Q1997841$9a7aaca6-4d5d-f6d7-22cf-6f856a003838,normal,0,0,{}
+Q1997841,attribute,P106,occupation,Q121998,ambassador,Q1997841$c93dd459-4b48-10b1-241a-2a258634bbf7,normal,0,0,{}
+Q1997841,attribute,P106,occupation,Q777952,instructor,Q1997841$e1689288-40e9-a7f2-37c6-05136c0041aa,normal,0,0,{}
+Q1997841,attribute,P106,occupation,Q23835475,assistant,Q1997841$f28cd493-4dde-6186-fa2f-20a8e480b3eb,normal,0,0,{}
+Q1997841,attribute,P106,occupation,Q1097498,ruler,Q1997841$3b74348e-49a9-c2d4-4f68-75dea342520b,normal,0,0,{}
+Q1997841,attribute,P106,occupation,Q1250916,warrior,Q1997841$e94dc29a-435e-f8eb-e6ee-5344fa0f56fc,normal,0,0,{}
+Q1997841,attribute,P106,occupation,Q254508,outlaw,Q1997841$a52d7b95-43ca-60c7-ace2-da1f7317f889,normal,0,0,{}
+Q1997841,attribute,P106,occupation,Q11397897,swordfighter,Q1997841$6b9fd6bd-4fff-b4dd-6c72-4dfa0faebd88,normal,0,0,{}
+Q1997841,attribute,P106,occupation,Q11573099,royalty,Q1997841$309efb51-4686-a0b9-9fc5-33ae787492ea,normal,0,0,{}
+Q1997841,attribute,P106,occupation,Q3242115,revolutionary,Q1997841$95fe2c49-4779-e95c-1486-cee64b823e68,normal,0,0,{}
+Q1997841,attribute,P106,occupation,Q3190387,vigilante,Q1997841$e22bbfb4-4446-083c-3554-8fc17754d5a9,normal,0,0,{}
+Q1997841,attribute,P106,occupation,Q4991371,soldier,Q1997841$3093fe96-485f-a3a1-aa24-6399c8f8a4d2,normal,0,0,{}
+Q1997841,attribute,P106,occupation,Q849424,sea captain,Q1997841$35008503-46bc-e9a1-d95a-5de823dfd218,normal,0,0,{}
+Q1997841,relationship,P22,father,Q3887810,Ozai,Q1997841$817f1a4b-41e8-ffe9-e439-10e0d0284536,normal,0,0,{}
+Q1997841,relationship,P25,mother,Q3552465,Ursa,Q1997841$0f44dab7-45f5-cd2c-4837-0db283929592,normal,0,0,{}
+Q1997841,relationship,P40,child,Q125149528,Izumi,Q1997841$4a0a58e7-44d7-e07b-7594-351f13b99da8,normal,0,0,{}
+Q1997841,relationship,P3373,sibling,Q1995776,Azula,Q1997841$09573F09-5E4A-4004-81B4-5A62F4A9CBB9,normal,0,0,{}
+Q1997841,relationship,P1038,relative,Q2008721,Iroh,Q1997841$11b8f90c-44e0-8944-2a59-78fd45c6aa9c,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q41805469"", ""numeric-id"": 41805469}, {""entity-type"": ""item"", ""id"": ""Q6715170"", ""numeric-id"": 6715170}]}"
+Q1997841,relationship,P1038,relative,Q3439891,Roku,Q1997841$de0d282c-42a0-eba3-d742-6b3f160d7957,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q42240727"", ""numeric-id"": 42240727}]}"
+Q1997841,relationship,P1038,relative,Q6054594,Sozin,Q1997841$24730b78-48d3-898a-53da-5439d4a5827e,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q2500621"", ""numeric-id"": 2500621}]}"
+Q1997841,relationship,P1038,relative,Q125537676,Iroh,Q1997841$b7eb7428-4d52-4477-260d-0fccc4ee09a3,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q12183411"", ""numeric-id"": 12183411}]}"
+Q1997841,relationship,P451,unmarried partner,Q2060477,Sokka,Q1997841$3dab07f6-42e4-feac-ca17-4b0aee3da50f,normal,0,0,{}
+Q1997841,relationship,P802,student,Q1640011,Aang,Q1997841$45089cb0-491d-6e31-8bd5-1b763c50f506,normal,0,0,{}
+Q1997841,relationship,P7047,enemy,Q1640011,Aang,Q1997841$8BBA81FF-9420-46B2-BFA1-14ED8726A7DB,normal,1,0,{}
+Q1997841,relationship,P7047,enemy,Q1808839,Zhao,Q1997841$4b72f5b0-4657-f695-3859-77810f2ca2ad,normal,0,0,{}
+Q1997841,relationship,P7047,enemy,Q1995776,Azula,Q1997841$3d375d2c-44bb-2938-b9a6-60bd7d831461,normal,0,0,{}
+Q1997841,relationship,P7047,enemy,Q3887810,Ozai,Q1997841$23bc27f0-4b23-6c6b-d567-1de6689a2b2c,normal,0,0,{}
+Q1997841,relationship,P7047,enemy,Q1758871,Katara,Q1997841$2ff18732-4149-b3a8-e68b-9d09edaeacf1,normal,0,0,{}
+Q1997841,relationship,P7047,enemy,Q2060477,Sokka,Q1997841$2ca87ff6-4519-2c9d-acc6-0ab02b9b06c2,normal,0,0,{}
+Q1997841,attribute,P9071,character type,Q65934439,Lone Cowboy,Q1997841$edd8b103-4f5e-ec6b-852b-d2ec8c98e185,normal,0,1,"{""P10663"": [{""entity-type"": ""item"", ""id"": ""Q9097914"", ""numeric-id"": 9097914}]}"
+Q1997841,attribute,P39,position held,Q2747456,prince,Q1997841$655C5D67-17E5-4673-9DBF-B5F00CA21F30,normal,0,0,{}
+Q1997841,attribute,P39,position held,Q12097,king,Q1997841$a7e2a305-4226-e0bc-eaac-54f3d918cf7e,normal,0,1,"{""P7528"": [{""entity-type"": ""item"", ""id"": ""Q402401"", ""numeric-id"": 402401}]}"
+Q2008721,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q2008721$cbf96494-4da1-930c-f2b1-215835c7f96a,normal,0,0,{}
+Q2008721,ability,P2563,superhuman feature or ability,Q63608973,lightning generation,Q2008721$a8643d5d-42d0-1007-87c6-40255398c1b1,normal,0,0,{}
+Q2008721,ability,P2563,superhuman feature or ability,Q114099198,lightning redirection,Q2008721$0216e9e6-497c-f915-010a-2c5c9c2445d3,normal,0,0,{}
+Q2008721,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q2008721$8cde87d5-4065-3d38-f034-face12d5eae2,normal,0,0,{}
+Q2008721,attribute,P172,ethnic group,Q2320556,Fire Nation,Q2008721$d8272d4b-4328-a340-eedb-df506e179c50,normal,0,0,{}
+Q2008721,membership,P463,member of,Q114099753,Order of the White Lotus,Q2008721$98db0a2f-4638-c986-230e-8e600c952032,normal,0,0,{}
+Q2008721,attribute,P106,occupation,Q777952,instructor,Q2008721$2b5d6406-46c9-8513-ab0d-150a11c0bea9,normal,0,0,{}
+Q2008721,attribute,P106,occupation,Q4479442,founder,Q2008721$e7275141-4526-81d0-6f63-f243b39b4a34,normal,0,0,{}
+Q2008721,attribute,P106,occupation,Q1862087,prisoner,Q2008721$49f0b2bc-4ac8-eac2-0eaa-e672403b6dea,normal,0,0,{}
+Q2008721,attribute,P106,occupation,Q4991371,soldier,Q2008721$dd96d817-4471-191f-c53a-5dadbb6d3762,normal,0,0,{}
+Q2008721,relationship,P3373,sibling,Q3887810,Ozai,Q2008721$149a27d4-475d-deb9-efb4-51024054dc79,normal,0,0,{}
+Q2008721,relationship,P1038,relative,Q1997841,Zuko,Q2008721$c0bad3ef-4777-8683-1750-b0d9cb6c01b6,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q23045211"", ""numeric-id"": 23045211}]}"
+Q2008721,relationship,P1038,relative,Q1995776,Azula,Q2008721$63a642de-4f86-4c0f-0f35-ee97bf91d3c2,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q23045278"", ""numeric-id"": 23045278}]}"
+Q2008721,relationship,P1038,relative,Q6054594,Sozin,Q2008721$c63b8324-4d1c-ccb2-013c-488aa77d14df,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q19682162"", ""numeric-id"": 19682162}]}"
+Q2008721,relationship,P1038,relative,Q125149528,Izumi,Q2008721$8d5eea48-4ff6-fd6a-c68c-a6f35c655b35,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q4113830"", ""numeric-id"": 4113830}]}"
+Q2008721,relationship,P7047,enemy,Q1808839,Zhao,Q2008721$ae37ccb0-4cd0-9d66-a488-cb8815cd3ea3,normal,0,0,{}
+Q2060477,attribute,P172,ethnic group,Q2319572,Water Tribe,Q2060477$ce2782e5-446a-8f49-9ab7-ee2681b5aca2,normal,0,0,{}
+Q2060477,attribute,P106,occupation,Q1250916,warrior,Q2060477$64a05d28-4676-5180-a02d-791da130225e,normal,0,0,{}
+Q2060477,attribute,P106,occupation,Q82955,politician,Q2060477$b0664a41-4cf6-daae-f426-b4150d53d4e6,normal,0,0,{}
+Q2060477,attribute,P106,occupation,Q1259323,traditional leader or chief,Q2060477$e8f89575-4461-d1d6-c153-0358a1317ebe,normal,0,0,{}
+Q2060477,attribute,P106,occupation,Q11397897,swordfighter,Q2060477$b12de617-4937-cc65-9738-daa4b2b2c7be,normal,0,0,{}
+Q2060477,relationship,P22,father,Q10293549,Hakoda,Q2060477$ec9d441f-47b2-0743-c88f-c1c54a8c1ed2,normal,0,0,{}
+Q2060477,relationship,P25,mother,Q125597065,Kya,Q2060477$f52d77a2-4a79-9784-0909-3f077b8b59c7,normal,0,0,{}
+Q2060477,relationship,P3373,sibling,Q1758871,Katara,Q2060477$c4ab7104-4c5e-e7ca-3dbb-f037d8f492d0,normal,0,0,{}
+Q2060477,relationship,P451,unmarried partner,Q12701488,Yue,Q2060477$f206ebb1-4feb-eefd-e8a7-40ec8b415a8f,normal,0,0,{}
+Q2060477,relationship,P451,unmarried partner,Q12337660,Suki,Q2060477$2d38cc97-49aa-f4e2-7a00-6c3b80e5678b,normal,0,0,{}
+Q2060477,relationship,P1066,student of,Q113227995,Piandao,Q2060477$76ae4b47-4f76-761a-371f-8f6882a3a6b3,normal,0,0,{}
+Q2060477,relationship,P7047,enemy,Q1997841,Zuko,Q2060477$4B903D6B-6373-418D-8AF5-EBDDB37A022C,normal,1,0,{}
+Q21233533,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q21233533$680f4710-4a5c-66a5-90e5-b620bf13ac46,normal,0,0,{}
+Q21233533,ability,P2563,superhuman feature or ability,Q104831889,metalbending,Q21233533$df5025a1-40a9-dca5-af9e-23df4837eb7d,normal,0,0,{}
+Q21233533,attribute,P106,occupation,Q5716684,dancer,Q21233533$2c0a15a6-4aa8-4a0e-9d29-4bf82c179400,normal,0,0,{}
+Q21233533,attribute,P106,occupation,Q680928,guard,Q21233533$bfecafbc-4441-da3d-bbed-a099a37ffb60,normal,0,0,{}
+Q2417573,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q2417573$fa814323-4682-4fd5-0c70-7e0c380fa4b6,normal,0,0,{}
+Q2417573,relationship,P22,father,Q1640011,Aang,Q2417573$3a3e7381-4dc7-6f50-77be-8477365c9898,normal,0,0,{}
+Q2417573,relationship,P25,mother,Q1758871,Katara,Q2417573$6442942d-41ad-9bde-4627-070b19f569c1,normal,0,0,{}
+Q2417573,relationship,P26,spouse,Q125379943,Pema,Q2417573$f3596220-4ee8-b26e-269f-bcfeff2d4f64,normal,0,0,{}
+Q2417573,relationship,P40,child,Q104651974,Jinora,Q2417573$e6617502-4b77-5a23-6a7e-b494515de9a1,normal,0,0,{}
+Q2417573,relationship,P40,child,Q104652156,Ikki,Q2417573$d304f70b-4056-76c2-5bf4-e042b46d6168,normal,0,0,{}
+Q2417573,relationship,P40,child,Q104651798,Meelo,Q2417573$965d20d9-4178-3aae-e84b-fabf2d228586,normal,0,0,{}
+Q2417573,relationship,P40,child,Q125379809,Rohan,Q2417573$2a722756-46c9-a9e0-95f8-0065a5cb19c1,normal,0,0,{}
+Q2417573,relationship,P3373,sibling,Q105027826,Bumi,Q2417573$e58a7349-4360-f0db-4955-1eff368511a3,normal,0,0,{}
+Q2417573,relationship,P3373,sibling,Q105273534,Kya,Q2417573$11e13e5d-4f0e-0da2-40ba-883a01033a86,normal,0,0,{}
+Q2417573,relationship,P802,student,Q2536755,Korra,Q2417573$618e5d0f-44f9-9542-5675-7acc97a6b349,normal,0,0,{}
+Q2536755,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q2536755$ac3763d6-40c4-4749-e55f-95f30b8bcf60,normal,0,0,{}
+Q2536755,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q2536755$2bf18838-40a2-08ce-224e-9b7b01f34f92,normal,0,0,{}
+Q2536755,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q2536755$d737158b-460d-c2d4-38fd-d6ad4c01f472,normal,0,0,{}
+Q2536755,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q2536755$b3aebe5c-473e-916b-f5d3-fa244cc645e6,normal,0,0,{}
+Q2536755,ability,P2563,superhuman feature or ability,Q12120319,energybending,Q2536755$3a219cd0-49b6-b772-439e-5b06fc3df0d1,normal,1,0,{}
+Q2536755,ability,P2563,superhuman feature or ability,Q104831889,metalbending,Q2536755$0c166a62-4ae1-eb9d-7807-366616709378,normal,0,0,{}
+Q2536755,ability,P2563,superhuman feature or ability,Q3591819,Avatar State,Q2536755$777ddaca-4862-044c-e0eb-e4bd850a60ab,normal,0,0,{}
+Q2536755,attribute,P172,ethnic group,Q2319572,Water Tribe,Q2536755$6317d46f-443f-aab6-a7b5-c9ae17fef122,normal,0,0,{}
+Q2536755,history,P1365,replaces,Q1640011,Aang,Q2536755$08b913ee-49a5-37f5-f401-b5e26f3f1d60,normal,0,0,{}
+Q2536755,relationship,P22,father,Q104910813,Tonraq,Q2536755$8791c4f8-416f-0726-2090-d1d7a83909b9,normal,0,0,{}
+Q2536755,relationship,P25,mother,Q125537777,Senna,Q2536755$0d021e33-470a-cd19-30c6-e1c55b5ddce8,normal,0,0,{}
+Q2536755,relationship,P451,unmarried partner,Q6389561,Asami Sato,Q2536755$24480d2e-4d28-5f70-5a90-f5177abd71ec,normal,0,1,"{""P10663"": [{""entity-type"": ""item"", ""id"": ""Q28532730"", ""numeric-id"": 28532730}]}"
+Q2536755,relationship,P1066,student of,Q2417573,Tenzin,Q2536755$acae4b3b-46bf-b6b5-2313-35d401ce4688,normal,0,0,{}
+Q2536755,relationship,P1066,student of,Q1758871,Katara,Q2536755$48adfbf2-4e64-fc9e-1d27-e76e61b6e563,normal,0,0,{}
+Q2536755,history,P3701,incarnation of,Q55686820,Avatar,Q2536755$e81dd0a5-4064-1093-8d52-ff5f65fb0492,normal,0,1,"{""P155"": [{""entity-type"": ""item"", ""id"": ""Q1640011"", ""numeric-id"": 1640011}]}"
+Q3243375,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q3243375$39e59816-48bd-b4e5-3134-9bd1ff42e20e,normal,0,0,{}
+Q3243375,attribute,P172,ethnic group,Q2320556,Fire Nation,Q3243375$dd3ba339-4b6b-e43f-4cf8-49422ebb2692,normal,0,0,{}
+Q3243375,attribute,P106,occupation,Q11957145,acrobat,Q3243375$53348b1b-460b-e78f-a46b-f0fe19edf651,normal,0,0,{}
+Q3243375,attribute,P106,occupation,Q1250916,warrior,Q3243375$d45b986e-4bb2-076a-6c39-b98696ed9622,normal,0,0,{}
+Q3439891,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q3439891$bf7c119e-4da2-792b-a6d2-3b7124176f74,normal,0,0,{}
+Q3439891,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q3439891$ec296cec-48d0-c7e7-042f-8a9e2d6bdf43,normal,0,0,{}
+Q3439891,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q3439891$19448040-4692-0c17-f5aa-a97a34299b39,normal,0,0,{}
+Q3439891,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q3439891$e7ca3d1c-4a29-c31c-0d0e-3c8b94a1661a,normal,0,0,{}
+Q3439891,ability,P2563,superhuman feature or ability,Q113991136,lavabending,Q3439891$5d8d3463-445f-a887-a4f9-1f1ff97c47c2,normal,0,0,{}
+Q3439891,ability,P2563,superhuman feature or ability,Q3591819,Avatar State,Q3439891$3f95b8d7-42e8-c100-ad4c-ef9e0d63785b,normal,0,0,{}
+Q3439891,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q3439891$04dd548c-4b6a-f014-92b5-052809bef935,normal,0,0,{}
+Q3439891,attribute,P172,ethnic group,Q2320556,Fire Nation,Q3439891$dade7f9c-4a5a-097a-d957-897519f2a5f4,normal,0,0,{}
+Q3439891,history,P1365,replaces,Q12683026,Kyoshi,Q3439891$bafb35da-409b-1d8d-eb60-5ae5c46c1a95,normal,0,0,{}
+Q3439891,history,P1366,replaced by,Q1640011,Aang,Q3439891$56634444-4ac2-86d4-caf2-f345bbacd616,normal,0,0,{}
+Q3439891,attribute,P106,occupation,Q1250916,warrior,Q3439891$15d82b7b-484c-e56c-633c-6fee6a4ae8af,normal,0,0,{}
+Q3439891,relationship,P1038,relative,Q3552465,Ursa,Q3439891$b4c8e8c1-411e-563b-5353-b22709e27180,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q19756330"", ""numeric-id"": 19756330}]}"
+Q3439891,relationship,P1038,relative,Q1997841,Zuko,Q3439891$1d367dd3-45d7-dfe6-d4b2-9bc50e8b108a,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q19680017"", ""numeric-id"": 19680017}]}"
+Q3439891,relationship,P1038,relative,Q1995776,Azula,Q3439891$7c0eb852-4f36-91df-d529-444350ff9669,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q13183045"", ""numeric-id"": 13183045}]}"
+Q3439891,relationship,P1038,relative,Q125149528,Izumi,Q3439891$31c0ba97-4058-bd23-af14-3e38783bd8a3,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q42297295"", ""numeric-id"": 42297295}]}"
+Q3439891,relationship,P7047,enemy,Q6054594,Sozin,Q3439891$1165573c-4703-00f1-ca8c-4457fe44b830,normal,0,0,{}
+Q3439891,history,P3701,incarnation of,Q55686820,Avatar,Q3439891$59e2fd58-430c-8c4b-6109-77420cc7c207,normal,0,1,"{""P1365"": [{""entity-type"": ""item"", ""id"": ""Q12683026"", ""numeric-id"": 12683026}], ""P1366"": [{""entity-type"": ""item"", ""id"": ""Q1640011"", ""numeric-id"": 1640011}]}"
+Q3439891,attribute,P9071,character type,Q113946608,The Chosen One,Q3439891$aaa9e4dd-48ba-9aed-bfb4-5c933dc03f39,normal,0,0,{}
+Q3552465,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q3552465$e259c1aa-45c9-0ec4-6a6e-17a5f9aeb1b0,normal,0,0,{}
+Q3552465,attribute,P172,ethnic group,Q2320556,Fire Nation,Q3552465$157a0cb6-4c2b-9c8a-cd95-5f86b037c47a,normal,0,0,{}
+Q3552465,attribute,P106,occupation,Q3133901,herbalist,Q3552465$a858739d-4fb7-821f-f2fe-ac6629f4b3e0,normal,0,0,{}
+Q3552465,attribute,P106,occupation,Q2259451,stage actor,Q3552465$6f6d83d8-47a2-3471-d959-8b407fb93328,normal,0,0,{}
+Q3552465,relationship,P26,spouse,Q3887810,Ozai,Q3552465$4f38838d-40d2-2dd7-d1ff-5b7b73404cc1,normal,0,0,{}
+Q3552465,relationship,P40,child,Q1997841,Zuko,Q3552465$6c301089-45d8-a711-e200-64ca8aedf532,normal,0,0,{}
+Q3552465,relationship,P40,child,Q1995776,Azula,Q3552465$c98361fb-4125-a79c-0491-ef56c3f52045,normal,0,0,{}
+Q3552465,relationship,P1038,relative,Q3439891,Roku,Q3552465$b1c537a0-4129-6af4-fe86-d8b90266b5bc,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q4994791"", ""numeric-id"": 4994791}]}"
+Q3887810,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q3887810$4edb2fcb-4c01-cfaf-f941-f53a86b1f119,normal,0,0,{}
+Q3887810,ability,P2563,superhuman feature or ability,Q63608973,lightning generation,Q3887810$4811451e-4b61-dc94-2744-713ec8916907,normal,0,0,{}
+Q3887810,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q3887810$9f31a0d1-4f2c-4036-2c09-a68a122eb870,normal,0,0,{}
+Q3887810,attribute,P172,ethnic group,Q2320556,Fire Nation,Q3887810$905d6438-4e6b-e02b-0134-3c6e8319ad10,normal,0,0,{}
+Q3887810,attribute,P106,occupation,Q1097498,ruler,Q3887810$e77c8ee6-4fff-cc31-67d8-2c8dfcbc330a,normal,0,0,{}
+Q3887810,relationship,P26,spouse,Q3552465,Ursa,Q3887810$618eeaff-4e86-10be-0f00-38d771c3a6fc,normal,0,0,{}
+Q3887810,relationship,P40,child,Q1995776,Azula,Q3887810$e0e16ddb-4bcd-3059-d7c7-dae1f2915b39,normal,0,0,{}
+Q3887810,relationship,P40,child,Q1997841,Zuko,Q3887810$816c2cf0-4849-e28f-7e71-d625a56f9b4a,normal,0,0,{}
+Q3887810,relationship,P3373,sibling,Q2008721,Iroh,Q3887810$e211a848-41af-2576-f9f0-2e1ca4fd83e1,normal,0,0,{}
+Q3887810,relationship,P1038,relative,Q125149528,Izumi,Q3887810$33bd6bbe-4cab-ba6c-cb28-de0a8e4842bb,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q19756330"", ""numeric-id"": 19756330}]}"
+Q3887810,relationship,P1038,relative,Q6054594,Sozin,Q3887810$63cda9e5-471e-d12b-9bfa-a06ec95a6216,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q19682162"", ""numeric-id"": 19682162}]}"
+Q3887810,relationship,P7047,enemy,Q1640011,Aang,Q3887810$0b6e8dfc-4edf-12bf-a1e3-9f93d2d9aa20,normal,0,0,{}
+Q3887810,relationship,P7047,enemy,Q1997841,Zuko,Q3887810$f67ff6e7-45b0-e1fc-f91f-c3e1dd694882,normal,0,0,{}
+Q3930867,attribute,P172,ethnic group,Q2319572,Water Tribe,Q3930867$cd8cc350-414a-9f22-aea0-f4f5b9f171e4,normal,0,0,{}
+Q3930867,attribute,P106,occupation,Q1259323,traditional leader or chief,Q3930867$aff53e10-4db5-7d26-57f2-3de5eb16bed3,normal,0,0,{}
+Q3930867,relationship,P40,child,Q12701488,Yue,Q3930867$3f66efae-46b8-9e88-c6f8-2957d4d6a091,normal,0,0,{}
+Q555242,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q555242$9593260b-4579-854e-d24f-984a777e93f3,normal,0,0,{}
+Q555242,ability,P2563,superhuman feature or ability,Q63609589,bloodbending,Q555242$d48de34e-4a1e-e3d0-fb20-b11d8dbac5b8,normal,0,0,{}
+Q555242,attribute,P172,ethnic group,Q2319572,Water Tribe,Q555242$27ae6224-4b56-69ae-ca37-9a815b063dc9,normal,0,0,{}
+Q555242,relationship,P3373,sibling,Q6139061,Tarrlok,Q555242$cf87e186-4e8d-e9c2-f263-64f89b5bb41c,normal,0,0,{}
+Q55686773,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q55686773$4d9376b0-47d9-b736-5ce4-ccc4caccf747,normal,0,0,{}
+Q55686773,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q55686773$f55e1aee-4953-60ae-487e-1f205bd194e1,normal,0,0,{}
+Q55686773,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q55686773$42342e34-4ad6-8de3-fb41-181131371691,normal,0,0,{}
+Q55686773,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q55686773$b9299c47-4efb-3f07-a2b4-7b85c5e17321,normal,0,0,{}
+Q55686773,ability,P2563,superhuman feature or ability,Q12120319,energybending,Q55686773$43c163e4-49ba-7535-64af-cbceabf33250,normal,0,0,{}
+Q55686773,ability,P2563,superhuman feature or ability,Q3591819,Avatar State,Q55686773$37375dc3-487d-9c85-bf7e-2274bb872b6c,normal,0,0,{}
+Q55686773,history,P3701,incarnation of,Q55686820,Avatar,Q55686773$5cc34af0-462a-be0d-1021-1b076b5410b7,normal,1,1,"{""P1545"": [""1""]}"
+Q55686787,relationship,P3373,sibling,Q19610299,Vaatu,Q55686787$d2e77b5b-4b86-b204-0d9c-f91e41815a8c,normal,0,0,{}
+Q5976592,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q5976592$6500375a-4236-b839-95d5-27b2fa81af5e,normal,0,0,{}
+Q5976592,ability,P2563,superhuman feature or ability,Q104831889,metalbending,Q5976592$88c82a7b-4f41-71d2-744d-8dd323787ab7,normal,0,0,{}
+Q5976592,attribute,P106,occupation,Q384593,police officer,Q5976592$fca3a0f6-ea10-4a06-8117-7ba22316e133,normal,1,0,{}
+Q5976592,relationship,P25,mother,Q12879,Toph Beifong,Q5976592$fc832bc6-4cee-765e-ed9b-b41e0b39e2d8,normal,0,0,{}
+Q5976592,relationship,P3373,sibling,Q104831881,Suyin Beifong,Q5976592$efe3a8a3-447e-7f58-b3f0-23a0414630bf,normal,0,0,{}
+Q6054594,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q6054594$067fe301-43b5-39b4-0d37-b51d64d883a4,normal,0,0,{}
+Q6054594,attribute,P27,country of citizenship,Q2320556,Fire Nation,Q6054594$e98e18e9-46f3-4407-b7d0-2e01758bd619,normal,0,0,{}
+Q6054594,attribute,P172,ethnic group,Q2320556,Fire Nation,Q6054594$d18aabbf-4805-29d9-3604-bc2e100e246d,normal,0,0,{}
+Q6054594,attribute,P106,occupation,Q1097498,ruler,Q6054594$2AB97394-EF96-43A0-B82C-E7075E9320DE,normal,0,0,{}
+Q6054594,relationship,P1038,relative,Q3887810,Ozai,Q6054594$e2afcc4b-4c90-9d4b-4709-483abfaca383,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q15657883"", ""numeric-id"": 15657883}]}"
+Q6054594,relationship,P1038,relative,Q2008721,Iroh,Q6054594$ff27b46e-4588-6052-9e32-9eb406595a00,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q15657883"", ""numeric-id"": 15657883}]}"
+Q6054594,relationship,P1038,relative,Q1997841,Zuko,Q6054594$170396d1-43ef-9e5a-9383-9bf3b74b80e1,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q19680017"", ""numeric-id"": 19680017}]}"
+Q6054594,relationship,P1038,relative,Q1995776,Azula,Q6054594$6ac218f0-42a7-743d-f915-a740640042a1,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q13183045"", ""numeric-id"": 13183045}]}"
+Q6054594,relationship,P7047,enemy,Q3439891,Roku,Q6054594$77b2794d-4fae-c0bc-6bd9-66b68e5ef309,normal,0,0,{}
+Q6139061,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q6139061$2fb9304c-4ed6-6177-99b0-23e7f075a26d,normal,0,0,{}
+Q6139061,ability,P2563,superhuman feature or ability,Q63609589,bloodbending,Q6139061$40071fea-40f5-9061-5247-23661a9dce97,normal,0,0,{}
+Q6139061,relationship,P3373,sibling,Q555242,Amon,Q6139061$1eb9ec1a-4756-d8b2-f2d1-4bc4fb3374e0,normal,0,0,{}
+Q6389561,attribute,P106,occupation,Q911554,business magnate,Q6389561$97DAD887-B676-4558-83B8-C8B49AF308AC,normal,1,0,{}
+Q6389561,relationship,P22,father,Q104699335,Hiroshi Sato,Q6389561$c59b8eaf-4b5d-8896-a9c6-22dbac7d12e0,normal,0,0,{}
+Q6389561,relationship,P451,unmarried partner,Q2536755,Korra,Q6389561$229ca238-45b6-8dc8-f6c7-a29de1df43d1,normal,0,0,{}
+Q104699335,attribute,P106,occupation,Q43845,businessperson,Q104699335$643400bc-46d2-3f7e-ba96-d6bfc6efe0a0,normal,0,0,{}
+Q104699335,attribute,P106,occupation,Q81096,engineer,Q104699335$4ff39700-42b2-421c-ff67-6be0df939327,normal,0,0,{}
+Q104699335,attribute,P106,occupation,Q205375,inventor,Q104699335$804ff990-43c2-16f7-59ae-d05c35115f10,normal,0,0,{}
+Q104699335,relationship,P40,child,Q6389561,Asami Sato,Q104699335$78b4e9ea-4d00-d66d-dbb1-89f5279ae463,normal,0,0,{}
+Q113228240,attribute,P27,country of citizenship,Q2344484,Earth Kingdom,Q113228240$69dafc09-481d-bf6c-9e2b-7931395e66cc,normal,0,0,{}
+Q113228240,geography,P551,residence,Q12135878,Omashu,Q113228240$79e7394f-4fe4-55ba-88fa-c7878b4f92b4,normal,1,1,"{""P10663"": [{""entity-type"": ""item"", ""id"": ""Q109608844"", ""numeric-id"": 109608844}]}"
+Q113228240,attribute,P106,occupation,Q205375,inventor,Q113228240$07cfac12-4336-03f2-1d28-d472dca5e40a,normal,0,0,{}
+Q113228240,attribute,P106,occupation,Q81096,engineer,Q113228240$2715dc62-4f87-93f6-6b6e-be2a6ac473dd,normal,0,0,{}
+Q12337660,attribute,P27,country of citizenship,Q2344484,Earth Kingdom,Q12337660$796CD341-1208-4BC2-B7BD-25C5B04F94D7,normal,0,0,{}
+Q12337660,attribute,P106,occupation,Q1250916,warrior,Q12337660$cb8f8b8c-4a6e-a5d5-2e98-cd32a7a1fce2,normal,0,0,{}
+Q12337660,attribute,P106,occupation,Q851436,bodyguard,Q12337660$6a2c9fa1-4bd7-d594-1317-adcdafdaf35e,normal,0,1,"{""P10663"": [{""entity-type"": ""item"", ""id"": ""Q16453000"", ""numeric-id"": 16453000}]}"
+Q12337660,relationship,P451,unmarried partner,Q2060477,Sokka,Q12337660$1ab7ec33-4943-602f-85d8-8cecd68e7ec8,normal,0,0,{}
+Q125597065,relationship,P26,spouse,Q10293549,Hakoda,Q125597065$54e60739-4077-d7bb-3127-4d6c3cc02b8f,normal,0,0,{}
+Q125597065,relationship,P40,child,Q2060477,Sokka,Q125597065$64cca367-49bf-2db4-7d73-63b0a9e26756,normal,0,0,{}
+Q125597065,relationship,P40,child,Q1758871,Katara,Q125597065$3c4dc1b8-45b0-e429-0d54-f362a5977480,normal,0,0,{}
+Q125597065,relationship,P1038,relative,Q105027826,Bumi,Q125597065$511b743d-4b61-9f79-0190-4fda429d9aee,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q11921506"", ""numeric-id"": 11921506}]}"
+Q125597065,relationship,P1038,relative,Q105273534,Kya,Q125597065$c48e354c-43c9-cb7a-ae59-e01d86e6045c,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q19756330"", ""numeric-id"": 19756330}]}"
+Q125597065,relationship,P1038,relative,Q2417573,Tenzin,Q125597065$8c9ac825-4a55-e69d-dfa0-a65cb6a25240,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q11921506"", ""numeric-id"": 11921506}]}"
+Q125597065,relationship,P1038,relative,Q104651974,Jinora,Q125597065$74fcf317-49bc-5d3c-9c79-432b9d19b7d9,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q13183045"", ""numeric-id"": 13183045}]}"
+Q125597065,relationship,P1038,relative,Q104652156,Ikki,Q125597065$df6a8299-4788-6c85-0c34-1ccc35d6c40f,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q13183045"", ""numeric-id"": 13183045}]}"
+Q125597065,relationship,P1038,relative,Q104651798,Meelo,Q125597065$43c3921e-4513-e247-3d14-f64ede1c81f6,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q19680017"", ""numeric-id"": 19680017}]}"
+Q125597065,relationship,P1038,relative,Q125379809,Rohan,Q125597065$7d42108b-4773-3e83-32c5-08a9a9f1f8da,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q19680017"", ""numeric-id"": 19680017}]}"
+Q125599249,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q125599249$6c29fb4d-4bc1-3b7b-ea0e-4e316f7cbfaa,normal,0,0,{}
+Q125599249,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q125599249$ebeda8e9-4bfd-d67e-57e8-cd4b8d149450,normal,0,0,{}
+Q125599249,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q125599249$14b62e8e-4ba0-45ec-2b04-b1fa53809792,normal,0,0,{}
+Q125599249,ability,P2563,superhuman feature or ability,Q10751042,firebending,Q125599249$b1e256b6-40a5-4f6c-d552-7dd5eafe44a4,normal,0,0,{}
+Q125599249,ability,P2563,superhuman feature or ability,Q3591819,Avatar State,Q125599249$e93f4eed-41e5-8fa9-e95b-a8ead72cc098,normal,0,0,{}
+Q125599249,attribute,P172,ethnic group,Q2324970,Air Nomads,Q125599249$f41ce2ab-4175-25ac-3137-84df9b304fa4,normal,0,0,{}
+Q125599249,history,P1366,replaced by,Q1122316,Kuruk,Q125599249$5ad933be-4e05-a2b6-026b-585e2b0fbe52,normal,0,0,{}
+Q125599249,history,P3701,incarnation of,Q55686820,Avatar,Q125599249$b52fca12-48cf-0790-dc08-17743a09941d,normal,0,1,"{""P1366"": [{""entity-type"": ""item"", ""id"": ""Q1122316"", ""numeric-id"": 1122316}]}"
+Q130359057,relationship,P22,father,Q104831909,Baatar,Q130359057$3592e34a-47c2-65c0-ec8f-7c849508cb68,normal,0,0,{}
+Q130359057,relationship,P25,mother,Q104831881,Suyin Beifong,Q130359057$f17206cf-492c-2adf-ee25-6ea8690002d8,normal,0,0,{}
+Q130359057,relationship,P3373,sibling,Q104831857,Opal Beifong,Q130359057$397d1f82-46fc-5884-b87a-b90df50b8d62,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q595094"", ""numeric-id"": 595094}]}"
+Q130359057,relationship,P3373,sibling,Q130359059,Huan,Q130359057$78e45a94-4939-3f0f-5310-e1f6ba2a02c3,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q130359057,relationship,P3373,sibling,Q130359061,Wei,Q130359057$691a1db5-4e9a-137f-fa3c-cb6e9ca1e3d6,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q130359057,relationship,P3373,sibling,Q130359062,Wing,Q130359057$ebd7f8e5-4de8-bb27-4b64-1fe0a32e1a9d,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q130359059,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q130359059$f8c75382-4c44-7889-e7b0-0074b4f37a7d,normal,0,0,{}
+Q130359059,ability,P2563,superhuman feature or ability,Q104831889,metalbending,Q130359059$9937452c-4aad-fccc-4b93-b40758070101,normal,0,0,{}
+Q130359059,relationship,P22,father,Q104831909,Baatar,Q130359059$012ad91a-463c-f982-dfb2-cde6217752b6,normal,0,0,{}
+Q130359059,relationship,P25,mother,Q104831881,Suyin Beifong,Q130359059$752d31b4-4211-631a-99a4-5571b7463076,normal,0,0,{}
+Q130359059,relationship,P3373,sibling,Q104831857,Opal Beifong,Q130359059$fdedd87f-4530-0bea-1371-7eaf9a70a2c1,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q595094"", ""numeric-id"": 595094}]}"
+Q130359059,relationship,P3373,sibling,Q130359057,Baatar Jr.,Q130359059$5ff2aa5d-4e89-e07f-20bf-02b02a957789,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q130359059,relationship,P3373,sibling,Q130359061,Wei,Q130359059$c517b595-4b66-a008-eaee-c4f7fc15b77e,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q130359059,relationship,P3373,sibling,Q130359062,Wing,Q130359059$8d36cadf-401f-a77e-3716-a94d23e43e77,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q130359061,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q130359061$73c47456-4d86-1295-5b65-1cb9a12a1893,normal,0,0,{}
+Q130359061,ability,P2563,superhuman feature or ability,Q104831889,metalbending,Q130359061$075ff092-4e7b-f99a-15c8-1be6247517be,normal,0,0,{}
+Q130359061,relationship,P22,father,Q104831909,Baatar,Q130359061$3b189ed1-43b7-0c4c-1acf-e3463d8ddad5,normal,0,0,{}
+Q130359061,relationship,P25,mother,Q104831881,Suyin Beifong,Q130359061$69538942-4230-a1db-b599-11f8ae228ead,normal,0,0,{}
+Q130359061,relationship,P3373,sibling,Q104831857,Opal Beifong,Q130359061$0d0be3b1-4c6d-8dd3-b68f-584a2dc7b260,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q595094"", ""numeric-id"": 595094}]}"
+Q130359061,relationship,P3373,sibling,Q130359057,Baatar Jr.,Q130359061$f2911410-4dd3-124a-d3d6-0a9e5a2e4a5d,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q130359061,relationship,P3373,sibling,Q130359059,Huan,Q130359061$84b4c112-42e5-b180-568b-b488bccbb94e,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q130359061,relationship,P3373,sibling,Q130359062,Wing,Q130359061$96357d2a-4f78-fb48-cfac-bacc1a5084d5,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q108714555"", ""numeric-id"": 108714555}]}"
+Q130359062,ability,P2563,superhuman feature or ability,Q4187263,earthbending,Q130359062$8978e7d6-4e1a-5447-3c4d-eff48b484ce6,normal,0,0,{}
+Q130359062,ability,P2563,superhuman feature or ability,Q104831889,metalbending,Q130359062$a97b4ca7-417e-377d-dc04-6cb1ded78e99,normal,0,0,{}
+Q130359062,relationship,P22,father,Q104831909,Baatar,Q130359062$ee6f6920-420c-8596-d0d4-411bda32effa,normal,0,0,{}
+Q130359062,relationship,P25,mother,Q104831881,Suyin Beifong,Q130359062$6541c1e0-4234-fcbd-860b-4d43fb570775,normal,0,0,{}
+Q130359062,relationship,P3373,sibling,Q104831857,Opal Beifong,Q130359062$b4ebe6e3-452d-5ee7-78c7-b0befe7a78c9,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q595094"", ""numeric-id"": 595094}]}"
+Q130359062,relationship,P3373,sibling,Q130359057,Baatar Jr.,Q130359062$0249bb93-4068-7841-4b22-511dbf1d3f00,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q130359062,relationship,P3373,sibling,Q130359059,Huan,Q130359062$77dad72f-45ff-85ad-5005-6d2e11c01785,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q10861465"", ""numeric-id"": 10861465}]}"
+Q130359062,relationship,P3373,sibling,Q130359061,Wei,Q130359062$0ec97a21-48b6-5291-5043-e68b92489c6d,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q108714555"", ""numeric-id"": 108714555}]}"
+Q130494429,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q130494429$2a56d7d7-4fef-2be4-6164-8831c063b362,normal,0,0,{}
+Q130494429,attribute,P172,ethnic group,Q2319572,Water Tribe,Q130494429$4ca2b643-4728-2008-a236-8fda9736fb14,normal,0,0,{}
+Q130494429,attribute,P106,occupation,Q1259323,traditional leader or chief,Q130494429$a3869588-49d4-42f2-9136-bbe140f7ff4f,normal,0,1,"{""P1365"": [{""entity-type"": ""item"", ""id"": ""Q104963797"", ""numeric-id"": 104963797}]}"
+Q130494429,relationship,P22,father,Q104963797,Unalaq,Q130494429$42493d1e-4b9a-21ab-8f97-d57accfff9af,normal,0,0,{}
+Q130494429,relationship,P3373,sibling,Q130494430,Desna,Q130494429$e42b5bab-439c-d028-0977-25d5b40a09de,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q108714555"", ""numeric-id"": 108714555}]}"
+Q130494430,ability,P2563,superhuman feature or ability,Q388864,waterbending,Q130494430$c2df6fbc-415e-31d8-978a-c5d41b064253,normal,0,0,{}
+Q130494430,attribute,P172,ethnic group,Q2319572,Water Tribe,Q130494430$0af396d0-495b-3187-cc9d-32344cda4b4e,normal,0,0,{}
+Q130494430,attribute,P106,occupation,Q1259323,traditional leader or chief,Q130494430$7ea6ba2f-4eda-933c-2c1c-a09b640d616f,normal,0,1,"{""P1365"": [{""entity-type"": ""item"", ""id"": ""Q104963797"", ""numeric-id"": 104963797}]}"
+Q130494430,relationship,P22,father,Q104963797,Unalaq,Q130494430$e0656a0f-4cf3-b5ec-0032-25dc68ea2d6c,normal,0,0,{}
+Q130494430,relationship,P3373,sibling,Q130494429,Eska,Q130494430$b264fc9d-42b1-4c5b-f3a2-4944040163fc,normal,0,1,"{""P1039"": [{""entity-type"": ""item"", ""id"": ""Q108714611"", ""numeric-id"": 108714611}]}"
+Q142437984,relationship,P40,child,Q12879,Toph Beifong,Q142437984$1448F857-43B4-4D66-BF59-02A9CF5EFC99,normal,1,0,{}
+Q2735569,ability,P2563,superhuman feature or ability,Q10751025,airbending,Q2735569$30899a6f-46ae-8f49-8c9d-1193cdc86cc5,normal,0,0,{}
+Q115725879,geography,P17,country,Q2344484,Earth Kingdom,Q115725879$0bad84c6-4abf-040f-a02c-57579b439d94,normal,1,0,{}
+Q12079910,geography,P17,country,Q2344484,Earth Kingdom,Q12079910$6d247ad7-4bc7-6f51-b0bf-2aa915657163,normal,1,0,{}
+Q12135344,geography,P17,country,Q2344484,Earth Kingdom,Q12135344$80a9f3c0-4dec-848c-dcd4-168261cfa672,normal,0,0,{}
+Q12135344,geography,P131,located in administrative entity,Q12079910,Ba Sing Se,Q12135344$e213253a-42fe-4fbe-ecf2-bf993a697b6d,normal,0,0,{}
+Q12135878,geography,P17,country,Q2344484,Earth Kingdom,Q12135878$5ed2acef-4f71-6607-663f-89a255f41960,normal,1,0,{}
+Q2344484,geography,P36,capital,Q12079910,Ba Sing Se,Q2344484$9b4f1ec9-4c0e-942c-2a09-80b0cb639b69,normal,0,0,{}
+Q6106046,geography,P36,capital,Q72725873,Republic City,Q6106046$2AE46009-8411-4386-B6D7-0D84A2AABEF8,normal,1,0,{}
+Q72725873,geography,P17,country,Q6106046,United Republic of Nations,Q72725873$10c17225-483f-1e68-09be-6204dec0db53,normal,0,0,{}
+Q72725873,geography,P131,located in administrative entity,Q6106046,United Republic of Nations,Q72725873$96eac11c-4845-4775-ae74-0bec9fd29253,normal,0,0,{}

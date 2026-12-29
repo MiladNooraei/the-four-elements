@@ -1,0 +1,10 @@
+series,book,episodes,summary_tokens,median_summary_tokens,episodes_with_name_match,episodes_with_place_match
+ATLA,All,61,4206,67,61,30
+ATLA,Water,20,1706,88.5,20,10
+ATLA,Earth,20,1367,68.5,20,13
+ATLA,Fire,21,1133,53,21,7
+LOK,All,52,801,15.0,49,16
+LOK,Air,12,174,14.0,11,2
+LOK,Spirits,14,217,15.0,14,3
+LOK,Change,13,192,14,11,2
+LOK,Balance,13,218,18,13,9

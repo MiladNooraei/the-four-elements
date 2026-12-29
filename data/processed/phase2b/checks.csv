@@ -1,0 +1,20 @@
+subject,property,target,source,locator,url,basis,statement,assessment
+Q1758871,P3373,Q2060477,O,Aang Book 1,https://www.avatarstudiosofficial.com/timeline/,official,Q1758871$9644ee0f-4ddb-f60b-cc3d-f951156b4b2d,corroborated
+Q2060477,P3373,Q1758871,O,Aang Book 1,https://www.avatarstudiosofficial.com/timeline/,official,Q2060477$c4ab7104-4c5e-e7ca-3dbb-f037d8f492d0,corroborated
+Q1997841,P3373,Q1995776,O,Aang Book 2,https://www.avatarstudiosofficial.com/timeline/,official,Q1997841$09573F09-5E4A-4004-81B4-5A62F4A9CBB9,corroborated
+Q1995776,P3373,Q1997841,O,Aang Book 2,https://www.avatarstudiosofficial.com/timeline/,official,Q1995776$CAA57562-650E-4883-B623-FB0D08310751,corroborated
+Q21233533,P2563,Q104831889,O,Korra Book 4,https://www.avatarstudiosofficial.com/timeline/,official,Q21233533$df5025a1-40a9-dca5-af9e-23df4837eb7d,corroborated
+Q1758871,P2563,Q388864,TV,ATLA-B01-E01,https://www.tvmaze.com/episodes/51716/avatar-the-last-airbender-1x01-book-one-water-chapter-one-the-boy-in-the-iceberg,synopsis,Q1758871$f3b8c661-4ced-580c-a270-3696f330b640,corroborated
+Q1640011,P1066,Q1758871,TV,ATLA-B01-E09,https://www.tvmaze.com/episodes/51724/avatar-the-last-airbender-1x09-book-one-water-chapter-nine-the-waterbending-scroll,synopsis,Q1640011$14c07c7a-4450-29aa-c9fb-d9f5a9be8c0a,corroborated
+Q2536755,P1066,Q2417573,W,Tenzin,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary,Q2536755$acae4b3b-46bf-b6b5-2313-35d401ce4688,corroborated
+Q125537676,P25,Q125149528,W,Iroh II,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary,Q125537676$0f36c981-4187-b02b-fb94-6d6766a89949,corroborated
+Q130359061,P25,Q104831881,W,Wei and Wing,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary,Q130359061$69538942-4230-a1db-b599-11f8ae228ead,corroborated
+Q130359062,P25,Q104831881,W,Wei and Wing,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary,Q130359062$6541c1e0-4234-fcbd-860b-4d43fb570775,corroborated
+Q130359061,P22,Q104831909,W,Wei and Wing,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary,Q130359061$3b189ed1-43b7-0c4c-1acf-e3463d8ddad5,corroborated
+Q130359062,P22,Q104831909,W,Wei and Wing,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary,Q130359062$ee6f6920-420c-8596-d0d4-411bda32effa,corroborated
+Q19841105,P463,Q97195570,W,Zaheer,https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters,secondary,Q19841105$00563b35-4713-1e4e-53a5-b75de1d501c2,corroborated
+Q1122316,P1365,Q125599249,O,Era order,https://www.avatarstudiosofficial.com/timeline/,official,Q1122316$6c2d89de-4026-e063-328c-f17f277572ca,order_consistent
+Q12683026,P1365,Q1122316,O,Era order,https://www.avatarstudiosofficial.com/timeline/,official,Q12683026$155a7ee8-4f56-a7dd-d6a4-24560a6b1716,order_consistent
+Q3439891,P1365,Q12683026,O,Era order,https://www.avatarstudiosofficial.com/timeline/,official,Q3439891$bafb35da-409b-1d8d-eb60-5ae5c46c1a95,order_consistent
+Q1640011,P1365,Q3439891,O,Era order,https://www.avatarstudiosofficial.com/timeline/,official,Q1640011$1fbeacc6-4ff4-b470-4a85-aa90ab0d6cf1,order_consistent
+Q2536755,P1365,Q1640011,O,Era order,https://www.avatarstudiosofficial.com/timeline/,official,Q2536755$08b913ee-49a5-37f5-f401-b5e26f3f1d60,order_consistent

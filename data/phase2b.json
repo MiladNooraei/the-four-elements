@@ -1,0 +1,76 @@
+{
+  "baseline_sha256": "2d6522fec435394f50ad2bf880897c01b3b4774866403c63f0ed1e8c12bf92f2",
+  "evidence": {
+    "characters.csv": "25cefd7e5bb8e65beb4ff7b751b2620ed62a3cdf6d9352d783cc34b37d26aa08",
+    "checks.csv": "c597de985147e020dc570033a50ac1956746333e4b67e6dbe02592f57f7a68da",
+    "episode_roles.csv": "dacb068da3043c1b16591585df332e4a08934eb166a07cccc1bde88c2de1f46e",
+    "events.csv": "496795939c5eee42929d7b688db16f3c5146da362d002350b7e6de3cdc211638",
+    "facts.csv": "8dafd31a426bdcc621988e0d9c71541360a762897d9dc54b3c1bbc9dff5bb4f9"
+  },
+  "inputs": [
+    {
+      "license": "CC BY-SA 4.0",
+      "sha256": "b3c241763eea75d4a3ef5fbee6c91c9c4b4d2a1fac7fd1a4e46920fa88e9554b",
+      "url": "https://api.tvmaze.com/shows/555/episodes",
+      "utc": "2026-12-29T07:33:27.560010+00:00"
+    },
+    {
+      "license": "CC BY-SA 4.0",
+      "sha256": "e793c9062563ec9508eecc3ae51edc5d6d32decdc2698bd73358482c2ff559d4",
+      "url": "https://api.tvmaze.com/shows/178/episodes",
+      "utc": "2026-12-29T07:33:28.757494+00:00"
+    }
+  ],
+  "outputs": {
+    "book_claims": {
+      "bytes": 7223,
+      "rows": 93,
+      "sha256": "0dcaec490297fed1e30b66479819a12bcee43b33dd202c9cc3021cb889e54e85"
+    },
+    "characters": {
+      "bytes": 10221,
+      "rows": 100,
+      "sha256": "0598da40895cc36f29201c2da8dd7ca222195a37e20de5829cfb8e6f01cb47ed"
+    },
+    "checks": {
+      "bytes": 3398,
+      "rows": 19,
+      "sha256": "c06805b44cd829e0671cb9ce41a4b34e846a3a86f0d95f3cfe0a700e9bd55b58"
+    },
+    "episode_roles": {
+      "bytes": 2476,
+      "rows": 17,
+      "sha256": "9a71c7d80c29641c07458b7f7328884ea5c33e33d6cc992352be294dc6284652"
+    },
+    "events": {
+      "bytes": 1437,
+      "rows": 11,
+      "sha256": "781a2438cb5a70991208c50e2cb8adf4fa7d78b5c0439e92aafbce2ff12dfb09"
+    },
+    "facts": {
+      "bytes": 5707,
+      "rows": 46,
+      "sha256": "0090a6ad1542cad2da4964cba0cd703c8a66672352926612df16537f39a3ed73"
+    },
+    "mentions": {
+      "bytes": 41881,
+      "rows": 292,
+      "sha256": "3315a1ce8b61b0cf1a0a7424fa47cf71a9f7ff3a4a3e2ed76fd6aebc207abe5c"
+    },
+    "place_mentions": {
+      "bytes": 8066,
+      "rows": 61,
+      "sha256": "32803ad16b36a0e8491a36dd7bc1aa642e5374f131f0bd4e0cc18f4ff1a5c076"
+    },
+    "synopsis_coverage": {
+      "bytes": 2600,
+      "rows": 113,
+      "sha256": "f037a406362132823f6cbcd45945b19455c598c6463af15a088c1a8ceb44e0f7"
+    }
+  },
+  "references": {
+    "O": "https://www.avatarstudiosofficial.com/timeline/",
+    "W": "https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters"
+  },
+  "reviewed": "2026-12-29"
+}

@@ -1,0 +1,61 @@
+{
+  "api": "https://avatar.fandom.com/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=Transcript%3ABeginnings%2C+Part+1%7CTranscript%3AA+New+Spiritual+Age%7CTranscript%3ANight+of+a+Thousand+Stars%7CTranscript%3AA+Breath+of+Fresh+Air%7CTranscript%3AThe+Calling",
+  "utc": "2026-12-29T08:02:00.459924+00:00",
+  "recovered": [
+    {
+      "episode": "LOK-B03-E01",
+      "revision": 3043544,
+      "timestamp": "2026-10-11T17:00:15Z",
+      "url": "https://avatar.fandom.com/wiki/Transcript:A_Breath_of_Fresh_Air?oldid=3043544",
+      "speaker_rows": 179,
+      "stage_rows": 37,
+      "empty": 0,
+      "recap_match": true,
+      "sha256": "1ec5fa6953fc757f39832ce25a5bd956d6712d3c9f8eb76cfe1fdb950b3d3b4d"
+    },
+    {
+      "episode": "LOK-B02-E10",
+      "revision": 3040711,
+      "timestamp": "2026-10-03T16:51:46Z",
+      "url": "https://avatar.fandom.com/wiki/Transcript:A_New_Spiritual_Age?oldid=3040711",
+      "speaker_rows": 126,
+      "stage_rows": 30,
+      "empty": 0,
+      "recap_match": true,
+      "sha256": "c965b0e86d9d350971adcf2ae87b61eab8a3f151fae10a47c26e0cb357907943"
+    },
+    {
+      "episode": "LOK-B02-E07",
+      "revision": 3063138,
+      "timestamp": "2026-12-13T05:58:09Z",
+      "url": "https://avatar.fandom.com/wiki/Transcript:Beginnings,_Part_1?oldid=3063138",
+      "speaker_rows": 171,
+      "stage_rows": 48,
+      "empty": 0,
+      "recap_match": true,
+      "sha256": "724ef181a768078133ef66a8b7eaa0dc193f83c61a3109907a61c2ab4618fa0c"
+    },
+    {
+      "episode": "LOK-B02-E11",
+      "revision": 3040719,
+      "timestamp": "2026-10-03T16:52:21Z",
+      "url": "https://avatar.fandom.com/wiki/Transcript:Night_of_a_Thousand_Stars?oldid=3040719",
+      "speaker_rows": 158,
+      "stage_rows": 48,
+      "empty": 0,
+      "recap_match": true,
+      "sha256": "3148094ea0da7645b265118b8086dedc445f9ba59bb9253caa6cf701578015d3"
+    },
+    {
+      "episode": "LOK-B04-E04",
+      "revision": 3040520,
+      "timestamp": "2026-10-03T16:25:00Z",
+      "url": "https://avatar.fandom.com/wiki/Transcript:The_Calling?oldid=3040520",
+      "speaker_rows": 190,
+      "stage_rows": 40,
+      "empty": 0,
+      "recap_match": true,
+      "sha256": "62902c9fc5db322e17444a8532508246704c5ecb76b43a6494116a1e63490493"
+    }
+  ]
+}

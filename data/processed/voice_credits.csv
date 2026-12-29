@@ -1,0 +1,33 @@
+series,id,name,url,person,candidate,status
+ATLA,85926,Aang,https://www.tvmaze.com/characters/85926/avatar-the-last-airbender-aang,49189,Q1640011,candidate
+ATLA,85927,Katara,https://www.tvmaze.com/characters/85927/avatar-the-last-airbender-katara,13037,Q1758871,candidate
+ATLA,85928,Sokka,https://www.tvmaze.com/characters/85928/avatar-the-last-airbender-sokka,49190,Q2060477,candidate
+ATLA,85930,Zuko,https://www.tvmaze.com/characters/85930/avatar-the-last-airbender-zuko,5463,Q1997841,candidate
+ATLA,85931,Appa,https://www.tvmaze.com/characters/85931/avatar-the-last-airbender-appa,35564,Q2735569,candidate
+ATLA,85932,Momo,https://www.tvmaze.com/characters/85932/avatar-the-last-airbender-momo,35564,Q13650192,candidate
+ATLA,85933,Iroh,https://www.tvmaze.com/characters/85933/avatar-the-last-airbender-iroh,49192,,ambiguous
+ATLA,85933,Iroh,https://www.tvmaze.com/characters/85933/avatar-the-last-airbender-iroh,49196,,ambiguous
+ATLA,85929,Toph Beifong,https://www.tvmaze.com/characters/85929/avatar-the-last-airbender-toph-beifong,49191,Q12879,candidate
+ATLA,85934,Azula,https://www.tvmaze.com/characters/85934/avatar-the-last-airbender-azula,86522,Q1995776,candidate
+ATLA,85935,Mai,https://www.tvmaze.com/characters/85935/avatar-the-last-airbender-mai,49193,Q18277165,candidate
+ATLA,85936,Ty Lee,https://www.tvmaze.com/characters/85936/avatar-the-last-airbender-ty-lee,49194,Q3243375,candidate
+ATLA,978677,Gran Gran,https://www.tvmaze.com/characters/978677/avatar-the-last-airbender-gran-gran,6500,,unmatched
+LOK,48993,Korra,https://www.tvmaze.com/characters/48993/the-legend-of-korra-korra,31761,Q2536755,candidate
+LOK,49183,Bolin,https://www.tvmaze.com/characters/49183/the-legend-of-korra-bolin,8814,Q19839921,candidate
+LOK,49194,Mako,https://www.tvmaze.com/characters/49194/the-legend-of-korra-mako,14341,Q19007298,candidate
+LOK,49199,Tenzin,https://www.tvmaze.com/characters/49199/the-legend-of-korra-tenzin,18455,Q2417573,candidate
+LOK,112680,Asami Sato,https://www.tvmaze.com/characters/112680/the-legend-of-korra-asami-sato,1387,Q6389561,candidate
+LOK,550132,Pabu,https://www.tvmaze.com/characters/550132/the-legend-of-korra-pabu,35564,Q105441464,candidate
+LOK,50123,Lin Beifong,https://www.tvmaze.com/characters/50123/the-legend-of-korra-lin-beifong,26769,Q5976592,candidate
+LOK,550131,Naga,https://www.tvmaze.com/characters/550131/the-legend-of-korra-naga,35564,,unmatched
+LOK,50126,Jinora,https://www.tvmaze.com/characters/50126/the-legend-of-korra-jinora,27859,Q104651974,candidate
+LOK,56218,Iknik Blackstone Varrick,https://www.tvmaze.com/characters/56218/the-legend-of-korra-iknik-blackstone-varrick,20505,Q104832757,candidate
+LOK,50129,Bumi,https://www.tvmaze.com/characters/50129/the-legend-of-korra-bumi,14359,,ambiguous
+LOK,56216,Tonraq,https://www.tvmaze.com/characters/56216/the-legend-of-korra-tonraq,5299,Q104910813,candidate
+LOK,56217,Unalaq,https://www.tvmaze.com/characters/56217/the-legend-of-korra-unalaq,10981,Q104963797,candidate
+LOK,84296,Kya,https://www.tvmaze.com/characters/84296/the-legend-of-korra-kya,17144,,ambiguous
+LOK,550133,Suyin Beifong,https://www.tvmaze.com/characters/550133/the-legend-of-korra-suyin-beifong,16218,Q104831881,candidate
+LOK,550134,Zaheer,https://www.tvmaze.com/characters/550134/the-legend-of-korra-zaheer,5730,Q19841105,candidate
+LOK,56219,Amon,https://www.tvmaze.com/characters/56219/the-legend-of-korra-amon,25381,Q555242,candidate
+LOK,550130,Kuvira,https://www.tvmaze.com/characters/550130/the-legend-of-korra-kuvira,32610,Q21233533,candidate
+LOK,56215,Tarrlok,https://www.tvmaze.com/characters/56215/the-legend-of-korra-tarrlok,35564,Q6139061,candidate

@@ -1,0 +1,47 @@
+subject,relation,target,source,locator
+C001,ability,earthbending,TV,ATLA-B01-E06
+C004,kind,spirit,TV,ATLA-B02-E10
+C004,ally,Unalaq,W,Wan Shi Tong
+C006,kind,spirit,W,Hei Bai
+C007,guide,Roku,W,Fang
+C008,office,Ba Sing Se,W,Grand Secretariat Long Feng
+C009,mother_of,Toph Beifong,W,Poppy Beifong
+C010,mentor,Toph Beifong,W,Master Yu
+C010,ability,earthbending,W,Master Yu
+C011,ability,earthbending,W,The Boulder
+C012,mentor,Aang,W,Aang
+C012,ability,waterbending,W,Master Pakku
+C012,affiliation,Northern Water Tribe,W,Master Pakku
+C012,spouse,Kanna,W,Master Pakku
+C014,opponent,Kyoshi,O,Kyoshi peninsula
+C015,office,United Republic of Nations,W,President Raiko
+C016,great_nephew_of,Hou-Ting,W,Prince Wu
+C017,daughter_of,Kuei,W,Earth Queen Hou-Ting
+C017,office,Earth Kingdom,W,Earth Queen Hou-Ting
+C018,companion,Korra,W,Naga
+C019,kind,spirit,W,Aye-aye Spirit
+C019,guardian,Spirit Oasis,W,Aye-aye Spirit
+C020,ability,waterbending,W,Ming-Hua
+C020,ally,Zaheer,W,Ming-Hua
+C020,member,Red Lotus,W,Ming-Hua
+C021,ability,earthbending,W,Ghazan
+C021,ability,lavabending,W,Ghazan
+C021,member,Red Lotus,W,Ghazan
+C021,ally,Zaheer,W,Ghazan
+C022,ability,firebending,W,P'Li
+C022,ability,combustionbending,W,P'Li
+C022,ally,Zaheer,W,P'Li
+C023,ability,waterbending,W,Tahno
+C023,captain,Wolf-bats,W,Tahno
+C024,role,pro-bending announcer,W,Shiro Shinobi
+C025,ability,earthbending,W,Aiwei
+C025,adviser,Suyin Beifong,W,Aiwei
+Q21233533,leader,Earth Empire,O,Korra Book 4
+Q1640011,affiliation,Air Nomads,O,Aang Book 1
+Q3439891,childhood_friend,Sozin,O,Roku and Sozin
+Q19841105,leader,Red Lotus,W,Zaheer
+Q2536755,opponent,Red Lotus,O,Korra Book 3
+Q2536755,opponent,Kuvira,TV,LOK-B04-E06
+Q1997841,cofounder,United Republic of Nations,W,Zuko
+Q1640011,cofounder,United Republic of Nations,W,Zuko
+Q19610299,kind,spirit,O,Wan and Vaatu

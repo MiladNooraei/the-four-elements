@@ -1,0 +1,68 @@
+# The Four Elements
+
+An independent study of how dialogue shifts across the three books of *Avatar: The Last Airbender* and the four books of *The Legend of Korra*. The analytical foundation is complete. This repository contains Python workflows, source records, validation results and compact aggregate datasets. Frontend work and deployment are outside this phase.
+
+[Full analytical report](docs/phase4_report.md) · [Aggregate data](data/public/analysis.json) · [Field guide](data/public/README.md) · [Source audit](docs/data_source_audit.md)
+
+## Coverage
+
+| Animated series | Books | Episodes with substantial dialogue | Speaker-labelled rows | Word tokens |
+|---|---:|---:|---:|---:|
+| Avatar: The Last Airbender | 3 | 61/61 | 9,992 | 115,289 |
+| The Legend of Korra | 4 | 52/52 | 8,444 | 109,923 |
+| **Total** | **7** | **113/113** | **18,436** | **225,212** |
+
+Five Korra chapters initially contained only a recap. The recovery workflow matched each opening to its existing record and incorporated the main transcript table once. The current JSON supersedes the 108-episode screening results in the historical CSVs. All 113 episode IDs have substantial text, but full fidelity to the recordings remains unverified. Seven Havens is deferred.
+
+## Findings
+
+- Zuko's share of spoken words rose from 4.43% in Earth to 14.37% in Fire. Tenzin's fell from 10.11% in Air to 2.80% in Balance. Both changes persisted in episode-level resampling.
+- Aang and Korra accounted for 15.42% and 15.54% of their respective series' words. Dialogue volume measures speech, not popularity, screen time or character development.
+- *City of Walls and Secrets* and *The Earth Queen* were the closest cross-series pair by TF-IDF cosine similarity. Similarity measures shared vocabulary and can suggest chapters worth comparing.
+- The five-component topic model was the most stable of three tested resolutions. Sentiment agreement with contextual stage cues was too weak to support emotional trajectories.
+
+## Methods and limits
+
+The pipeline maps episode keys, separates stage directions, resolves aliases by series and episode, and preserves ambiguous and collective labels. Provisional character IDs cover 82.5% of ATLA rows and 87.1% of Korra rows. Shares retain unresolved speakers in the denominator. Recaps, transcription conventions and differing episode lengths can affect comparisons.
+
+Analyses include episode-block bootstrapping, expected vocabulary diversity at 200 words, distinctive term rates, six concept dictionaries, TF-IDF similarity, truncated SVD, nonnegative matrix factorization and VADER diagnostics. The two-dimensional projection lost most local neighbors, so the dataset uses full-space links. See [model checks](data/processed/model_checks.json) and [contrast intervals](data/processed/contrasts.json).
+
+## Reproduction
+
+Run from the repository root. Tested with Python 3.13.2 on macOS. Keep Python assertions enabled. These commands install dependencies and check the distributed snapshots without fetching transcripts.
+
+```sh
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-phase4.txt
+python -m pip check
+python scripts/validate.py
+python scripts/phase3.py
+PYTHONPATH=scripts python -m unittest discover -s tests
+```
+
+The Phase 3 command rebuilds synopsis coverage only. The tests check the saved Phase 4 aggregates and use synthetic parser fixtures. All requirements for the analytical workflow are in [requirements-phase4.txt](requirements-phase4.txt), which includes [requirements.txt](requirements.txt).
+
+### Private rebuild
+
+Full reproduction requires separate lawful access to the exact private inputs. Keep them in a protected, non-synced workspace. The repository does not include transcripts, line-level reviews, serialized dialogue objects, caches or fitted model files. Do not run external pickles.
+
+With authorised access only, the acquisition helpers are `scripts/fetch_local.py` for the pinned source files and `scripts/recover.py` for the five MediaWiki revisions. Skip network retrieval when the private caches are present. Run the following offline sequence with the virtual environment active.
+
+```sh
+python scripts/local_study.py
+python scripts/prepare4.py
+python scripts/analysis4.py
+python scripts/check4.py
+PYTHONPATH=scripts python -m unittest discover -s tests
+```
+
+The first command creates a private audit directory and refreshes the historical coverage tables. Preparation checks episode and revision alignment. The last two analysis scripts regenerate the JSON and diagnostics. Source availability, package versions and numerical libraries can affect reproducibility. Historical metadata refresh instructions are in the [data guide](data/README.md).
+
+## Attribution and distribution
+
+- [Avery Robbins' Appa](https://github.com/averyrobbins1/appa) via [TidyTuesday](https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-08-11) supplied Aang dialogue. [BrunoBVR/projectATLA](https://github.com/BrunoBVR/projectATLA) supplied Korra dialogue and an Aang cross-check. See [input hashes](data/dialogue_sources.json).
+- Avatar Wiki contributors supplied the five [recovered revisions](data/phase4_sources.json). The wiki reports CC BY-SA for eligible contributions.
+- [TVmaze](https://www.tvmaze.com/api#licensing) episode and cast metadata were selected, normalized and aggregated under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikidata contributors](https://www.wikidata.org/wiki/Wikidata:Licensing) supplied CC0 structured claims. See [metadata provenance](data/provenance.json), [secondary evidence](data/phase2b.json) and [attribution notes](data/README.md).
+
+Repository and software licences, attribution and public access do not clear underlying television rights. The [rights assessment](docs/dialogue_decision.md) documents unresolved questions. Only non-reconstructive analytical outputs are prepared for possible publication. Review source terms and output rights separately before release. Never serve the repository, private inputs or intermediate files.

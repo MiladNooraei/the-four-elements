@@ -1,0 +1,18 @@
+episode_id,id,role,source,locator
+ATLA-B02-E05,Q12683026,actor in historical account,O,Kyoshi and Chin
+ATLA-B02-E05,C014,opponent in historical account,O,Kyoshi and Chin
+ATLA-B03-E06,Q3439891,actor in historical account,O,Roku and Sozin
+ATLA-B03-E06,Q6054594,actor in historical account,O,Roku and Sozin
+LOK-B02-E07,Q55686773,actor in historical account,O,Wan
+LOK-B02-E08,Q55686773,actor in historical account,O,Wan and Vaatu
+LOK-B02-E08,Q19610299,opponent in historical account,O,Wan and Vaatu
+ATLA-B01-E06,C001,earthbending practice,TV,ATLA-B01-E06
+ATLA-B01-E09,Q1758871,teacher,TV,ATLA-B01-E09
+ATLA-B01-E09,Q1640011,learner,TV,ATLA-B01-E09
+ATLA-B02-E10,C004,library guardian,TV,ATLA-B02-E10
+LOK-B02-E01,Q2536755,festival attendee,TV,LOK-B02-E01
+LOK-B04-E01,Q104651486,community aid,TV,LOK-B04-E01
+LOK-B04-E01,Q104831857,community aid,TV,LOK-B04-E01
+LOK-B04-E01,Q19841105,past incident referenced,TV,LOK-B04-E01
+LOK-B04-E06,Q21233533,opponent,TV,LOK-B04-E06
+LOK-B04-E06,Q2536755,opponent,TV,LOK-B04-E06
