@@ -11,3 +11,9 @@ dist/
 !/src/assets/grove.webp
 !/src/assets/library.webp
 !/src/assets/covers.webp
+!/src/assets/hall.webp
+!/src/assets/portraits-0.webp
+!/src/assets/portraits-1.webp
+!/src/assets/portraits-2.webp
+!/src/assets/portraits-3.webp
+!/src/assets/faces/[0-9]*.webp

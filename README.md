@@ -1,8 +1,14 @@
 # The Four Elements
 
-An independent study of how dialogue shifts across the three books of *Avatar: The Last Airbender* and the four books of *The Legend of Korra*. The analytical foundation is complete. This repository contains Python workflows, source records, validation results and compact aggregate datasets. Frontend work and deployment are outside this phase.
+An independent study of how dialogue shifts across the three books of *Avatar: The Last Airbender* and the four books of *The Legend of Korra*. The analytical foundation is complete. This repository contains Python workflows, source records, validation results and compact aggregate datasets. The React frontend includes the interactive world atlas, enchanted library and [Character Chronicles](docs/character_chronicles.md).
 
 [Full analytical report](docs/phase4_report.md) · [Aggregate data](data/public/analysis.json) · [Field guide](data/public/README.md) · [Source audit](docs/data_source_audit.md)
+
+## Local preview
+
+Run `npm ci` in `frontend/`, then `npm run dev`. Use `npm run build` to check TypeScript and produce the static bundle. No private dialogue files are needed for the interface.
+
+Choose **Character Chronicles** from the hub to explore 261 profiles and 345 documented or editorially classified relationships. Search either view by name. The network supports orbit, pan and zoom, while the continuous portrait wall provides a keyboard-friendly alternative. [Implementation notes](docs/character_chronicles.md) describe the evidence, original artwork, navigation and limitations.
 
 ## Coverage
 

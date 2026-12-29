@@ -1,0 +1,246 @@
+source,entry,id,display,basis
+phase2b,Hakoda,Q10293549,Hakoda,structured_claim
+phase2b,Hama,Q10293616,Hama,structured_claim
+phase2b,Gyatso,Q10331821,Gyatso,structured_claim
+phase2b,Kai,Q104651486,Kai,structured_claim
+phase2b,Meelo,Q104651798,Meelo,structured_claim
+phase2b,Jinora,Q104651974,Jinora,structured_claim
+phase2b,Ikki,Q104652156,Ikki,structured_claim
+phase2b,Opal Beifong,Q104831857,Opal Beifong,structured_claim
+phase2b,Suyin Beifong,Q104831881,Suyin Beifong,structured_claim
+phase2b,Baatar,Q104831909,Baatar,structured_claim
+phase2b,Varrick,Q104832757,Varrick,structured_claim
+phase2b,Zhu Li,Q104832796,Zhu Li,structured_claim
+phase2b,Tonraq,Q104910813,Tonraq,structured_claim
+phase2b,Unalaq,Q104963797,Unalaq,structured_claim
+phase2b,Bumi,Q105027826,Bumi (Aang’s son),structured_claim
+phase2b,Kya,Q105273534,Kya (Katara’s daughter),structured_claim
+phase2b,Kuruk,Q1122316,Kuruk,structured_claim
+phase2b,Piandao,Q113227995,Piandao,structured_claim
+phase2b,Izumi,Q125149528,Izumi,structured_claim
+phase2b,Rohan,Q125379809,Rohan,structured_claim
+phase2b,Pema,Q125379943,Pema,structured_claim
+phase2b,Bumi,Q125506116,King Bumi,structured_claim
+phase2b,Iroh,Q125537676,General Iroh,structured_claim
+phase2b,Senna,Q125537777,Senna,structured_claim
+phase2b,June,Q125621836,June,structured_claim
+phase2b,Jet,Q125621893,Jet,structured_claim
+phase2b,Kyoshi,Q12683026,Kyoshi,structured_claim
+phase2b,Pathik,Q12687367,Pathik,structured_claim
+phase2b,Yue,Q12701488,Yue,structured_claim
+phase2b,Toph Beifong,Q12879,Toph Beifong,structured_claim
+phase2b,Bato,Q141176411,Bato,structured_claim
+phase2b,Aang,Q1640011,Aang,structured_claim
+phase2b,Katara,Q1758871,Katara,structured_claim
+phase2b,Zhao,Q1808839,Zhao,structured_claim
+phase2b,Jeong Jeong,Q18276080,Jeong Jeong,structured_claim
+phase2b,Mai,Q18277165,Mai,structured_claim
+phase2b,Mako,Q19007298,Mako,structured_claim
+phase2b,Vaatu,Q19610299,Vaatu,structured_claim
+phase2b,Bolin,Q19839921,Bolin,structured_claim
+phase2b,Zaheer,Q19841105,Zaheer,structured_claim
+phase2b,Azula,Q1995776,Azula,structured_claim
+phase2b,Zuko,Q1997841,Zuko,structured_claim
+phase2b,Iroh,Q2008721,Uncle Iroh,structured_claim
+phase2b,Sokka,Q2060477,Sokka,structured_claim
+phase2b,Kuvira,Q21233533,Kuvira,structured_claim
+phase2b,Tenzin,Q2417573,Tenzin,structured_claim
+phase2b,Korra,Q2536755,Korra,structured_claim
+phase2b,Ty Lee,Q3243375,Ty Lee,structured_claim
+phase2b,Roku,Q3439891,Roku,structured_claim
+phase2b,Ursa,Q3552465,Ursa,structured_claim
+phase2b,Ozai,Q3887810,Ozai,structured_claim
+phase2b,Arnook,Q3930867,Arnook,structured_claim
+phase2b,Amon,Q555242,Amon,structured_claim
+phase2b,Wan,Q55686773,Wan,structured_claim
+phase2b,Raava,Q55686787,Raava,structured_claim
+phase2b,Lin Beifong,Q5976592,Lin Beifong,structured_claim
+phase2b,Sozin,Q6054594,Sozin,structured_claim
+phase2b,Tarrlok,Q6139061,Tarrlok,structured_claim
+phase2b,Asami Sato,Q6389561,Asami Sato,structured_claim
+phase2b,Hiroshi Sato,Q104699335,Hiroshi Sato,structured_claim
+phase2b,Pabu,Q105441464,Pabu,structured_claim
+phase2b,Mechanist,Q113228240,Mechanist,structured_claim
+phase2b,Suki,Q12337660,Suki,structured_claim
+phase2b,Kya,Q125597065,Kya (Katara’s mother),structured_claim
+phase2b,Yangchen,Q125599249,Yangchen,structured_claim
+phase2b,Baatar Jr.,Q130359057,Baatar Jr.,structured_claim
+phase2b,Huan,Q130359059,Huan,structured_claim
+phase2b,Wei,Q130359061,Wei,structured_claim
+phase2b,Wing,Q130359062,Wing,structured_claim
+phase2b,Eska,Q130494429,Eska,structured_claim
+phase2b,Desna,Q130494430,Desna,structured_claim
+phase2b,Momo,Q13650192,Momo,structured_claim
+phase2b,Lao Beifong,Q142437984,Lao Beifong,structured_claim
+phase2b,Appa,Q2735569,Appa,structured_claim
+phase2b,Earth King,Q6107348,Earth King Kuei,structured_claim
+phase2b,Haru,C001,Haru,synopsis
+phase2b,Lieutenant Jee,C002,Lieutenant Jee,synopsis
+phase2b,Aunt Wu,C003,Aunt Wu,synopsis
+phase2b,Wan Shi Tong,C004,Wan Shi Tong,secondary
+phase2b,Chit Sang,C005,Chit Sang,synopsis
+phase2b,Hei Bai,C006,Hei Bai,secondary
+phase2b,Fang,C007,Fang,secondary
+phase2b,Long Feng,C008,Long Feng,secondary
+phase2b,Poppy Beifong,C009,Poppy Beifong,secondary
+phase2b,Master Yu,C010,Master Yu,secondary
+phase2b,The Boulder,C011,The Boulder,secondary
+phase2b,Pakku,C012,Pakku,secondary
+phase2b,Kanna,C013,Kanna,secondary
+phase2b,Chin the Conqueror,C014,Chin the Conqueror,official
+phase2b,Raiko,C015,Raiko,synopsis
+phase2b,Prince Wu,C016,Prince Wu,synopsis
+phase2b,Hou-Ting,C017,Hou-Ting,secondary
+phase2b,Naga,C018,Naga,secondary
+phase2b,Aye-aye Spirit,C019,Aye-aye Spirit,secondary
+phase2b,Ming-Hua,C020,Ming-Hua,secondary
+phase2b,Ghazan,C021,Ghazan,secondary
+phase2b,P'Li,C022,P'Li,secondary
+phase2b,Tahno,C023,Tahno,secondary
+phase2b,Shiro Shinobi,C024,Shiro Shinobi,secondary
+phase2b,Aiwei,C025,Aiwei,secondary
+candidates,Azulon,CH1068,Azulon,guest match
+candidates,Baboon Spirit,CH1223,Baboon Spirit,index match
+candidates,The Hippo,CH1069,The Hippo,label only
+candidates,Bujing,CH1070,Bujing,index match
+candidates,Cabbage Merchant,CH1071,Cabbage Merchant,guest match
+candidates,Chan,CH1072,Chan,guest match
+candidates,Chey,CH1073,Chey,guest match
+candidates,Chong,CH1074,Chong,guest match
+candidates,Ding,CH1075,Ding,index match
+candidates,Dock,CH1076,Dock / Xu,guest match
+candidates,Due,CH1077,Due,guest match
+candidates,Fat,CH1078,Fat,guest match
+candidates,Fong,CH1079,Fong,guest match
+candidates,Fung,CH1080,Fung,guest match
+candidates,Gansu,CH1081,Gansu,guest match
+candidates,How,CH1082,How,guest match
+candidates,Sung,CH1083,Sung,guest match
+candidates,Ghashiun,CH1084,Ghashiun,guest match
+candidates,Gow,CH1085,Gow,guest match
+candidates,Hahn,CH1086,Hahn,guest match
+candidates,Ham Ghao,CH1087,Ham Ghao,guest match
+candidates,Hide,CH1088,Hide,guest match
+candidates,Huu,CH1089,Huu,guest match
+candidates,Iio,CH1090,Iio,index match
+candidates,Jin,CH1091,Jin,guest match
+candidates,Kenji,CH1092,Kenji,guest match
+candidates,Koh,CH1093,Koh,guest match
+candidates,Koko,CH1094,Koko,guest match
+candidates,Kwan,CH1095,Kwan,guest match
+candidates,Lee,CH1096,Lee,guest match
+candidates,Lily,CH1097,Lily,guest match
+candidates,Lin Yee,CH1098,Lin Yee,index match
+candidates,Lo,CH1099,Lo,guest match
+candidates,Longshot,CH1100,Longshot,guest match
+candidates,Lu Ten,CH1101,Lu Ten,guest match
+candidates,Macmu-Ling,CH1102,Macmu-Ling,guest match
+candidates,Malu,CH1103,Malu,index match
+candidates,Meng,CH1104,Meng,guest match
+candidates,Michi,CH1105,Michi,index match
+candidates,Ming,CH1106,Ming,guest match
+candidates,Moku,CH1107,Moku,guest match
+candidates,Mongke,CH1108,Mongke,guest match
+candidates,Mung,CH1109,Mung,index match
+candidates,Oh,CH1110,Oh,index match
+candidates,Old Sweepy,CH1224,Old Sweepy,index match
+candidates,On Ji,CH1111,On Ji,guest match
+candidates,Oyaji,CH1112,Oyaji,guest match
+candidates,Painted Lady,CH1113,Painted Lady,index match
+candidates,Pao,CH1114,Pao,guest match
+candidates,Pasang,CH1115,Pasang,index match
+candidates,Ping,CH1221,Ping,label only
+candidates,Pipsqueak,CH1116,Pipsqueak,guest match
+candidates,Poi,CH1222,Poi,label only
+candidates,Pong,CH1117,Pong,index match
+candidates,Qin,CH1118,Qin,index match
+candidates,Qin Lee,CH1119,Qin Lee,index match
+candidates,Quon,CH1120,Quon,guest match
+candidates,Ruon-Jian,CH1121,Ruon-Jian,guest match
+candidates,Sela,CH1122,Sela,guest match
+candidates,Sha-Mo,CH1123,Sha-Mo,guest match
+candidates,Shinu,CH1124,Shinu,guest match
+candidates,Shoji,CH1125,Shoji,guest match
+candidates,Shuzumu,CH1229,Shuzumu,label only
+candidates,Shyu,CH1126,Shyu,guest match
+candidates,Smellerbee,CH1127,Smellerbee,guest match
+candidates,Song,CH1128,Song,guest match
+candidates,Star,CH1129,Star,index match
+candidates,Ta Min,CH1130,Ta Min,guest match
+candidates,Tashi,CH1131,Tashi,index match
+candidates,Teo,CH1132,Teo,guest match
+candidates,Than,CH1133,Than,guest match
+candidates,The Duke,CH1134,The Duke,guest match
+candidates,Tho,CH1135,Tho,guest match
+candidates,Tong,CH1136,Tong,guest match
+candidates,Tycho,CH1137,Tycho,index match
+candidates,Tyro,CH1138,Tyro,guest match
+candidates,Ukano,CH1139,Ukano,index match
+candidates,Poon,CH1140,Poon,guest match
+candidates,Xin Fu,CH1141,Xin Fu,guest match
+candidates,Ying,CH1142,Ying,guest match
+candidates,Yon Rha,CH1143,Yon Rha,guest match
+candidates,Yugoda,CH1144,Yugoda,guest match
+candidates,Yung,CH1145,Yung (Aang),index match
+candidates,Zei,CH1146,Zei,guest match
+candidates,Ahnah,CH1147,Ahnah,guest match
+candidates,Arik,CH1148,Arik,guest match
+candidates,Baraz,CH1149,Baraz,guest match
+candidates,Big Chou,CH1150,Big Chou,guest match
+candidates,Butakha,CH1151,Butakha,guest match
+candidates,Buttercup Raiko,CH1152,Buttercup Raiko,guest match
+candidates,Cam,CH1153,Cam,index match
+candidates,Chou the Elder,CH1154,Chou the Elder,guest match
+candidates,Chow,CH1155,Chow,guest match
+candidates,Chung,CH1156,Chung,index match
+candidates,Daw,CH1157,Daw,guest match
+candidates,Ganbat,CH1158,Ganbat,guest match
+candidates,Gang,CH1159,Gang,guest match
+candidates,Ginger,CH1160,Ginger,guest match
+candidates,Gombo,CH1161,Gombo,guest match
+candidates,Gommu,CH1162,Gommu,index match
+candidates,Gun,CH1163,Gun,guest match
+candidates,Guo,CH1164,Guo,index match
+candidates,Hasook,CH1165,Hasook,guest match
+candidates,Hong Li,CH1166,Hong Li,guest match
+candidates,Hotah,CH1167,Hotah,guest match
+candidates,Jaya,CH1168,Jaya,guest match
+candidates,Jim,CH1169,May-Jim,"TVmaze separate voice, Last Airbender API May-Jim"
+candidates,Karu,CH1170,Karu,guest match
+candidates,Kong,CH1171,Kong,guest match
+candidates,Kuon,CH1172,Kuon,guest match
+candidates,Lau Gan-Lan,CH1173,Lau Gan-Lan,guest match
+candidates,Lightning Bolt Zolt,CH1174,Lightning Bolt Zolt,guest match
+candidates,Lu,CH1175,Lu,guest match
+candidates,Macao,CH1225,Macao,label only
+candidates,May,CH1169,May-Jim,"TVmaze separate voice, Last Airbender API May-Jim"
+candidates,Mushi,CH1227,Mushi,label only
+candidates,Old Salt,CH1177,Old Salt,guest match
+candidates,Otaku,CH1178,Otaku,guest match
+candidates,Ryu,CH1179,Ryu,guest match
+candidates,Saikhan,CH1180,Saikhan,guest match
+candidates,Shady Shin,CH1181,Shady Shin,guest match
+candidates,Shung,CH1182,Shung,guest match
+candidates,Skoochy,CH1183,Skoochy,guest match
+candidates,Toza,CH1184,Toza,guest match
+candidates,Tu,CH1185,Tu,guest match
+candidates,Tuyen,CH1186,Tuyen,guest match
+candidates,Two Toed Ping,CH1187,Two Toed Ping,guest match
+candidates,Viper,CH1188,Viper,guest match
+candidates,Yakone,CH1189,Yakone,guest match
+candidates,Yao,CH1190,Yao,index match
+candidates,Yin,CH1191,Yin,guest match
+candidates,Yung,CH1192,Yung (Korra),guest match
+candidates,Zhu Guan,CH1228,Zhu Guan,label only
+supplement,Captain Li,CH1193,Captain Li,TVmaze guestcast
+supplement,Li,CH1194,Li,TVmaze guestcast
+supplement,Oogi,CH1195,Oogi,TVmaze guestcast
+supplement,Poki,CH1196,Poki,TVmaze guestcast
+supplement,Mula,CH1197,Mula,TVmaze guestcast
+supplement,Bum-Ju,CH1198,Bum-Ju,TVmaze guestcast
+supplement,Juicy,CH1199,Juicy,TVmaze guestcast
+supplement,Lefty,CH1200,Lefty,TVmaze guestcast
+supplement,Crazy Yoo,CH1201,Crazy Yoo,TVmaze guestcast
+supplement,Ran,CH1202,Ran,https://www.youtube.com/watch?v=a5ITNmnS680
+supplement,Shaw,CH1203,Shaw,https://www.youtube.com/watch?v=a5ITNmnS680
+supplement,Bosco,CH1204,Bosco,https://www.youtube.com/watch?v=moSmilG3lb8

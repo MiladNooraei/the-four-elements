@@ -7,7 +7,8 @@ import panorama from './assets/eras.webp'
 
 const World = lazy(() => import('./world/World'))
 const Library = lazy(() => import('./books/Library'))
-type Screen = 'landing' | 'hub' | 'world' | 'books'
+const Hall = lazy(() => import('./characters/Hall'))
+type Screen = 'landing' | 'hub' | 'world' | 'books' | 'characters'
 
 export function App() {
   const [screen, setScreen] = useState<Screen>('landing')
@@ -18,6 +19,7 @@ export function App() {
 
   function go(next: Screen) {
     if (destination) return
+    if (next === 'characters') void import('./characters/Hall')
     if (next === 'books') void import('./books/Library')
     if (next === 'world') void import('./world/World')
     if (next === 'hub') {
@@ -47,11 +49,13 @@ export function App() {
   return <>
     {screen === 'landing'
       ? <Landing onEnter={() => go('hub')} busy={!!destination}/>
-      : screen === 'world' || screen === 'books'
+      : screen !== 'hub'
       ? <Suspense fallback={<button onClick={() => go('hub')}>Return to paths</button>}>
           {screen === 'world'
             ? <World back={() => go('hub')}/>
-            : <Library back={() => go('hub')}/>}
+            : screen === 'books'
+            ? <Library back={() => go('hub')}/>
+            : <Hall back={() => go('hub')}/>}
         </Suspense>
       : <Hub explore={go} counts={counts} failed={failed} back={() => go('landing')}/>}
     {destination && <div className="entering" aria-hidden="true">
