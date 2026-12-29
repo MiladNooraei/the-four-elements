@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.vite/
+!/src/assets/valley.webp
+!/src/assets/portrait.webp
+!/src/assets/square.webp
+!/src/assets/eras.webp

@@ -1,0 +1,144 @@
+*{box-sizing:border-box}
+body{color:#ffedc2;font-family:Cinzel,serif}
+.landing{
+  display:grid;place-items:center;isolation:isolate;position:relative;
+  min-height:100vh;min-height:100dvh;overflow:hidden;
+  padding: max(16px,env(safe-area-inset-top)) 0 max(16px,env(safe-area-inset-bottom));
+  background:#071c2b;
+  --gold:#f9cf85;
+  --px:0;--py:0;
+  --unit:min(1vw,1.78dvh);
+}
+.scene,.shade,.passage,canvas,.glow,.clouds{position:absolute;inset:0;pointer-events:none}
+.scene{inset:-1.4%;transform:translate(calc(var(--px)*8px),calc(var(--py)*6px))}
+.scene img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:50% 18%;filter:saturate(.93)}
+.ready .scene img{animation:arrive 3s cubic-bezier(.18,.68,.23,1) both}
+canvas{width:100%;height:100%}
+.shade{
+  background:radial-gradient(ellipse 48% 41% at 50% 48%,#00132da6 0%,#04122b70 56%,transparent 85%),
+    radial-gradient(ellipse 79% 76% at 50% 48%,transparent 45%,#000e2740 84%,#00082099 100%);
+}
+.clouds{
+  mask-image:radial-gradient(ellipse 42% 28% at 80% 0,black 35%,transparent 100%);
+  animation:drift 14s ease-in-out infinite alternate;
+}
+.clouds img{inset:0}
+.glow{
+  background:radial-gradient(ellipse 24% 19% at 91% 83%,#ff59107a,transparent),
+             radial-gradient(ellipse 12% 8% at 75% 95%,#ff80007a,transparent);
+  mix-blend-mode:screen;animation:flicker 2.4s ease-in-out infinite alternate;
+}
+.invitation{
+  position:relative;text-align:center;display:flex;flex-direction:column;align-items:center;
+  width:100%;padding-bottom:5dvh;transform:translate(calc(var(--px)*-3px),calc(var(--py)*-2px));
+}
+.elements{display:flex;align-items:center;gap:1.7em;font-size:clamp(11px,calc(var(--unit)*1.25),22px)}
+.elements svg{
+  width:2.65em;height:2.65em;overflow:visible;
+  filter:drop-shadow(0 0 6px color-mix(in srgb,currentColor 45%,transparent));
+}
+.water{color:#94e4ff}.earth{color:#b1dd93}.fire{color:#ff965b}.air{color:#ffe2a3}
+.landing h1{margin:calc(var(--unit)*2.55) 0 0;font-weight:600;line-height:1;filter:drop-shadow(0 4px 14px #001127bd)}
+.prefix{font-size:calc(var(--unit)*2.2);display:flex;align-items:center;justify-content:center;
+  letter-spacing:.32em;color:#ffe8b0;gap:.65em}
+.prefix::before,.prefix::after{
+  content:"";height:.33em;width:4em;background:linear-gradient(90deg,transparent,var(--gold));
+  clip-path:polygon(0 46%,90% 46%,95% 0,100% 50%,95% 100%,90% 54%,0 54%);
+}
+.prefix::after{transform:scaleX(-1);margin-left:-.32em}
+.title{
+  display:block;margin:.075em -.08em 0 0;
+  font-size:calc(var(--unit)*9.2);letter-spacing:.08em;
+  background:linear-gradient(#ffffef 15%,#fff4ce 44%,#f8d590 78%,#c69650 97%);
+  background-clip:text;color:transparent;
+  filter:drop-shadow(0 1px 0 #95561f) drop-shadow(0 0 24px #ffe59925);
+}
+.invitation p{
+  margin:calc(var(--unit)*1.25) 0 0;color:#fff6dd;
+  font:italic 600 clamp(21px,calc(var(--unit)*2.13),42px)/1.15 "Cormorant Garamond",serif;
+  letter-spacing:.035em;text-shadow:0 2px 5px #021025,0 1px 18px #021025;
+}
+.landing button{
+  --cut:polygon(0 50%, 5% 0,95% 0,100% 50%,95% 100%,5% 100%);
+  position:relative;margin-top:calc(var(--unit)*4.1);cursor:pointer;
+  font:600 clamp(14px,calc(var(--unit)*1.17),21px)/1 Cinzel,serif;
+  letter-spacing:.115em;color:#ffe8b1;padding:0;
+  border:none;background:none;min-height:48px;
+  filter:drop-shadow(0 4px 10px #000b19a6);
+  transition:filter .4s, transform .4s;
+}
+.landing button::before,.landing button::after,.landing button span::before,.landing button span::after{content:"";position:absolute;clip-path:var(--cut)}
+.landing button::before{inset:0;background:linear-gradient(105deg,#b77935,#ffebad 30%,#d49845 56%,#fff0ad 75%,#b47536)}
+.landing button::after{inset:1.5px;background:linear-gradient(#15363e,#06161f 70%)}
+.landing button span{
+  position:relative;z-index:1;display:grid;place-items:center;
+  height:3.65em;min-height:48px;width:18.7em;
+}
+.landing button span::before{inset:5px;background:#b89557;z-index:-2}
+.landing button span::after{
+  inset:6px;background:linear-gradient(110deg,transparent 37%,#ffe7ad33 50%,transparent 63%) 115% 0/300% 100%,
+    radial-gradient(ellipse at 50% 115%,#235161,#0b2231 70%);
+  transition:background-position .85s;z-index:-1;
+}
+.landing button:hover,.landing button:focus-visible{filter:drop-shadow(0 0 15px #ffcc726b) drop-shadow(0 5px 14px #000b19a6);transform:translateY(-3px);color:#fff9df}
+.landing button:hover span::after,.landing button:focus-visible span::after{background-position:-15% 0,center}
+.landing button:focus-visible{outline:3px solid #fff7d2;outline-offset:7px;border-radius:6px}
+.landing button:active{transform:scale(.98)}
+.invitation>*{opacity:0}
+.ready .invitation>*{animation:appear 1.25s cubic-bezier(.22,.74,.23,1) forwards}
+.ready .invitation h1{animation-delay:.15s}
+.ready .title{animation:unfold 1.7s cubic-bezier(.18,.67,.2,1) .1s both}
+.ready .invitation p{animation-delay:.45s}
+.ready .invitation button{animation-delay:.68s}
+@keyframes appear{from{opacity:0;translate:0 14px}to{opacity:1;translate:0}}
+@keyframes unfold{from{letter-spacing:.16em;opacity:0}to{letter-spacing:.08em;opacity:1}}
+@keyframes arrive{from{scale:1.065;opacity:.4}to{scale:1;opacity:1}}
+@keyframes flicker{0%,55%,87%{opacity:.4}20%,65%,100%{opacity:.93}45%,75%{opacity:.7}}
+@keyframes drift{from{translate:0 0}to{translate:-2.4% -1%;scale:1.055}}
+.passage{display:none;overflow:hidden}
+.entering .passage{display:block;animation:pass 2s ease both;background:radial-gradient(circle,#fff9df,#f7cb84 30%,#0c3041 76%)}
+.passage i{position:absolute;width:100%;height:100%;left:-50%;top:-50%;background:radial-gradient(closest-side,#72d8ff,transparent);animation:curl 2s ease both}
+.passage i:nth-child(2){left:50%;background:radial-gradient(closest-side,#ffe29a,transparent)}
+.passage i:nth-child(3){top:50%;background:radial-gradient(closest-side,#9fda83,transparent)}
+.passage i:nth-child(4){left:50%;top:50%;background:radial-gradient(closest-side,#ff843b,transparent)}
+@keyframes curl{50%{left:0;top:0;opacity:.1}}
+@keyframes pass{0%,100%{opacity:0;clip-path:circle(0 at 50% 68%)}44%,56%{opacity:1;clip-path:circle(100% at 50% 50%)}}
+@media(min-aspect-ratio: 5/4) and (max-aspect-ratio: 3/2){
+  .scene img{object-fit:fill;width:118%;left:-9%}
+}
+@media(max-aspect-ratio: 5/4){
+  .landing{--unit:1.22vw}
+  .invitation{padding-bottom:7dvh}
+}
+@media(min-aspect-ratio: 13/20) and (max-aspect-ratio: 5/4){
+  .scene img{object-fit:fill}
+}
+@media(min-aspect-ratio: 13/20) and (max-aspect-ratio: 9/10){
+  .scene img{width:116%;left:-8%}
+}
+@media(min-aspect-ratio: 19/10){
+  .scene img{height:110%;top:-3%;object-fit:fill}
+}
+@media(max-aspect-ratio: 4/5){
+  .landing{--unit:1.35vw}
+  .invitation{padding-bottom:4dvh}
+  .elements{font-size:clamp(12px,3.5vw,20px)}
+  h1{margin-top:4dvh}
+  .prefix{font-size:4.6vw}
+  .title{margin-top:.19em}
+  .invitation p{font-size:5.35vw;margin-top:2dvh;letter-spacing:.01em}
+  .landing button{font-size:clamp(13px,3.4vw,19px);margin-top:6dvh}
+  .shade{background:radial-gradient(ellipse 66% 36% at center,#02162b99,transparent)}
+}
+@media(max-height:520px) and (orientation:landscape){
+  .invitation{padding-bottom:1dvh}
+  .invitation p{font-size:5dvh}
+  .elements{font-size:2.8dvh}
+  .landing button{font-size:12px;margin-top:5dvh}
+}
+@media(prefers-reduced-motion:reduce){
+  .landing *, .landing *::after{animation:none!important;transition:none!important;transform:none}
+  .prefix::after{transform:scaleX(-1)}
+  .invitation>*{opacity:1}
+  .entering .passage,.entering .passage i{animation:none;opacity:0}
+}
