@@ -1,0 +1,86 @@
+.hub {
+  --light:#ffe7ae;
+  --sky:#33395d55;
+  --gap:clamp(12px,2.4dvh,30px);
+  position:relative;isolation:isolate;overflow:hidden;
+  min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:var(--gap);padding:4dvh 0;color:#ffedc2;
+}
+.horizon,.motes {position:absolute;inset:0;pointer-events:none;z-index:-1}
+.horizon {
+  background:linear-gradient(#021529dc,transparent 35%,#011323a6),linear-gradient(var(--sky),var(--sky)),
+    url(../assets/eras.webp) center/cover;
+  filter:brightness(.6);animation:hub-drift 22s ease-in-out infinite alternate;
+  transition:background-position 1.3s;
+}
+.motes {z-index:1}
+.motes i {position:absolute;width:3px;height:3px;border-radius:50%;background:var(--light);box-shadow:0 0 7px var(--light);animation:hub-rise linear infinite}
+@keyframes hub-rise {0%,100%{opacity:0}40%{opacity:.8}100%{transform:translate(24px,-105px)}}
+@keyframes hub-drift {to{transform:scale(1.055)}}
+.hub button {cursor:pointer;color:inherit;font:inherit;border:none;background:none;padding:0}
+.hub .back {position:absolute;top:max(3dvh,env(safe-area-inset-top));left:3%;width:48px;height:48px}
+.hub .back svg {width:clamp(32px,5vw,40px);background:#04172a96;border-radius:50%;transition:background .3s,translate .3s}
+.hub .back:hover svg {background:#061729;translate:-3px}
+.hub .hub-counts {
+  display:flex;align-items:center;gap:1em;min-height:1.3em;
+  font-size:clamp(13px,min(1.35vw,2.3dvh),22px);letter-spacing:.09em;
+  text-shadow:0 2px 5px #001020;margin-top:calc(var(--gap)*-.35);
+}
+.hub-counts::before,.hub-counts::after {
+  content:"";width:min(11vw,140px);height:8px;
+  background:linear-gradient(90deg,transparent,#ffdf97);
+  clip-path:polygon(0 45%,calc(100% - 8px) 40%,calc(100% - 4px) 0,100% 50%,calc(100% - 4px) 100%,calc(100% - 8px) 60%,0 55%);
+}
+.hub-counts::after {rotate:180deg}
+#hub-title {
+  margin:0;line-height:1.1;font-size:clamp(24px,min(4vw,5.6dvh),68px);
+  letter-spacing:.055em;font-weight:600;outline:none;
+  background:linear-gradient(#fffbe1 25%,#f5bc64);background-clip:text;color:transparent;
+  filter:drop-shadow(0 2px 6px #001325);
+}
+.hub button:focus-visible{outline:3px solid white;outline-offset:4px}
+.gateways {
+  display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);
+  width:min(86vw,138dvh,1560px);height:min(69dvh,53vw,920px);gap:var(--gap);
+}
+.hub .gateway {
+  --frame:polygon(0 16px,16px 0,calc(100% - 16px) 0,100% 16px,100% calc(100% - 16px),calc(100% - 16px) 100%,16px 100%,0 calc(100% - 16px));
+  position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:end;
+  align-items:center;gap:.35em;padding:0 5% 4%;text-shadow:0 2px 5px #000;
+  filter:drop-shadow(0 6px 9px #001025b3);
+  font-size:clamp(15px,min(1.61vw,2.6dvh),30px);line-height:1.15;
+  transition:transform .45s,filter .45s;
+}
+.gateway::before,.gateway::after,.gate-art,.gate-art::before,.gate-art::after {
+  content:"";position:absolute;inset:0;clip-path:var(--frame);pointer-events:none;
+}
+.gateway::before {z-index:-2;background:linear-gradient(135deg,#ffeaac,#a76e29 26%,#ffe4a0 56%,#96662a 79%,#ffeaac)}
+.gateway::after {inset:6px;background:#ffdb8f99;mask:linear-gradient(black,black) content-box,linear-gradient(black,black);mask-composite:exclude;padding:1px;clip-path:none}
+.gate-art {inset:2px;z-index:-1;background:#04182a;overflow:hidden}
+.gate-art::before {
+  inset:-2%;background:url(../assets/gateways.webp) var(--x) var(--y)/300% 200%;
+  transition:transform .85s,filter .6s;
+}
+.gate-art::after {background:linear-gradient(transparent 35%,#01122444 51%,#011022ef 83%,#020f1e)}
+.gate-detail {display:grid;place-items:center;font:italic 600 clamp(14px,min(1.28vw,2.1dvh),23px)/1.1 'Cormorant Garamond',serif;color:var(--light);min-height:1.1em}
+.gate-detail svg {width:7em;height:.8em}
+.hub .gateway:is(:hover,:focus-visible,[aria-pressed=true]) {transform:translateY(-3px);filter:drop-shadow(0 0 10px color-mix(in srgb,var(--light) 60%,transparent));color:white}
+.gateway:is(:hover,:focus-visible,[aria-pressed=true]) .gate-art::before {transform:scale(1.07);filter:brightness(1.18) saturate(1.13)}
+@media(max-aspect-ratio: 1/1),(max-width:700px) and (orientation:portrait){
+  .gateways{width:92vw;height:max(420px,min(74dvh,137vw));grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,1fr)}
+  .hub .gateway{font-size:clamp(13px,3.55vw,22px);padding:0 7% 8%;gap:3px}
+  .gate-art::after{background:linear-gradient(transparent 25%,#021226e6 78%,#011021)}
+  #hub-title{font-size:6vw}
+  .hub .back{top:2dvh;left:1vw}
+  .gate-detail{font-size:clamp(12px,3.4vw,17px)}
+}
+@media(orientation:landscape) and (max-height:550px){
+  .hub{--gap:8px;padding:2dvh 0}
+  .gateways{height:70dvh;width:min(92vw,175dvh)}
+  .hub .gateway{font-size:clamp(12px,1.65vw,16px);padding-bottom:9px;gap:1px}
+  .gate-detail{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hub *,.hub *::before{animation:none!important;transition:none!important;transform:none!important}
+  .motes{display:none}
+}
