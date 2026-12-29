@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { memo, useEffect, useRef, useState } from 'react'
 import { loadAnalysis, type Analysis } from '../data/analysis'
 import type { Series } from '../data/eras'
 import locations from './places.json'
@@ -11,7 +11,7 @@ type Scene = keyof typeof scenes
 const eras = { ATLA:'Aang', LOK:'Korra' }
 const normalize = (text: string) => text.toLowerCase().replace(/[^a-z0-9]/g,'')
 
-function Atmosphere({ scene }: {scene: Scene}) {
+const Atmosphere = memo(function Atmosphere({ scene }: {scene: Scene}) {
   return <div className="weather" aria-hidden="true">
     <i className="mist"/><i className="tide"/>
     {scene === 'city' && <>
@@ -36,7 +36,7 @@ function Atmosphere({ scene }: {scene: Scene}) {
     {scene === 'spirit' && Array.from({length:55},(_,i)=>
       <i className="wisp" key={i} style={{left:i*37%99+'%',top:i*53%98+'%',animationDelay:-i*.53+'s'}}/>)}
   </div>
-}
+})
 
 export default function World({back}:{back:()=>void}) {
   const [era, changeEra] = useState<Series>('ATLA')
@@ -88,19 +88,22 @@ export default function World({back}:{back:()=>void}) {
       </div>
     </header>
     <section className="atlas-stage" aria-label={scenes[scene]}>
-      <Camera key={scene+era} target={place} reset={()=>select(null)}>
+      <Camera key={scene+era} target={place} reset={()=>select(null)}
+        markers={project=><>
+          {scene==='world' && <>
+            <div style={{transform:project({x:22,y:62})}}><span className="nation fire-label">Fire Nation</span></div>
+            <div style={{transform:project({x:70,y:45})}}><span className="nation earth-label">Earth Kingdom</span></div>
+            {era==='LOK' && <div style={{transform:project({x:42,y:26})}}><span className="nation republic-label">United Republic</span></div>}
+          </>}
+          {sites.map(p=><button className="pin" aria-label={p.name} key={p.id} id={'pin-'+p.id}
+            data-x={p.x} data-y={p.y} style={{transform:project(p)}} aria-pressed={place===p}
+            onClick={()=>select(p)}>
+            <i/><span>{p.name}</span>
+          </button>)}
+        </>}>
         <div className="painting-atlas"/>
         <Atmosphere scene={scene}/>
-        {scene==='world' && <>
-          <span className="nation fire-label">Fire Nation</span>
-          <span className="nation earth-label">Earth Kingdom</span>
-          {era==='LOK' && <div className="republic-zone"><span>United Republic</span></div>}
-        </>}
-        {sites.map(p=><button className="pin" aria-label={p.name} key={p.id} id={'pin-'+p.id}
-          style={{left:p.x+'%',top:p.y+'%'}} aria-pressed={place===p}
-          onClick={()=>select(p)}>
-          <i/><span>{p.name}</span>
-        </button>)}
+        {scene==='world' && era==='LOK' && <div className="republic-zone"/>}
       </Camera>
       {place && chapter && <aside key={place.id} className="atlas-story" data-side={place.x>70?'left':'right'} data-edge={place.y>68?'top':'bottom'} aria-labelledby="place-title">
         <button className="story-close" ref={close} aria-label="Close location" onClick={()=>select(null)}>×</button>

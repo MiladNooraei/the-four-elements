@@ -32,8 +32,10 @@
 .atlas-frame:active{cursor:grabbing}
 .atlas-frame:focus-visible {outline-offset:-5px}
 .atlas-stage::after {content:"";box-shadow:inset 0 0 7vw #01162c99;pointer-events:none}
-.atlas-plane {position:absolute;transition:width .6s,height .6s,left .6s,top .6s}
-.atlas-plane.moving {transition:none}
+.atlas-plane {position:absolute;inset:0 auto auto 0;transform-origin:0 0;will-change:transform}
+.atlas-plane,.atlas-pins > * {transition:transform .6s cubic-bezier(.36,.06,.34,1)}
+.atlas-frame.moving .atlas-plane,.atlas-frame.moving .atlas-pins > * {transition:none}
+.atlas-pins > * {position:absolute;left:0;top:0}
 .painting-atlas {background:url(../assets/atlas.webp) center/100% 100%;filter:sepia(.24) saturate(.95) brightness(.88)}
 .atlas[data-era=LOK] .painting-atlas {filter:hue-rotate(12deg) saturate(1.15) brightness(.85)}
 .atlas[data-scene=city] .painting-atlas {background-image:url(../assets/harbor.webp);filter:brightness(.88)}
@@ -55,11 +57,11 @@
 @keyframes windowlight {from{opacity:.08}to{opacity:.6}}
 .wisp {width:5px;height:5px;background:#fff;border-radius:50%;box-shadow:0 0 9px 3px #72ffec;animation:wander 7s ease-in-out infinite}
 @keyframes wander {0%,100%{opacity:0}50%{opacity:1}100%{translate:30px -100px}}
-.nation,.republic-zone span {position:absolute;color:#fff1bf;text-shadow:0 1px 3px #190c01,0 0 8px #000,1px 1px 1px #000;font-weight:650;letter-spacing:.04em;white-space:nowrap;translate:-50% -50%;font-size:clamp(15px,1.55vw,28px)}
-.fire-label {left:22%;top:62%;rotate:14deg}
-.earth-label {left:70%;top:45%;rotate:-8deg}
+.nation {position:absolute;left:0;top:0;color:#fff1bf;text-shadow:0 1px 3px #190c01,0 0 8px #000,1px 1px 1px #000;font-weight:650;letter-spacing:.04em;white-space:nowrap;translate:-50% -50%;font-size:clamp(15px,1.55vw,28px)}
+.fire-label {rotate:14deg}
+.earth-label {rotate:-8deg}
 .republic-zone {position:absolute;left:35%;top:26%;width:14%;height:23%;border-radius:45% 60% 50% 40%;border:2px dashed #ffe4a3;background:#1355aa52;box-shadow:inset 0 0 22px #5ce7ff99}
-.republic-zone span {top:0;left:50%;font-size:.95em}
+.republic-label {font-size:.95em}
 .atlas .pin,.atlas .pin:hover {
   --gem:#ffcb69;
   position:absolute;width:44px;height:44px;padding:0;translate:-50% -50%;

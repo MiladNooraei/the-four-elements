@@ -1,39 +1,56 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 
 type Point = { x: number, y: number }
 const home = { x: 50, y: 50, zoom: 1 }
 const clamp = (n: number, min: number, max: number) => Math.min(max, Math.max(min, n))
 
-export function Camera({ target, children, reset }: {
+export function Camera({ target, children, markers, reset }: {
   target: Point | null, children: ReactNode, reset: () => void
+  markers: (project: (point: Point) => string) => ReactNode
 }) {
   const frame = useRef<HTMLDivElement>(null)
-  const [size, resize] = useState({ w: 1, h: 1 })
+  const plane = useRef<HTMLDivElement>(null)
+  const [size, resize] = useState({ w: 0, h: 0 })
   const [view, set] = useState(home)
   const [moving, move] = useState(false)
   const points = useRef(new Map<number, Point>())
   const dragged = useRef(false)
 
-  useEffect(() => {
+  useLayoutEffect(() => {
+    const {clientWidth:w, clientHeight:h} = frame.current!
+    resize({w,h})
     const observer = new ResizeObserver(([{contentRect}]) =>
-      resize({ w: contentRect.width, h: contentRect.height }))
+      resize(prev => prev.w === contentRect.width && prev.h === contentRect.height ? prev : { w: contentRect.width, h: contentRect.height }))
     observer.observe(frame.current!)
     return () => observer.disconnect()
   }, [])
-  const width = Math.max(size.w, size.h * 1.32) * view.zoom
+  const baseWidth = Math.max(size.w, size.h * 1.32)
+  const width = baseWidth * view.zoom
   const height = size.h * view.zoom
   const left = clamp(size.w/2 - view.x * width/100, size.w-width, 0)
   const top = clamp(size.h/2 - view.y * height/100, size.h-height, 0)
-  function shift(dx: number, dy: number, factor = 1, px = size.w/2, py = size.h/2) {
-    const zoom = clamp(view.zoom * factor, 1, 3.5)
-    const ratio = zoom / view.zoom
+  // Project fixed-size markers independently with the same easing as the scenery.
+  // Retargeting a CSS transition starts at its current interpolated transform.
+  function project({x,y}: Point) {
+    return `translate3d(${left+x*width/100}px,${top+y*height/100}px,0)`
+  }
+  function shift(dx: number, dy: number, factor = 1, px = size.w/2, py = size.h/2, drag = false) {
+    let originX = left, originY = top, startZoom = view.zoom
+    // Switching off easing for a drag must not snap to an unfinished destination.
+    if (drag && !moving && plane.current) {
+      const current = new DOMMatrixReadOnly(getComputedStyle(plane.current).transform)
+      originX = current.e
+      originY = current.f
+      startZoom = current.a
+    }
+    const zoom = clamp(startZoom * factor, 1, 3.5)
     set({
       zoom,
-      x: ((px-left) + (size.w/2-px-dx)/ratio) * 100/width,
-      y: ((py-top) + (size.h/2-py-dy)/ratio) * 100/height,
+      x: ((px-originX)/startZoom + (size.w/2-px-dx)/zoom) * 100/baseWidth,
+      y: ((py-originY)/startZoom + (size.h/2-py-dy)/zoom) * 100/size.h,
     })
   }
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!target) { set(home); return }
     const mobile = matchMedia('(max-width:720px) and (orientation:portrait)').matches
     const zoom = 2
@@ -48,7 +65,7 @@ export function Camera({ target, children, reset }: {
     return b ? Math.hypot(a.x-b.x,a.y-b.y) : 0
   }
   return <>
-    <div className="atlas-frame" ref={frame} tabIndex={0} role="group"
+    <div className={moving ? "atlas-frame moving" : "atlas-frame"} ref={frame} tabIndex={0} role="group"
       aria-label="Map. Arrow keys pan, plus and minus zoom, Home resets."
       onKeyDown={e => {
         switch(e.key) {
@@ -82,20 +99,26 @@ export function Camera({ target, children, reset }: {
         move(true)
         const before = distance()
         points.current.set(e.pointerId,{ x:e.clientX,y:e.clientY })
-        if (before) shift(0,0,distance()/before)
-        else shift(dx,dy)
+        shift(before ? 0 : dx, before ? 0 : dy, before ? distance()/before : 1, size.w/2, size.h/2, true)
       }}
       onPointerCancel={e => release(e.pointerId)} onPointerUp={e => release(e.pointerId)}
       onClickCapture={e => { if (e.detail && dragged.current) e.stopPropagation() }}>
-      <div className={'atlas-plane' + (moving ? ' moving' : '')}
-        style={{width,height,left,top}}
-        onFocus={e => {
-          if (!e.target.matches(':focus-visible')) return
-          const marker = e.target
-          set({zoom:view.zoom,x:parseFloat(marker.style.left),y:parseFloat(marker.style.top)})
+      {size.w > 0 && <>
+        <div className="atlas-plane" ref={plane} style={{
+          width: baseWidth, height: size.h,
+          transform: `translate3d(${left}px,${top}px,0) scale(${view.zoom})`,
         }}>
-        {children}
-      </div>
+          {children}
+        </div>
+        <div className="atlas-pins" onFocus={e => {
+          // Returning focus from a closing panel must not start a second pan.
+          if (!e.target.matches(':focus-visible') || e.target.getAttribute('aria-pressed') === 'true') return
+          const {x,y} = e.target.dataset
+          set({zoom:view.zoom,x:Number(x),y:Number(y)})
+        }}>
+          {markers(project)}
+        </div>
+      </>}
     </div>
     <div className="atlas-zoom">
       <button aria-label="Zoom in" onClick={() => shift(0,0,1.35)}>+</button>
