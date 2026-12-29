@@ -1,0 +1,659 @@
+[
+  {
+    "id": "north",
+    "name": "Northern Water Tribe",
+    "x": 47,
+    "y": 7,
+    "region": "Northern Water Tribe · North Pole",
+    "scene": "world",
+    "description": "Ice walls and canals shelter the tribe’s polar capital.",
+    "stories": {
+      "ATLA": {
+        "characters": [
+          "Q1758871",
+          "Q12701488"
+        ],
+        "episodes": [
+          {
+            "id": "ATLA-B01-E19",
+            "title": "The Siege of the North, Part 1",
+            "source": "https://www.tvmaze.com/episodes/51734/avatar-the-last-airbender-1x19-book-one-water-chapter-nineteen-the-siege-of-the-north-part-1",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_1"
+          },
+          {
+            "id": "ATLA-B01-E20",
+            "title": "The Siege of the North, Part 2",
+            "source": "https://www.tvmaze.com/episodes/51735/avatar-the-last-airbender-1x20-book-one-water-chapter-twenty-the-siege-of-the-north-part-2",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_1"
+          }
+        ],
+        "event": "During the siege, Yue gives her life to restore the Moon Spirit."
+      }
+    }
+  },
+  {
+    "id": "south",
+    "name": "Southern Water Tribe",
+    "x": 46,
+    "y": 93,
+    "region": "Southern Water Tribe · South Pole",
+    "scene": "world",
+    "description": "A community of seafarers and waterbenders on the southern ice.",
+    "stories": {
+      "ATLA": {
+        "characters": [
+          "Q1758871",
+          "Q2060477",
+          "Q1640011"
+        ],
+        "episodes": [
+          {
+            "id": "ATLA-B01-E01",
+            "title": "The Boy in the Iceberg",
+            "source": "https://www.tvmaze.com/episodes/51716/avatar-the-last-airbender-1x01-book-one-water-chapter-one-the-boy-in-the-iceberg",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_1"
+          }
+        ],
+        "event": "Two siblings break open an iceberg and end the Avatar’s century-long absence."
+      },
+      "LOK": {
+        "characters": [
+          "Q2536755",
+          "Q104963797"
+        ],
+        "episodes": [
+          {
+            "id": "LOK-B02-E01",
+            "title": "Rebel Spirit",
+            "source": "https://www.tvmaze.com/episodes/12900/the-legend-of-korra-2x01-rebel-spirit",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_2"
+          },
+          {
+            "id": "LOK-B02-E02",
+            "title": "The Southern Lights",
+            "source": "https://www.tvmaze.com/episodes/12901/the-legend-of-korra-2x02-the-southern-lights",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_2"
+          }
+        ],
+        "event": "Korra opens the southern spirit portal as tensions between the tribes grow."
+      }
+    }
+  },
+  {
+    "id": "capital",
+    "name": "Fire Nation Capital",
+    "x": 9,
+    "y": 46,
+    "region": "Fire Nation",
+    "scene": "world",
+    "description": "The royal palace sits within a volcanic caldera.",
+    "stories": {
+      "ATLA": {
+        "characters": [
+          "Q1997841",
+          "Q3887810"
+        ],
+        "episodes": [
+          {
+            "id": "ATLA-B03-E10",
+            "title": "The Day of Black Sun, Part 1: The Invasion",
+            "source": "https://www.tvmaze.com/episodes/51765/avatar-the-last-airbender-3x10-book-three-fire-chapter-ten-the-day-of-black-sun-part-1-the-invasion",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_3"
+          },
+          {
+            "id": "ATLA-B03-E11",
+            "title": "The Day of Black Sun, Part 2: The Eclipse",
+            "source": "https://www.tvmaze.com/episodes/51766/avatar-the-last-airbender-3x11-book-three-fire-chapter-eleven-the-day-of-black-sun-part-2-the-eclipse",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_3"
+          }
+        ],
+        "event": "During the eclipse, Zuko confronts his father and rejects his plans."
+      }
+    }
+  },
+  {
+    "id": "walls",
+    "name": "Ba Sing Se",
+    "x": 84,
+    "y": 24,
+    "region": "Earth Kingdom",
+    "scene": "world",
+    "description": "Concentric walls divide the great capital into distinct social worlds.",
+    "stories": {
+      "ATLA": {
+        "characters": [
+          "Q1640011",
+          "C008"
+        ],
+        "episodes": [
+          {
+            "id": "ATLA-B02-E14",
+            "title": "City of Walls and Secrets",
+            "source": "https://www.tvmaze.com/episodes/51749/avatar-the-last-airbender-2x14-book-two-earth-chapter-fourteen-city-of-walls-and-secrets",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_2"
+          },
+          {
+            "id": "ATLA-B02-E18",
+            "title": "The Earth King",
+            "source": "https://www.tvmaze.com/episodes/51753/avatar-the-last-airbender-2x18-book-two-earth-chapter-eighteen-the-earth-king",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_2"
+          }
+        ],
+        "event": "The Dai Li keep news of the war from the Earth King."
+      },
+      "LOK": {
+        "characters": [
+          "Q2536755",
+          "C017"
+        ],
+        "episodes": [
+          {
+            "id": "LOK-B03-E03",
+            "title": "The Earth Queen",
+            "source": "https://www.tvmaze.com/episodes/12976/the-legend-of-korra-3x03-the-earth-queen",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_3"
+          }
+        ],
+        "event": "The Earth Queen secretly conscripts new airbenders."
+      }
+    }
+  },
+  {
+    "id": "king",
+    "name": "Omashu",
+    "x": 56,
+    "y": 60,
+    "region": "Earth Kingdom",
+    "scene": "world",
+    "description": "Stone delivery chutes crisscross this mountain city.",
+    "stories": {
+      "ATLA": {
+        "characters": [
+          "Q125506116",
+          "Q1640011"
+        ],
+        "episodes": [
+          {
+            "id": "ATLA-B01-E05",
+            "title": "The King of Omashu",
+            "source": "https://www.tvmaze.com/episodes/51720/avatar-the-last-airbender-1x05-book-one-water-chapter-five-the-king-of-omashu",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_1"
+          },
+          {
+            "id": "ATLA-B02-E03",
+            "title": "Return to Omashu",
+            "source": "https://www.tvmaze.com/episodes/51738/avatar-the-last-airbender-2x03-book-two-earth-chapter-three-return-to-omashu",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_2"
+          }
+        ],
+        "event": "Aang rediscovers an old friend on the throne. When he returns, the city is occupied."
+      }
+    }
+  },
+  {
+    "id": "island",
+    "name": "Kyoshi Island",
+    "x": 59,
+    "y": 84,
+    "region": "Earth Kingdom",
+    "scene": "world",
+    "description": "Home to warriors trained in the fighting style of Avatar Kyoshi.",
+    "stories": {
+      "ATLA": {
+        "characters": [
+          "Q12337660",
+          "Q2060477"
+        ],
+        "episodes": [
+          {
+            "id": "ATLA-B01-E04",
+            "title": "The Warriors of Kyoshi",
+            "source": "https://www.tvmaze.com/episodes/51719/avatar-the-last-airbender-1x04-book-one-water-chapter-four-the-warriors-of-kyoshi",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_1"
+          },
+          {
+            "id": "ATLA-B02-E05",
+            "title": "Avatar Day",
+            "source": "https://www.tvmaze.com/episodes/51740/avatar-the-last-airbender-2x05-book-two-earth-chapter-five-avatar-day",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_2"
+          }
+        ],
+        "event": "Kyoshi once split this land from the mainland to stop Chin’s advance."
+      }
+    }
+  },
+  {
+    "id": "west",
+    "name": "Western Air Temple",
+    "x": 12,
+    "y": 17,
+    "region": "Air Nomads",
+    "scene": "world",
+    "description": "Inverted towers hang beneath a cliff on the western islands.",
+    "stories": {
+      "ATLA": {
+        "characters": [
+          "Q1640011",
+          "Q1997841"
+        ],
+        "episodes": [
+          {
+            "id": "ATLA-B03-E12",
+            "title": "The Western Air Temple",
+            "source": "https://www.tvmaze.com/episodes/51767/avatar-the-last-airbender-3x12-book-three-fire-chapter-twelve-the-western-air-temple",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_3"
+          }
+        ],
+        "event": "Here the group reluctantly accepts a former pursuer as Aang’s firebending teacher."
+      }
+    }
+  },
+  {
+    "id": "east",
+    "name": "Eastern Air Temple",
+    "x": 96,
+    "y": 51,
+    "region": "Air Nomads",
+    "scene": "world",
+    "description": "A secluded sanctuary in the eastern islands.",
+    "stories": {
+      "ATLA": {
+        "characters": [
+          "Q12687367",
+          "Q1640011"
+        ],
+        "episodes": [
+          {
+            "id": "ATLA-B02-E19",
+            "title": "The Guru",
+            "source": "https://www.tvmaze.com/episodes/51754/avatar-the-last-airbender-2x19-book-two-earth-chapter-nineteen-the-guru",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_2"
+          }
+        ],
+        "event": "Guru Pathik guides Aang through the chakras to help him control the Avatar State."
+      }
+    }
+  },
+  {
+    "id": "southern",
+    "name": "Southern Air Temple",
+    "x": 10,
+    "y": 82,
+    "region": "Air Nomads",
+    "scene": "world",
+    "description": "Aang’s childhood home rises above the southern mountains.",
+    "stories": {
+      "ATLA": {
+        "characters": [
+          "Q1640011",
+          "Q1758871"
+        ],
+        "episodes": [
+          {
+            "id": "ATLA-B01-E03",
+            "title": "The Southern Air Temple",
+            "source": "https://www.tvmaze.com/episodes/51718/avatar-the-last-airbender-1x03-book-one-water-chapter-three-the-southern-air-temple",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_1"
+          }
+        ],
+        "event": "Returning home forces Aang to confront the fate of his people."
+      }
+    }
+  },
+  {
+    "id": "northern",
+    "name": "Northern Air Temple",
+    "x": 60,
+    "y": 18,
+    "region": "Air Nomads",
+    "scene": "world",
+    "description": "A mountaintop refuge in the northern Earth Kingdom.",
+    "stories": {
+      "ATLA": {
+        "characters": [
+          "Q113228240",
+          "Q1640011"
+        ],
+        "episodes": [
+          {
+            "id": "ATLA-B01-E17",
+            "title": "The Northern Air Temple",
+            "source": "https://www.tvmaze.com/episodes/51732/avatar-the-last-airbender-1x17-book-one-water-chapter-seventeen-the-northern-air-temple",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_1"
+          }
+        ],
+        "event": "Refugees adapt the temple for a new community of glider pilots."
+      },
+      "LOK": {
+        "characters": [
+          "Q2417573",
+          "Q104651486"
+        ],
+        "episodes": [
+          {
+            "id": "LOK-B03-E07",
+            "title": "Original Airbenders",
+            "source": "https://www.tvmaze.com/episodes/12980/the-legend-of-korra-3x07-original-airbenders",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_3"
+          }
+        ],
+        "event": "Tenzin struggles to turn a group of new airbenders into an Air Nation."
+      }
+    }
+  },
+  {
+    "id": "metal",
+    "name": "Zaofu",
+    "x": 66,
+    "y": 68,
+    "region": "Earth Kingdom",
+    "scene": "world",
+    "description": "Metal domes protect a city of artists and engineers.",
+    "stories": {
+      "LOK": {
+        "characters": [
+          "Q104831881",
+          "Q21233533"
+        ],
+        "episodes": [
+          {
+            "id": "LOK-B03-E05",
+            "title": "The Metal Clan",
+            "source": "https://www.tvmaze.com/episodes/12978/the-legend-of-korra-3x05-the-metal-clan",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_3"
+          },
+          {
+            "id": "LOK-B04-E06",
+            "title": "The Battle of Zaofu",
+            "source": "https://www.tvmaze.com/episodes/40388/the-legend-of-korra-4x06-the-battle-of-zaofu",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_4"
+          }
+        ],
+        "event": "Suyin’s independent city becomes a target of Kuvira’s unification campaign."
+      }
+    }
+  },
+  {
+    "id": "republic",
+    "name": "Republic City",
+    "x": 40,
+    "y": 36,
+    "region": "United Republic",
+    "scene": "world",
+    "description": "The capital stands on the western coast of the continent, in territory once held by Fire Nation colonies.",
+    "stories": {
+      "LOK": {
+        "characters": [
+          "Q2536755",
+          "Q1640011"
+        ],
+        "episodes": [
+          {
+            "id": "LOK-B01-E01",
+            "title": "Welcome to Republic City",
+            "source": "https://www.tvmaze.com/episodes/12891/the-legend-of-korra-1x01-welcome-to-republic-city",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_1"
+          },
+          {
+            "id": "LOK-B04-E13",
+            "title": "The Last Stand",
+            "source": "https://www.tvmaze.com/episodes/58140/the-legend-of-korra-4x13-the-last-stand",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_4"
+          }
+        ],
+        "event": "Aang and Zuko helped found the United Republic. Decades later, Korra arrives to find its capital divided over bending."
+      }
+    }
+  },
+  {
+    "id": "arena",
+    "name": "Pro-bending Arena",
+    "x": 55,
+    "y": 47,
+    "region": "Republic City",
+    "scene": "city",
+    "description": "A raised ring turns three elements into a team sport.",
+    "stories": {
+      "LOK": {
+        "characters": [
+          "Q2536755",
+          "Q19007298",
+          "Q19839921"
+        ],
+        "episodes": [
+          {
+            "id": "LOK-B01-E02",
+            "title": "A Leaf in the Wind",
+            "source": "https://www.tvmaze.com/episodes/12892/the-legend-of-korra-1x02-a-leaf-in-the-wind",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_1"
+          },
+          {
+            "id": "LOK-B01-E06",
+            "title": "And the Winner is...",
+            "source": "https://www.tvmaze.com/episodes/12893/the-legend-of-korra-1x06-and-the-winner-is",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_1"
+          }
+        ],
+        "event": "Korra joins the Fire Ferrets. The championship becomes a stage for the Equalists."
+      }
+    }
+  },
+  {
+    "id": "temple",
+    "name": "Air Temple Island",
+    "x": 13,
+    "y": 61,
+    "region": "Republic City",
+    "scene": "city",
+    "description": "An airbending retreat just across the water from the city.",
+    "stories": {
+      "LOK": {
+        "characters": [
+          "Q2417573",
+          "Q2536755"
+        ],
+        "episodes": [
+          {
+            "id": "LOK-B01-E01",
+            "title": "Welcome to Republic City",
+            "source": "https://www.tvmaze.com/episodes/12891/the-legend-of-korra-1x01-welcome-to-republic-city",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_1"
+          },
+          {
+            "id": "LOK-B01-E02",
+            "title": "A Leaf in the Wind",
+            "source": "https://www.tvmaze.com/episodes/12892/the-legend-of-korra-1x02-a-leaf-in-the-wind",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_1"
+          }
+        ],
+        "event": "Tenzin begins teaching Korra to move like an airbender."
+      }
+    }
+  },
+  {
+    "id": "memorial",
+    "name": "Avatar Aang Memorial",
+    "x": 32,
+    "y": 70,
+    "region": "Republic City",
+    "scene": "city",
+    "description": "A colossal statue watches over the bay from a small island.",
+    "stories": {
+      "LOK": {
+        "characters": [
+          "Q1640011",
+          "Q2536755"
+        ],
+        "episodes": [
+          {
+            "id": "LOK-B01-E01",
+            "title": "Welcome to Republic City",
+            "source": "https://www.tvmaze.com/episodes/12891/the-legend-of-korra-1x01-welcome-to-republic-city",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_1"
+          }
+        ],
+        "event": "The memorial greets a new Avatar arriving in the city her predecessor helped build."
+      }
+    }
+  },
+  {
+    "id": "factory",
+    "name": "Future Industries",
+    "x": 88,
+    "y": 64,
+    "region": "Republic City",
+    "scene": "city",
+    "description": "The Sato family business helped put automobiles on city streets.",
+    "stories": {
+      "LOK": {
+        "characters": [
+          "Q104699335",
+          "Q6389561"
+        ],
+        "episodes": [
+          {
+            "id": "LOK-B01-E07",
+            "title": "The Aftermath",
+            "source": "https://www.tvmaze.com/episodes/12894/the-legend-of-korra-1x07-the-aftermath",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_1"
+          }
+        ],
+        "event": "Asami discovers her father’s allegiance to the Equalists and chooses to oppose him."
+      }
+    }
+  },
+  {
+    "id": "portal",
+    "name": "Spirit Portal",
+    "x": 65,
+    "y": 26,
+    "region": "Republic City",
+    "scene": "city",
+    "description": "A passage between worlds in the heart of the city.",
+    "stories": {
+      "LOK": {
+        "characters": [
+          "Q2536755",
+          "Q21233533"
+        ],
+        "episodes": [
+          {
+            "id": "LOK-B04-E13",
+            "title": "The Last Stand",
+            "source": "https://www.tvmaze.com/episodes/58140/the-legend-of-korra-4x13-the-last-stand",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_4"
+          }
+        ],
+        "event": "Korra diverts the spirit weapon’s energy, opening a new portal in the series finale."
+      }
+    }
+  },
+  {
+    "id": "koh",
+    "name": "Koh’s Lair",
+    "x": 23,
+    "y": 58,
+    "region": "Spirit World",
+    "scene": "spirit",
+    "description": "A dark dwelling where even a fleeting expression is dangerous.",
+    "stories": {
+      "ATLA": {
+        "characters": [
+          "Q1640011"
+        ],
+        "episodes": [
+          {
+            "id": "ATLA-B01-E20",
+            "title": "The Siege of the North, Part 2",
+            "source": "https://www.tvmaze.com/episodes/51735/avatar-the-last-airbender-1x20-book-one-water-chapter-twenty-the-siege-of-the-north-part-2",
+            "reference": "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_season_1"
+          }
+        ],
+        "event": "Aang seeks the Face Stealer’s knowledge of the Moon and Ocean Spirits."
+      }
+    }
+  },
+  {
+    "id": "tree",
+    "name": "Tree of Time",
+    "x": 50,
+    "y": 42,
+    "region": "Spirit World",
+    "scene": "spirit",
+    "description": "An ancient tree tied to the struggle between light and darkness.",
+    "stories": {
+      "LOK": {
+        "characters": [
+          "Q2536755",
+          "Q55686773"
+        ],
+        "episodes": [
+          {
+            "id": "LOK-B02-E08",
+            "title": "Beginnings, Part 2",
+            "source": "https://www.tvmaze.com/episodes/12916/the-legend-of-korra-2x08-beginnings-part-2",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_2"
+          },
+          {
+            "id": "LOK-B02-E14",
+            "title": "Light in the Dark",
+            "source": "https://www.tvmaze.com/episodes/12973/the-legend-of-korra-2x14-light-in-the-dark",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_2"
+          }
+        ],
+        "event": "Wan imprisons Vaatu here. Millennia later, Korra meditates in the tree to reach beyond her physical form."
+      }
+    }
+  },
+  {
+    "id": "fog",
+    "name": "Fog of Lost Souls",
+    "x": 79,
+    "y": 62,
+    "region": "Spirit World",
+    "scene": "spirit",
+    "description": "A mist that traps wanderers inside their own fears.",
+    "stories": {
+      "LOK": {
+        "characters": [
+          "Q2417573",
+          "Q104651974"
+        ],
+        "episodes": [
+          {
+            "id": "LOK-B02-E13",
+            "title": "Darkness Falls",
+            "source": "https://www.tvmaze.com/episodes/12972/the-legend-of-korra-2x13-darkness-falls",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_2"
+          }
+        ],
+        "event": "Tenzin confronts his fear of failing his father while searching for Jinora."
+      }
+    }
+  },
+  {
+    "id": "library",
+    "name": "Wan Shi Tong’s Library",
+    "x": 28,
+    "y": 34,
+    "region": "Spirit World",
+    "scene": "spirit",
+    "description": "A vast archive once buried in the Si Wong Desert.",
+    "stories": {
+      "LOK": {
+        "characters": [
+          "Q104651974"
+        ],
+        "episodes": [
+          {
+            "id": "LOK-B02-E10",
+            "title": "A New Spiritual Age",
+            "source": "https://www.tvmaze.com/episodes/12964/the-legend-of-korra-2x10-a-new-spiritual-age",
+            "reference": "https://en.wikipedia.org/wiki/The_Legend_of_Korra_season_2"
+          }
+        ],
+        "event": "Jinora enters the library in the Spirit World and learns how the portals relate to Harmonic Convergence."
+      }
+    }
+  }
+]

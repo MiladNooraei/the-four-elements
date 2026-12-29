@@ -1,11 +1,12 @@
-import { useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { Landing } from './landing/Landing'
 import { loadEraCounts, type EraCounts } from './data/eras'
 import { Hub } from './hub/Hub'
 import gateways from './assets/gateways.webp'
 import panorama from './assets/eras.webp'
 
-type Screen = 'landing' | 'hub'
+const World = lazy(() => import('./world/World'))
+type Screen = 'landing' | 'hub' | 'world'
 
 export function App() {
   const [screen, setScreen] = useState<Screen>('landing')
@@ -16,6 +17,7 @@ export function App() {
 
   function go(next: Screen) {
     if (destination) return
+    if (next === 'world') void import('./world/World')
     if (next === 'hub') {
       new Image().src = gateways
       const image = new Image()
@@ -37,13 +39,17 @@ export function App() {
   useEffect(() => {
     if (screen === previous.current) return
     previous.current = screen
-    document.querySelector<HTMLElement>(screen === 'hub' ? '#hub-title' : '.invitation button')?.focus({preventScroll:true})
+    document.querySelector<HTMLElement>(screen === 'world' ? '#atlas-title' : screen === 'hub' ? '#hub-title' : '.invitation button')?.focus({preventScroll:true})
   }, [screen])
 
   return <>
     {screen === 'landing'
       ? <Landing onEnter={() => go('hub')} busy={!!destination}/>
-      : <Hub counts={counts} failed={failed} back={() => go('landing')}/>}
+      : screen === 'world'
+      ? <Suspense fallback={<button onClick={() => go('hub')}>Return to paths</button>}>
+          <World back={() => go('hub')}/>
+        </Suspense>
+      : <Hub explore={() => go('world')} counts={counts} failed={failed} back={() => go('landing')}/>}
     {destination && <div className="entering" aria-hidden="true">
       <div className="passage"><i/><i/><i/><i/></div>
     </div>}

@@ -6,3 +6,6 @@ dist/
 !/src/assets/square.webp
 !/src/assets/eras.webp
 !/src/assets/gateways.webp
+!/src/assets/atlas.webp
+!/src/assets/harbor.webp
+!/src/assets/grove.webp
