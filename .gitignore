@@ -90,3 +90,7 @@ revisions.json
 !/frontend/src/assets/spirit-crossing.webp
 
 !/data/public/personality_builder_validation.json
+
+!/data/public/avatar_legacy.json
+
+!/frontend/src/legacy/art/*.webp

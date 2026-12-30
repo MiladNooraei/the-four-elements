@@ -1,6 +1,6 @@
 # The Four Elements
 
-An independent study of how dialogue shifts across the three books of *Avatar: The Last Airbender* and the four books of *The Legend of Korra*. The analytical foundation is complete. This repository contains Python workflows, source records, validation results and compact aggregate datasets. The React frontend includes the interactive world atlas, enchanted library, [Character Chronicles](docs/character_chronicles.md) and [Master the Elements](docs/master_the_elements.md), and [Echoes Across Generations](docs/echoes_spirit_world.md).
+An independent study of how dialogue shifts across the three books of *Avatar: The Last Airbender* and the four books of *The Legend of Korra*. The analytical foundation is complete. This repository contains Python workflows, source records, validation results and compact aggregate datasets. The React frontend includes the interactive world atlas, enchanted library, [Character Chronicles](docs/character_chronicles.md), [Master the Elements](docs/master_the_elements.md), [Echoes Across Generations](docs/echoes_spirit_world.md) and [The Avatar Legacy](docs/avatar_legacy_research.md).
 
 [Full analytical report](docs/phase4_report.md) · [Aggregate data](data/public/analysis.json) · [Field guide](data/public/README.md) · [Source audit](docs/data_source_audit.md)
 
@@ -12,8 +12,11 @@ Choose **Character Chronicles** from the hub to explore 261 profiles and 345 doc
 
 Choose **Master the Elements** to explore the four elemental trees, Energybending and the Avatar State. The five trees connect 41 entries to episode examples and practitioner profiles. **Across generations** compares the people featured in those examples. It cannot establish how common an ability is. The separate Avatar State gateway follows seven named Avatars from Wan to Korra and explains the role of Raava.
 
-
 Choose **Echoes Across Generations** for two Spirit World portals. **Personality DNA** compares the complete-series profiles of 50 characters through named traits and episode-backed examples. **Discover Your Avatar Identity** builds a profile from selected traits, actions, and values. Its optional follow-ups and character matching run locally in the browser. The results distinguish supported and exploratory matches and can leave ties unresolved. See the [matching methodology and held-out comparisons](docs/build_your_personality.md).
+
+Choose **The Avatar Legacy** for three temple exhibits. **The Avatar Cycle** covers 14 documented Avatars. Eight appear on the rotating wheel, which marks the gap after Wan, and six appear in **Other Known Avatars**, including Luyu. Only six links assert direct succession. **Through the Ages** connects 46 events across six eras, including Wan closing the spirit portals and Korra reopening them. **Words of Wisdom** offers 32 original reflections across eight themes. Browse them through the Sanctuary and daily reveal or through the complete, filterable **All Wisdom** gallery.
+
+The Legacy sources include the two animated series, Avatar Studios, published novels and comics, and production evidence from the adult Aang film. The exhibit distinguishes well-documented events, original interpretations and gaps in the record. Explore the [source audit and implementation notes](docs/avatar_legacy_research.md), [artwork provenance](docs/avatar_legacy_artwork.md) and [static dataset](data/public/avatar_legacy.json).
 
 ## Coverage
 
@@ -50,7 +53,9 @@ python -m pip check
 python scripts/validate.py
 python scripts/phase3.py
 PYTHONPATH=scripts python -m unittest discover -s tests
-node --test tests/test_adaptive_quiz.mjs tests/test_identity_builder.mjs
+node --test tests/*.mjs
+python scripts/avatar_legacy.py --check
+npm --prefix frontend run build
 ```
 
 The Phase 3 command rebuilds synopsis coverage only. The tests check the saved Phase 4 aggregates and use synthetic parser fixtures. All requirements for the analytical workflow are in [requirements-phase4.txt](requirements-phase4.txt), which includes [requirements.txt](requirements.txt).
@@ -77,4 +82,4 @@ The first command creates a private audit directory and refreshes the historical
 - Avatar Wiki contributors supplied the five [recovered revisions](data/phase4_sources.json). The wiki reports CC BY-SA for eligible contributions.
 - [TVmaze](https://www.tvmaze.com/api#licensing) episode and cast metadata were selected, normalized and aggregated under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikidata contributors](https://www.wikidata.org/wiki/Wikidata:Licensing) supplied CC0 structured claims. See [metadata provenance](data/provenance.json), [secondary evidence](data/phase2b.json) and [attribution notes](data/README.md).
 
-Repository and software licences, attribution and public access do not clear underlying television rights. The [rights assessment](docs/dialogue_decision.md) documents unresolved questions. Only non-reconstructive analytical outputs are prepared for possible publication. Review source terms and output rights separately before release. Never serve the repository, private inputs or intermediate files.
+Repository and software licences, attribution and public access do not clear underlying television rights. The [rights assessment](docs/dialogue_decision.md) documents unresolved questions. The public bundle contains non-reconstructive analytical outputs and original editorial text. Words of Wisdom presents original scene summaries and reflections with episode and source links. Review source terms and output rights separately before release. Never serve the repository, private inputs or intermediate files.

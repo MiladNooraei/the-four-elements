@@ -10,8 +10,9 @@ const World = lazy(() => import('./world/World'))
 const Library = lazy(() => import('./books/Library'))
 const Hall = lazy(() => import('./characters/Hall'))
 const Sanctuary = lazy(() => import('./elements/Sanctuary'))
+const Legacy = lazy(() => import('./legacy/Legacy'))
 const Echoes = lazy(() => import('./echoes/Echoes'))
-type Screen = 'echoes' | 'landing' | 'hub' | 'world' | 'books' | 'characters' | 'elements'
+type Screen = 'echoes' | 'landing' | 'hub' | 'world' | 'books' | 'characters' | 'elements' | 'legacy'
 
 export function App() {
   const [screen, setScreen] = useState<Screen>('landing')
@@ -28,6 +29,7 @@ export function App() {
 
   function go(next: Screen) {
     if (destination) return
+    if (next === 'legacy') void import('./legacy/Legacy')
     if (next === 'echoes') void import('./echoes/Echoes')
     if (next === 'elements') void import('./elements/Sanctuary')
     if (next === 'characters') void import('./characters/Hall')
@@ -72,6 +74,7 @@ export function App() {
             : screen === 'books'
             ? <Library back={() => go('hub')}/>
             : screen === 'elements' ? <Sanctuary back={() => go('hub')}/>
+            : screen === 'legacy' ? <Legacy back={() => go('hub')}/>
             : <Hall back={() => go('hub')}/>}
         </Suspense>
       : <Hub explore={go} counts={counts} failed={failed} back={() => go('landing')}/>}

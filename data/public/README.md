@@ -25,3 +25,7 @@ coverage.csv groups 29 December 2026 metadata by book and series. All denotes po
 dialogue_aggregates.csv contains only counts and percentages. Observed measures use all labelled word-bearing entries. Screened excludes five Korra chapters with a single row each. Normalized labels count distinct strings. Candidate IDs are provisional roster matches. Mapped rows, repeat flags and lead statistics use screened data. Lead rows and words refer to the normalized protagonist label. lead_word_pct is its percentage of all screened words. Series totals pool chapters. Do not sum unique labels or IDs across books.
 
 Dialogue sources are Avery Robbins' [Appa](https://github.com/averyrobbins1/appa) via [TidyTuesday](https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-08-11) and [BrunoBVR/projectATLA](https://github.com/BrunoBVR/projectATLA). The TVmaze licence above applies to the metadata adaptation. No additional rights in TV scripts are claimed. These files are staged locally for review only. No deployment or publication is authorised by this notice.
+
+## Avatar Legacy
+
+[Avatar Legacy research](../../docs/avatar_legacy_research.md) documents the sources, evidence boundaries and exhibition proposals for [the static research export](avatar_legacy.json). The Avatar Legacy exhibit uses this export for Avatar profiles, historical events and original scene-based wisdom. Generate or check the export offline with `python3 scripts/avatar_legacy.py` or `python3 scripts/avatar_legacy.py --check` from the repository root.

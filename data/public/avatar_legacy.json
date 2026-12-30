@@ -1,0 +1,3216 @@
+{
+  "schemaVersion": 2,
+  "series": [
+    "ATLA",
+    "LOK"
+  ],
+  "eraLabels": {
+    "ancient": "The age of lion turtles",
+    "earlier": "The earlier Avatars",
+    "war": "The Hundred Year War",
+    "rebuilding": "Reconstruction and a shared capital",
+    "republic": "An industrial and spiritual crossroads",
+    "change": "A world remade"
+  },
+  "themeLabels": {
+    "love-friendship": "Love and friendship",
+    "destiny-identity": "Destiny and identity",
+    "loss-grief": "Loss and grief",
+    "hope-perseverance": "Hope and perseverance",
+    "balance-peace": "Balance and peace",
+    "redemption-forgiveness": "Redemption and forgiveness",
+    "courage-fear": "Courage and fear",
+    "acceptance-growth": "Acceptance and personal growth"
+  },
+  "avatars": [
+    {
+      "id": "wan",
+      "name": "Wan",
+      "element": "Fire",
+      "origin": "City on a fire-granting lion turtle",
+      "era": "Age of lion turtles",
+      "coverage": "profile",
+      "known": "Initially receives fire, gains access to other elements with Raava's help, and mistakenly frees Vaatu.",
+      "decision": "Joins with Raava at Harmonic Convergence and ultimately separates most humans and spirits by closing the physical portals.",
+      "legacy": "Their union begins the line of reincarnating Avatars.",
+      "limits": "Fire Nation did not yet exist. No direct successor is identified here.",
+      "characterId": "Q55686773",
+      "sourceRefs": [
+        "LOK-B02-E07",
+        "LOK-B02-E08",
+        "studio"
+      ],
+      "editorialReading": "An early error makes repair as important to his story as discovery.",
+      "perspective": {
+        "temperament": "His early confidence is tempered by the consequences of freeing Vaatu. Exile brings him into contact with spirits his city had taught him to fear.",
+        "philosophy": "His first alliance with Raava reframes the Avatar's role around responsibility for both worlds.",
+        "struggle": "He gains the elements through cooperation, but his attempt to prevent conflict outlives him as unfinished work.",
+        "sourceRefs": [
+          "LOK-B02-E07",
+          "LOK-B02-E08",
+          "studio"
+        ]
+      }
+    },
+    {
+      "id": "szeto",
+      "name": "Szeto",
+      "element": "Fire",
+      "origin": "Fire Nation",
+      "era": "Before Yangchen",
+      "coverage": "profile",
+      "known": "The Fire Nation's recovery is associated with his work in its government during the reign of Fire Lord Yosor.",
+      "decision": "Works through court office and administration to address internal crisis.",
+      "legacy": "Offers an example of an Avatar shaping institutions through public service.",
+      "limits": "Exact birth and death dates and the identity of his predecessor are omitted. The book history, rather than identifying a statue by shape, anchors the name.",
+      "characterId": null,
+      "sourceRefs": [
+        "shadow",
+        "shadow_recap"
+      ],
+      "editorialReading": "His story makes administration a form of intervention.",
+      "perspective": {
+        "temperament": "The surviving political accounts emphasize patience and administrative skill. They give much less access to his private life.",
+        "philosophy": "He chooses a position in the Fire Nation's government and works through its institutions.",
+        "struggle": "National recovery offers a visible achievement. The evidence here cannot say how he resolved tensions between a single nation's needs and the Avatar's broader duties.",
+        "sourceRefs": [
+          "shadow",
+          "shadow_recap",
+          "official_cycle"
+        ]
+      }
+    },
+    {
+      "id": "yangchen",
+      "name": "Yangchen",
+      "element": "Air",
+      "origin": "Air Nomads, Western Air Temple",
+      "era": "Between Szeto and Kuruk",
+      "coverage": "profile",
+      "known": "Intervenes in crises surrounding the Shang cities and later advises Aang about his obligations to the world.",
+      "decision": "Accepts difficult political trade-offs while trying to protect people and contain destabilizing power.",
+      "legacy": "Her reputation survives as a model of an Avatar who intervened directly in human affairs.",
+      "limits": "Do not infer that every later spiritual crisis was caused by one choice of hers.",
+      "characterId": "Q125599249",
+      "sourceRefs": [
+        "yee",
+        "yangchen",
+        "ATLA-B03-E19",
+        "studio",
+        "rift",
+        "wiki_discovery"
+      ],
+      "editorialReading": "Public peace and personal spiritual ideals can pull apart.",
+      "perspective": {
+        "temperament": "Her actions in the novels reveal a strategist willing to negotiate with people who put commerce before public safety.",
+        "philosophy": "Her later advice to Aang emphasizes an Avatar's responsibilities to others. As a young Avatar she also reaches a settlement with General Old Iron.",
+        "struggle": "The Shang city conflicts expose the costs of secrecy and persuasion. Aang encounters the consequences of the older agreement when the sacred site becomes industrial land.",
+        "sourceRefs": [
+          "yee",
+          "yangchen",
+          "ATLA-B03-E19",
+          "rift",
+          "studio"
+        ]
+      }
+    },
+    {
+      "id": "kuruk",
+      "name": "Kuruk",
+      "element": "Water",
+      "origin": "Northern Water Tribe",
+      "era": "Between Yangchen and Kyoshi",
+      "coverage": "profile",
+      "known": "The Kyoshi novels disclose fights with spirits that contrast with Kuruk's public reputation. He recalls losing his beloved to Koh and regrets earlier inaction.",
+      "decision": "Fights dangerous spirits away from public view.",
+      "legacy": "His hidden work reframes the idea that his period was uneventful.",
+      "limits": "His recorded inner life is uneven across the animated and novel accounts.",
+      "characterId": "Q1122316",
+      "sourceRefs": [
+        "ATLA-B01-E20",
+        "ATLA-B03-E19",
+        "shadow",
+        "studio",
+        "kuruk_short"
+      ],
+      "editorialReading": "He speaks to Aang about the cost of being slow to act. His own story also asks how people judge burdens carried privately.",
+      "perspective": {
+        "temperament": "He appears carefree to those around him while the novels describe dangerous struggles that the public rarely sees.",
+        "philosophy": "In his advice to Aang he warns through personal regret, giving unusual intimacy to a responsibility usually framed in public terms.",
+        "struggle": "Koh's attack at the wedding and the earlier secret spirit battles are distinct sources of pain.",
+        "sourceRefs": [
+          "shadow",
+          "kuruk_short",
+          "ATLA-B03-E19",
+          "studio"
+        ]
+      }
+    },
+    {
+      "id": "kyoshi",
+      "name": "Kyoshi",
+      "element": "Earth",
+      "origin": "Earth Kingdom",
+      "era": "Between Kuruk and Roku",
+      "coverage": "profile",
+      "known": "Separates her home from the mainland during Chin's advance and is associated with the founding of the Dai Li and Kyoshi Warriors.",
+      "decision": "Protects her community by making the peninsula an island. Chin dies as the cliff beneath him gives way.",
+      "legacy": "Her local institutions outlast her, and the Dai Li later becomes an instrument of repression.",
+      "limits": "The village's account of Chin's death and Kyoshi's account differ; the episode presents both.",
+      "characterId": "Q12683026",
+      "sourceRefs": [
+        "ATLA-B02-E05",
+        "ATLA-B02-E14",
+        "rise",
+        "studio"
+      ],
+      "editorialReading": "A protective intervention and the longer life of an institution deserve separate judgments.",
+      "perspective": {
+        "temperament": "From an uncertain beginning and a disputed identification, she becomes willing to act decisively even when officials or armies oppose her.",
+        "philosophy": "She prizes protecting a vulnerable community and accepts the responsibility that comes with decisive action.",
+        "struggle": "Her intervention against Chin preserves her home. Institutions created under her watch have complicated afterlives, especially the Dai Li.",
+        "sourceRefs": [
+          "rise",
+          "shadow",
+          "ATLA-B02-E05",
+          "ATLA-B03-E19",
+          "studio"
+        ]
+      }
+    },
+    {
+      "id": "roku",
+      "name": "Roku",
+      "element": "Fire",
+      "origin": "Fire Nation",
+      "era": "Before the Hundred Year War",
+      "coverage": "profile",
+      "known": "Sozin is his friend before their political break. Before his death, Roku confronts Sozin over expansion abroad.",
+      "decision": "Restrains Sozin during their confrontation; years later Sozin leaves him on the erupting island.",
+      "legacy": "Roku's death removes a major obstacle to Sozin and his later guidance informs Aang.",
+      "limits": "Treat the young Roku adventure and older Roku flashbacks as distinct periods.",
+      "characterId": "Q3439891",
+      "sourceRefs": [
+        "ATLA-B03-E06",
+        "ATLA-B03-E19",
+        "roku_book",
+        "roku_awake",
+        "studio"
+      ],
+      "editorialReading": "Loyalty to a friend can conflict with the duty to intervene.",
+      "perspective": {
+        "temperament": "The novels show a younger Roku struggling with trust and his emerging public role. The series later shows affection and mistrust existing together in his friendship with Sozin.",
+        "philosophy": "His role requires a commitment beyond the Fire Nation even when he owes loyalty to a friend and crown prince.",
+        "struggle": "His warning to Sozin buys time without preventing the later invasion. As a past life he passes what he learned to Aang.",
+        "sourceRefs": [
+          "roku_book",
+          "roku_awake",
+          "ATLA-B03-E06",
+          "ATLA-B03-E19"
+        ]
+      }
+    },
+    {
+      "id": "aang",
+      "name": "Aang",
+      "element": "Air",
+      "origin": "Air Nomads, Southern Air Temple",
+      "era": "War's end and reconstruction",
+      "coverage": "profile",
+      "known": "Survives a century in ice, returns during the war and becomes Korra's immediate predecessor.",
+      "decision": "Removes Ozai's bending and leaves him alive to end his rule.",
+      "legacy": "Helps establish the postwar order and is a past-life guide to Korra before the link is severed.",
+      "limits": "Separate the original series, postwar comics and adult Aang film when showing events.",
+      "characterId": "Q1640011",
+      "sourceRefs": [
+        "ATLA-B01-E01",
+        "ATLA-B03-E21",
+        "LOK-B01-E12",
+        "promise",
+        "studio",
+        "film_story"
+      ],
+      "editorialReading": "The finale tests whether effective action can preserve a deeply held boundary.",
+      "perspective": {
+        "temperament": "Playful and attached to his teachers, he carries grief for the Air Nomads and fears losing what he can still pass on.",
+        "philosophy": "He searches for a way to protect others that also respects his commitment to preserving life.",
+        "struggle": "Stopping Ozai does not settle the fate of former colonies. The comics and film extend his work into harder questions of coexistence and cultural survival.",
+        "sourceRefs": [
+          "ATLA-B01-E03",
+          "ATLA-B03-E19",
+          "ATLA-B03-E21",
+          "promise",
+          "rift",
+          "film_story"
+        ]
+      }
+    },
+    {
+      "id": "korra",
+      "name": "Korra",
+      "element": "Water",
+      "origin": "Southern Water Tribe",
+      "era": "United Republic and renewed spirit contact",
+      "coverage": "profile",
+      "known": "Confronts the Equalists, Unalaq, the Red Lotus and Kuvira. The prior-life connection is severed and her bond with Raava is restored.",
+      "decision": "Leaves the spirit portals open after Harmonic Convergence and later protects Kuvira from the spirit weapon.",
+      "legacy": "Spiritual access and a renewed Air Nation transform the world in her era.",
+      "limits": "The state of the cycle beyond Korra's covered stories is outside scope.",
+      "characterId": "Q2536755",
+      "sourceRefs": [
+        "LOK-B01-E12",
+        "LOK-B02-E14",
+        "LOK-B03-E13",
+        "LOK-B04-E13",
+        "turf"
+      ],
+      "editorialReading": "Her recovery and final confrontation allow strength and openness to coexist.",
+      "perspective": {
+        "temperament": "She begins eager to confront threats directly. Later episodes make room for the difficulty of recovery and for recognizing fear in another person.",
+        "philosophy": "Her decision to leave the portals open puts balance in a relationship between worlds that must be maintained over time.",
+        "struggle": "Poisoning, isolation and the loss of previous guidance force changes that training alone cannot address. Protecting Kuvira makes a different kind of intervention possible.",
+        "sourceRefs": [
+          "LOK-B02-E14",
+          "LOK-B03-E13",
+          "LOK-B04-E02",
+          "LOK-B04-E13"
+        ]
+      }
+    },
+    {
+      "id": "gun",
+      "name": "Gun",
+      "element": null,
+      "origin": null,
+      "era": "Earlier than Yangchen",
+      "coverage": "attestation",
+      "known": "Yangchen's inherited memories are associated with an Avatar named Gun and a disastrous wave at Ha’an.",
+      "decision": "The public prologue describes an unsuccessful effort to hold back the water.",
+      "legacy": null,
+      "limits": "Native element, origin and precise order are not established by the cited excerpt. Character Chronicles has an unrelated Gun ID.",
+      "characterId": null,
+      "sourceRefs": [
+        "dawn",
+        "official_cycle"
+      ],
+      "editorialReading": "The recollection is about a failure that outlives the person who experienced it.",
+      "perspective": {
+        "temperament": null,
+        "philosophy": null,
+        "struggle": "The public account preserves one failed attempt to hold back a wave and the personal loss connected to it. It cannot establish how Gun generally governed or resolved conflicts.",
+        "sourceRefs": [
+          "dawn",
+          "official_cycle"
+        ]
+      }
+    },
+    {
+      "id": "salai",
+      "name": "Salai",
+      "element": null,
+      "origin": null,
+      "era": "Remembered by Kyoshi's era",
+      "coverage": "attestation",
+      "known": "A past Avatar named in the Kyoshi novels and remembered with distinction.",
+      "decision": null,
+      "legacy": null,
+      "limits": "No element, specific achievement, visual identity or immediate successor assigned. The public novel listings are supplemented by an official overview and a secondary scene locator.",
+      "characterId": null,
+      "sourceRefs": [
+        "rise",
+        "salai_recap",
+        "official_cycle"
+      ],
+      "editorialReading": "The evidence supports a reputation, not an account of how it was earned.",
+      "perspective": {
+        "temperament": null,
+        "philosophy": null,
+        "struggle": "The available references preserve a celebrated name. Specific methods, decisions and personal motives remain unrecorded here.",
+        "sourceRefs": [
+          "rise",
+          "salai_recap",
+          "official_cycle"
+        ]
+      }
+    },
+    {
+      "id": "zalir",
+      "name": "Zalir",
+      "element": "Fire",
+      "origin": "Fire Islands",
+      "era": "Past life remembered in Roku's era",
+      "coverage": "attestation",
+      "known": "Ribay identifies Zalir as a previous Avatar represented among statues in The Reckoning of Roku.",
+      "decision": null,
+      "legacy": null,
+      "limits": "The author interview anchors the name. The Fire Islands association and native element come from the secondary catalogue of the statue passage. Exact succession position and life events remain open.",
+      "characterId": null,
+      "sourceRefs": [
+        "roku_book",
+        "ribay",
+        "wiki_discovery"
+      ],
+      "editorialReading": null,
+      "perspective": {
+        "temperament": null,
+        "philosophy": null,
+        "struggle": "The statue attests to how a past Avatar was remembered in Roku's time. Reliable public sources used here do not describe a major decision or personal philosophy.",
+        "sourceRefs": [
+          "roku_book",
+          "ribay",
+          "wiki_discovery"
+        ]
+      }
+    },
+    {
+      "id": "sonam",
+      "name": "Sonam",
+      "element": "Air",
+      "origin": "Air Nomads",
+      "era": "Early airbending age, before Aang",
+      "coverage": "attestation",
+      "known": "An Air Avatar associated with a staff capable of granting airbending, whose history Aang learns from Xian.",
+      "decision": null,
+      "legacy": "Her staff draws Aang into a search for a way to restore his culture.",
+      "limits": "The cast guide spells her name Sonam and the official clip page uses Sonum. A released-film review corroborates her native element. Exact dates and neighbors in the cycle are unknown.",
+      "characterId": null,
+      "sourceRefs": [
+        "film",
+        "film_cast",
+        "film_clip",
+        "film_review"
+      ],
+      "editorialReading": null,
+      "perspective": {
+        "temperament": null,
+        "philosophy": "The film presents the power to give others airbending as a question of responsibility. Sonam's personal doctrine is not independently established here.",
+        "struggle": "Later generations know fragments of what happened to Sonam and her staff. Xian's account includes a legend about her disappearance on Mount Baihu.",
+        "sourceRefs": [
+          "film",
+          "film_cast",
+          "film_review"
+        ]
+      }
+    },
+    {
+      "id": "xian",
+      "name": "Xian",
+      "element": "Earth",
+      "origin": "Earth Kingdom",
+      "era": "Before Aang, exact era uncertain",
+      "coverage": "attestation",
+      "known": "Aang consults Xian and learns about Sonam and her staff.",
+      "decision": null,
+      "legacy": null,
+      "limits": "The cast guide confirms the name and a released-film review corroborates the scene. Two secondary descriptions identify his Earth affiliation. The official cast guide gives no exact position in the cycle.",
+      "characterId": null,
+      "sourceRefs": [
+        "film",
+        "film_cast",
+        "film_review",
+        "wiki_discovery",
+        "xian_review"
+      ],
+      "editorialReading": null,
+      "perspective": {
+        "temperament": "In the film, retrieving the relevant memory takes effort. Xian's eventual recollection helps Aang act.",
+        "philosophy": "His recorded role here is that of a guide who passes on knowledge about another Avatar.",
+        "struggle": null,
+        "sourceRefs": [
+          "film",
+          "film_cast",
+          "film_review",
+          "xian_review"
+        ]
+      }
+    },
+    {
+      "id": "luyu",
+      "name": "Luyu",
+      "element": null,
+      "origin": null,
+      "era": "Earlier Avatar, exact era unknown",
+      "coverage": "attestation",
+      "known": "Aang visits Luyu in a woodland illustration used in the end credits of the adult Aang film. Production designer Jake Panian identifies Luyu by name.",
+      "decision": null,
+      "legacy": null,
+      "limits": "The credits artwork and Panian’s identification establish the name and encounter. Luyu’s native element, home, lifetime and closest lives in the cycle remain unverified here.",
+      "characterId": null,
+      "sourceRefs": [
+        "film",
+        "luyu_art",
+        "luyu_coverage"
+      ],
+      "editorialReading": null,
+      "perspective": {
+        "temperament": null,
+        "philosophy": null,
+        "struggle": null,
+        "sourceRefs": [
+          "luyu_art"
+        ]
+      }
+    }
+  ],
+  "directSuccession": [
+    {
+      "from": "szeto",
+      "to": "yangchen",
+      "sourceRefs": [
+        "shadow",
+        "shadow_recap",
+        "official_cycle"
+      ]
+    },
+    {
+      "from": "yangchen",
+      "to": "kuruk",
+      "sourceRefs": [
+        "studio",
+        "shadow",
+        "official_cycle"
+      ]
+    },
+    {
+      "from": "kuruk",
+      "to": "kyoshi",
+      "sourceRefs": [
+        "yee",
+        "shadow",
+        "studio"
+      ]
+    },
+    {
+      "from": "kyoshi",
+      "to": "roku",
+      "sourceRefs": [
+        "roku_book",
+        "ribay",
+        "studio"
+      ]
+    },
+    {
+      "from": "roku",
+      "to": "aang",
+      "sourceRefs": [
+        "ATLA-B03-E06",
+        "ATLA-B03-E19"
+      ]
+    },
+    {
+      "from": "aang",
+      "to": "korra",
+      "sourceRefs": [
+        "LOK-B01-E01",
+        "LOK-B01-E12"
+      ]
+    }
+  ],
+  "pastLifeConnections": [
+    {
+      "id": "advice-to-aang",
+      "rememberedAvatar": "yangchen",
+      "witnessAvatar": "aang",
+      "kind": "guidance",
+      "description": "Yangchen advises Aang to weigh his spiritual commitments against the responsibilities of protecting the world.",
+      "sourceRefs": [
+        "ATLA-B03-E19"
+      ]
+    },
+    {
+      "id": "kuruk-remembers-loss",
+      "rememberedAvatar": "kuruk",
+      "witnessAvatar": "aang",
+      "kind": "guidance",
+      "description": "Kuruk recounts his regret over failing to act sooner and the loss of his beloved when Aang turns to his predecessors.",
+      "sourceRefs": [
+        "ATLA-B03-E19"
+      ]
+    },
+    {
+      "id": "kyoshi-answers-aang",
+      "rememberedAvatar": "kyoshi",
+      "witnessAvatar": "aang",
+      "kind": "guidance",
+      "description": "Kyoshi describes her confrontation with Chin and urges Aang to take responsibility for the outcome of his choice.",
+      "sourceRefs": [
+        "ATLA-B02-E05",
+        "ATLA-B03-E19"
+      ]
+    },
+    {
+      "id": "roku-guides-aang",
+      "rememberedAvatar": "roku",
+      "witnessAvatar": "aang",
+      "kind": "guidance",
+      "description": "Roku warns Aang about the comet and shares his failure to stop Sozin sooner.",
+      "sourceRefs": [
+        "ATLA-B01-E08",
+        "ATLA-B03-E06"
+      ]
+    },
+    {
+      "id": "aang-appears-to-korra",
+      "rememberedAvatar": "aang",
+      "witnessAvatar": "korra",
+      "kind": "inherited-memory",
+      "description": "Korra experiences scenes from Aang’s encounter with Yakone as she pieces together the threat in her own time.",
+      "sourceRefs": [
+        "LOK-B01-E08",
+        "LOK-B01-E09"
+      ]
+    },
+    {
+      "id": "aang-helps-korra",
+      "rememberedAvatar": "aang",
+      "witnessAvatar": "korra",
+      "kind": "guidance",
+      "description": "Aang appears after Korra loses access to most of her bending and helps restore it.",
+      "sourceRefs": [
+        "LOK-B01-E12"
+      ]
+    },
+    {
+      "id": "wan-remembers-raava",
+      "rememberedAvatar": "wan",
+      "witnessAvatar": "korra",
+      "kind": "inherited-memory",
+      "description": "Korra sees Wan's alliance with Raava and the events that began the Avatar cycle.",
+      "sourceRefs": [
+        "LOK-B02-E07",
+        "LOK-B02-E08"
+      ]
+    },
+    {
+      "id": "gun-at-haan",
+      "rememberedAvatar": "gun",
+      "witnessAvatar": "yangchen",
+      "kind": "inherited-memory",
+      "description": "The account of Gun's failure at Ha’an reaches Yangchen through inherited memories.",
+      "sourceRefs": [
+        "dawn"
+      ]
+    },
+    {
+      "id": "sonam-staff",
+      "rememberedAvatar": "sonam",
+      "witnessAvatar": "xian",
+      "kind": "historical-knowledge",
+      "description": "Xian recounts what is remembered of Sonam and her staff when Aang asks about her.",
+      "sourceRefs": [
+        "film",
+        "film_review"
+      ]
+    },
+    {
+      "id": "xian-answers-aang",
+      "rememberedAvatar": "xian",
+      "witnessAvatar": "aang",
+      "kind": "guidance",
+      "description": "Aang reaches Xian while seeking information about an Air Avatar he cannot contact.",
+      "sourceRefs": [
+        "film",
+        "film_review"
+      ]
+    }
+  ],
+  "anonymousEvidence": {
+    "sourceRefs": [
+      "ATLA-B01-E03",
+      "ATLA-B02-E01",
+      "studio"
+    ],
+    "description": "Temple statues and past-life visions depict unnamed Avatars. The studio timeline describes over ninety lives between Wan and Yangchen, without identifying them individually.",
+    "limits": "No count is derived from the illustrations. Repeated or ambiguous depictions do not receive invented identities or exact succession positions."
+  },
+  "events": [
+    {
+      "id": "lion-turtle-cities",
+      "era": "ancient",
+      "title": "Shelter on the lion turtles",
+      "when": "Before Wan becomes the Avatar",
+      "precision": "relative",
+      "after": [],
+      "event": "Humans live in settlements carried by lion turtles and borrow elemental power when venturing into the Spirit Wilds.",
+      "consequence": "These settlements offer protection in a world where humans and spirits already share physical space.",
+      "characterIds": [
+        "Q55686773"
+      ],
+      "avatarIds": [
+        "wan"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "LOK-B02-E07",
+        "studio"
+      ]
+    },
+    {
+      "id": "wan-keeps-fire",
+      "era": "ancient",
+      "title": "Wan carries fire into exile",
+      "when": "During Wan's early travels",
+      "precision": "relative",
+      "after": [
+        "lion-turtle-cities"
+      ],
+      "event": "Exiled from his settlement, Wan keeps the fire he received from its lion turtle and learns to use it differently while living among spirits.",
+      "consequence": "The episode distinguishes receiving the element from learning how to use it.",
+      "characterIds": [
+        "Q55686773"
+      ],
+      "avatarIds": [
+        "wan"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "LOK-B02-E07"
+      ]
+    },
+    {
+      "id": "first-avatar",
+      "era": "ancient",
+      "title": "Wan and Raava unite",
+      "when": "An ancient Harmonic Convergence",
+      "precision": "approximate",
+      "after": [
+        "wan-keeps-fire"
+      ],
+      "event": "After freeing Vaatu, Wan travels with Raava and gains access to the other elements. The two join permanently during their confrontation with Vaatu.",
+      "consequence": "Their bond begins the reincarnating Avatar line.",
+      "characterIds": [
+        "Q55686773",
+        "Q55686787",
+        "Q19610299"
+      ],
+      "avatarIds": [
+        "wan"
+      ],
+      "placeIds": [
+        "south"
+      ],
+      "sourceRefs": [
+        "LOK-B02-E07",
+        "LOK-B02-E08",
+        "studio"
+      ]
+    },
+    {
+      "id": "portals-sealed",
+      "era": "ancient",
+      "title": "Wan closes the portals",
+      "when": "After the first union with Raava",
+      "precision": "relative",
+      "after": [
+        "first-avatar"
+      ],
+      "event": "Wan closes the two physical spirit portals and acts as a bridge between humans and spirits.",
+      "consequence": "Physical passage between the worlds becomes exceptional.",
+      "characterIds": [
+        "Q55686773",
+        "Q55686787"
+      ],
+      "avatarIds": [
+        "wan"
+      ],
+      "placeIds": [
+        "north",
+        "south"
+      ],
+      "sourceRefs": [
+        "LOK-B02-E08"
+      ]
+    },
+    {
+      "id": "four-nations",
+      "era": "ancient",
+      "title": "The four nations take shape",
+      "when": "Across the long interval after the lion-turtle era",
+      "precision": "uncertain",
+      "after": [
+        "lion-turtle-cities"
+      ],
+      "event": "By the original series, the Air Nomads, Water Tribes, Earth Kingdom and Fire Nation have distinct institutions and bending traditions.",
+      "consequence": "The later political map divides peoples and territories in ways the lion-turtle settlements did not. Their individual foundation dates and order are outside this record.",
+      "characterIds": [],
+      "avatarIds": [],
+      "placeIds": [
+        "north",
+        "south",
+        "capital"
+      ],
+      "sourceRefs": [
+        "LOK-B02-E08",
+        "ATLA-B01-E01",
+        "studio"
+      ]
+    },
+    {
+      "id": "haan-wave",
+      "era": "earlier",
+      "title": "The wave at Ha’an",
+      "when": "Before Yangchen, precise position uncertain",
+      "precision": "uncertain",
+      "after": [],
+      "event": "Gun attempts to hold back a devastating wave, as remembered through Yangchen’s connection to earlier Avatars.",
+      "consequence": "The recollection preserves the consequences of a failed rescue and a past life remembered in fragments.",
+      "characterIds": [],
+      "avatarIds": [
+        "gun"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "dawn",
+        "official_cycle"
+      ]
+    },
+    {
+      "id": "sonam-staff-legend",
+      "era": "earlier",
+      "title": "The vanished staff",
+      "when": "Before Aang, precise position uncertain",
+      "precision": "uncertain",
+      "after": [],
+      "event": "The film recounts a staff associated with Sonam that could give airbending to others. Xian recalls a legend linking its disappearance to Mount Baihu.",
+      "consequence": "The legend later gives Aang a possible lead in his effort to recover his people's culture. Its telling leaves parts of Sonam's own life unresolved.",
+      "characterIds": [],
+      "avatarIds": [
+        "sonam",
+        "xian"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "film",
+        "film_review"
+      ]
+    },
+    {
+      "id": "fire-court",
+      "era": "earlier",
+      "title": "Szeto works through the Fire court",
+      "when": "During Fire Lord Yosor's reign",
+      "precision": "relative",
+      "after": [],
+      "event": "Szeto serves in government while the Fire Nation faces internal problems.",
+      "consequence": "His career shows an Avatar using administration to deal with a national crisis.",
+      "characterIds": [],
+      "avatarIds": [
+        "szeto"
+      ],
+      "placeIds": [
+        "capital"
+      ],
+      "sourceRefs": [
+        "shadow",
+        "shadow_recap"
+      ]
+    },
+    {
+      "id": "old-iron-pact",
+      "era": "earlier",
+      "title": "Yangchen bargains with General Old Iron",
+      "when": "During Yangchen’s lifetime",
+      "precision": "uncertain",
+      "after": [
+        "fire-court"
+      ],
+      "event": "After the loss of another spirit, Yangchen reaches an agreement with General Old Iron.",
+      "consequence": "Their agreement links a sacred site and Air Nomad observance to the spirit's later return in Aang's time.",
+      "characterIds": [
+        "Q125599249"
+      ],
+      "avatarIds": [
+        "yangchen"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "rift",
+        "studio"
+      ]
+    },
+    {
+      "id": "shang-cities",
+      "era": "earlier",
+      "title": "Yangchen and the Shang cities",
+      "when": "During Yangchen's lifetime",
+      "precision": "relative",
+      "after": [
+        "fire-court"
+      ],
+      "event": "Yangchen and her allies confront conflicts over political and commercial power, including a dangerous secret that destabilizes negotiations.",
+      "consequence": "The crisis puts her responsibility for immediate peace in tension with the risks of political compromise.",
+      "characterIds": [
+        "Q125599249"
+      ],
+      "avatarIds": [
+        "yangchen"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "yee",
+        "yangchen",
+        "studio"
+      ]
+    },
+    {
+      "id": "kuruk-spirits",
+      "era": "earlier",
+      "title": "Kuruk fights in secret",
+      "when": "During Kuruk's lifetime",
+      "precision": "relative",
+      "after": [
+        "shang-cities"
+      ],
+      "event": "Kuruk fights harmful spirits beyond public view. In his advice to Aang, he remembers a personal loss linked to Koh.",
+      "consequence": "The fuller novel account complicates his reputation as an Avatar who lived through a peaceful period.",
+      "characterIds": [
+        "Q1122316"
+      ],
+      "avatarIds": [
+        "kuruk"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "shadow",
+        "studio",
+        "ATLA-B03-E19"
+      ]
+    },
+    {
+      "id": "kuruk-wedding",
+      "era": "earlier",
+      "title": "Loss at the Spirit Oasis",
+      "when": "During Kuruk’s lifetime",
+      "precision": "uncertain",
+      "after": [
+        "shang-cities"
+      ],
+      "event": "Kuruk's wedding ends in tragedy when he loses his beloved to Koh.",
+      "consequence": "The experience informs the more personal account he later shares with Aang.",
+      "characterIds": [
+        "Q1122316"
+      ],
+      "avatarIds": [
+        "kuruk"
+      ],
+      "placeIds": [
+        "north"
+      ],
+      "sourceRefs": [
+        "kuruk_short",
+        "ATLA-B03-E19"
+      ]
+    },
+    {
+      "id": "kyoshi-training",
+      "era": "earlier",
+      "title": "A contested Avatar comes into her own",
+      "when": "Early in Kyoshi’s life",
+      "precision": "relative",
+      "after": [
+        "kuruk-spirits"
+      ],
+      "event": "Kyoshi's identification unsettles the circle that had accepted another young person as the Avatar. She flees with Rangi and seeks training and allies outside established channels.",
+      "consequence": "Her path gives her an education in how power and injustice look from outside the Avatar's official household.",
+      "characterIds": [
+        "Q12683026"
+      ],
+      "avatarIds": [
+        "kyoshi"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "rise",
+        "yee",
+        "studio"
+      ]
+    },
+    {
+      "id": "kyoshi-island",
+      "era": "earlier",
+      "title": "Kyoshi separates her island",
+      "when": "During Chin's advance",
+      "precision": "relative",
+      "after": [
+        "kuruk-spirits"
+      ],
+      "event": "Kyoshi separates her peninsula from the mainland. Chin falls when the cliff under him gives way.",
+      "consequence": "Kyoshi Island survives as a separate community. Chin's death remains a source of dispute in local memory.",
+      "characterIds": [
+        "Q12683026",
+        "C014"
+      ],
+      "avatarIds": [
+        "kyoshi"
+      ],
+      "placeIds": [
+        "island"
+      ],
+      "sourceRefs": [
+        "ATLA-B02-E05",
+        "studio"
+      ]
+    },
+    {
+      "id": "dai-li",
+      "era": "earlier",
+      "title": "Kyoshi creates the Dai Li",
+      "when": "During Kyoshi's lifetime, order relative to the island event unspecified",
+      "precision": "uncertain",
+      "after": [
+        "kuruk-spirits"
+      ],
+      "event": "Kyoshi creates the Dai Li in the context of conflict between the Earth King and his subjects.",
+      "consequence": "Generations later the Dai Li maintains control in Ba Sing Se through secrecy and coercion.",
+      "characterIds": [
+        "Q12683026"
+      ],
+      "avatarIds": [
+        "kyoshi"
+      ],
+      "placeIds": [
+        "walls"
+      ],
+      "sourceRefs": [
+        "studio",
+        "ATLA-B02-E14"
+      ]
+    },
+    {
+      "id": "roku-legacy",
+      "era": "earlier",
+      "title": "A younger Roku faces international tensions",
+      "when": "Early in Roku's service as Avatar",
+      "precision": "relative",
+      "after": [
+        "kyoshi-island",
+        "dai-li"
+      ],
+      "event": "The Roku novels show a young Avatar facing dangers involving the Fire Nation and Earth Kingdom, while struggling over whom to trust.",
+      "consequence": "These conflicts give context to his later duty to intervene when the Fire Nation expands.",
+      "characterIds": [
+        "Q3439891",
+        "Q6054594"
+      ],
+      "avatarIds": [
+        "roku"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "roku_book",
+        "roku_awake",
+        "studio"
+      ]
+    },
+    {
+      "id": "roku-death",
+      "era": "war",
+      "title": "Roku dies on the erupting island",
+      "when": "Before the Hundred Year War begins",
+      "precision": "relative",
+      "after": [
+        "roku-legacy"
+      ],
+      "event": "After an earlier dispute over expansion, Sozin abandons Roku during the volcanic eruption.",
+      "consequence": "Roku's death leaves Sozin free of the Avatar who had challenged his plans, and Aang is born into the next turn of the cycle.",
+      "characterIds": [
+        "Q3439891",
+        "Q6054594"
+      ],
+      "avatarIds": [
+        "roku"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "ATLA-B03-E06",
+        "studio"
+      ]
+    },
+    {
+      "id": "air-nomad-genocide",
+      "era": "war",
+      "title": "The Fire Nation attacks the Air Nomads",
+      "when": "At the start of the Hundred Year War",
+      "precision": "relative",
+      "after": [
+        "roku-death"
+      ],
+      "event": "Sozin uses the comet to attack the Air Nomads while Aang is missing. Aang later finds the devastation at his former temple.",
+      "consequence": "The Fire Nation begins a century of expansion and Aang inherits the loss of his community.",
+      "characterIds": [
+        "Q1640011",
+        "Q6054594",
+        "Q10331821"
+      ],
+      "avatarIds": [
+        "aang"
+      ],
+      "placeIds": [
+        "southern"
+      ],
+      "sourceRefs": [
+        "ATLA-B01-E03",
+        "ATLA-B03-E06",
+        "studio"
+      ]
+    },
+    {
+      "id": "southern-raids",
+      "era": "war",
+      "title": "Raids weaken the Southern Water Tribe",
+      "when": "During the Hundred Year War",
+      "precision": "approximate",
+      "after": [
+        "air-nomad-genocide"
+      ],
+      "event": "Fire Nation raids target southern waterbenders. Katara's mother protects her by claiming to be the person the raiders are seeking.",
+      "consequence": "The raids reduce the South's bending community and leave a loss Katara revisits years later.",
+      "characterIds": [
+        "Q1758871",
+        "Q125597065",
+        "CH1143"
+      ],
+      "avatarIds": [],
+      "placeIds": [
+        "south"
+      ],
+      "sourceRefs": [
+        "ATLA-B01-E02",
+        "ATLA-B03-E16"
+      ]
+    },
+    {
+      "id": "aang-returns",
+      "era": "war",
+      "title": "Aang returns from the ice",
+      "when": "Near the end of the Hundred Year War",
+      "precision": "relative",
+      "after": [
+        "southern-raids"
+      ],
+      "event": "Katara and Sokka find Aang in an iceberg, awakening him after a century.",
+      "consequence": "A missing Avatar returns while the Fire Nation still holds much of the world under threat.",
+      "characterIds": [
+        "Q1640011",
+        "Q1758871",
+        "Q2060477",
+        "Q2735569",
+        "Q1997841"
+      ],
+      "avatarIds": [
+        "aang"
+      ],
+      "placeIds": [
+        "south"
+      ],
+      "sourceRefs": [
+        "ATLA-B01-E01",
+        "ATLA-B01-E02",
+        "studio"
+      ]
+    },
+    {
+      "id": "north-siege",
+      "era": "war",
+      "title": "The Northern siege and the Moon Spirit",
+      "when": "After Aang's return",
+      "precision": "relative",
+      "after": [
+        "aang-returns"
+      ],
+      "event": "Zhao kills the mortal form of the Moon Spirit during the siege. Yue gives her life to restore it.",
+      "consequence": "The moon and waterbending return, and the North survives the assault.",
+      "characterIds": [
+        "Q12701488",
+        "Q1808839",
+        "Q1640011"
+      ],
+      "avatarIds": [
+        "aang"
+      ],
+      "placeIds": [
+        "north"
+      ],
+      "sourceRefs": [
+        "ATLA-B01-E19",
+        "ATLA-B01-E20"
+      ]
+    },
+    {
+      "id": "ba-sing-se-falls",
+      "era": "war",
+      "title": "The coup in Ba Sing Se",
+      "when": "After the Northern siege",
+      "precision": "relative",
+      "after": [
+        "north-siege"
+      ],
+      "event": "Azula turns the Dai Li against Long Feng and takes power in Ba Sing Se.",
+      "consequence": "The Earth Kingdom capital falls under Fire Nation control.",
+      "characterIds": [
+        "Q1995776",
+        "C008",
+        "Q6107348",
+        "Q1640011"
+      ],
+      "avatarIds": [
+        "aang"
+      ],
+      "placeIds": [
+        "walls"
+      ],
+      "sourceRefs": [
+        "ATLA-B02-E14",
+        "ATLA-B02-E20"
+      ]
+    },
+    {
+      "id": "war-ends",
+      "era": "war",
+      "title": "The Hundred Year War ends",
+      "when": "During Sozin's Comet",
+      "precision": "relative",
+      "after": [
+        "ba-sing-se-falls"
+      ],
+      "event": "Aang strips Ozai of bending, and Zuko survives the challenge from Azula with Katara's help.",
+      "consequence": "Ozai's rule ends. Zuko becomes Fire Lord, with reconstruction and the colonial question still unresolved.",
+      "characterIds": [
+        "Q1640011",
+        "Q3887810",
+        "Q1997841",
+        "Q1758871",
+        "Q1995776"
+      ],
+      "avatarIds": [
+        "aang"
+      ],
+      "placeIds": [
+        "capital"
+      ],
+      "sourceRefs": [
+        "ATLA-B03-E20",
+        "ATLA-B03-E21",
+        "studio"
+      ]
+    },
+    {
+      "id": "mixed-colonies",
+      "era": "rebuilding",
+      "title": "Who belongs in the former colonies?",
+      "when": "Early postwar reconstruction",
+      "precision": "relative",
+      "after": [
+        "war-ends"
+      ],
+      "event": "Restoring control of the former Fire Nation colonies becomes difficult where families and communities have lived together for generations.",
+      "consequence": "The dispute complicates the idea of restoring the old borders without regard for the people now living there.",
+      "characterIds": [
+        "Q1640011",
+        "Q1997841",
+        "Q1758871"
+      ],
+      "avatarIds": [
+        "aang"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "promise",
+        "studio"
+      ]
+    },
+    {
+      "id": "ursa-search",
+      "era": "rebuilding",
+      "title": "Zuko searches for Ursa",
+      "when": "After the colonial dispute begins",
+      "precision": "relative",
+      "after": [
+        "mixed-colonies"
+      ],
+      "event": "Zuko asks Team Avatar for help uncovering his mother's disappearance.",
+      "consequence": "The search brings the private history of the royal family into the Fire Nation's postwar transition.",
+      "characterIds": [
+        "Q1997841",
+        "Q3552465",
+        "Q1640011"
+      ],
+      "avatarIds": [
+        "aang"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "search",
+        "studio"
+      ]
+    },
+    {
+      "id": "metal-academy",
+      "era": "rebuilding",
+      "title": "Toph teaches the next metalbenders",
+      "when": "During early reconstruction",
+      "precision": "approximate",
+      "after": [
+        "war-ends"
+      ],
+      "event": "Toph runs an academy and teaches metalbending to students who are learning whether they can do what she invented.",
+      "consequence": "A technique that began as one person's discovery becomes a practice others can learn.",
+      "characterIds": [
+        "Q12879",
+        "Q2060477",
+        "Q12337660"
+      ],
+      "avatarIds": [],
+      "placeIds": [],
+      "sourceRefs": [
+        "treasury",
+        "studio"
+      ]
+    },
+    {
+      "id": "rift-refinery",
+      "era": "rebuilding",
+      "title": "Sacred ground meets industry",
+      "when": "During Aang’s postwar travels",
+      "precision": "relative",
+      "after": [
+        "old-iron-pact",
+        "mixed-colonies"
+      ],
+      "event": "Aang revives an Air Nomad observance and discovers a refinery built on a site tied to Yangchen's agreement. The activity awakens General Old Iron.",
+      "consequence": "A deal made in an earlier era tests how industrial growth can accommodate spiritual and cultural obligations.",
+      "characterIds": [
+        "Q1640011",
+        "Q12879",
+        "Q125599249"
+      ],
+      "avatarIds": [
+        "aang",
+        "yangchen"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "rift",
+        "studio"
+      ]
+    },
+    {
+      "id": "south-rebuild",
+      "era": "rebuilding",
+      "title": "The South debates its future",
+      "when": "During postwar reconstruction",
+      "precision": "approximate",
+      "after": [
+        "war-ends"
+      ],
+      "event": "Katara and Sokka find a growing city in place of their village. Northern-backed development and talk of unification provoke resistance in the South.",
+      "consequence": "The conflict exposes different ideas about recovery and who should control it, well before the Water Tribe civil war of Korra's time.",
+      "characterIds": [
+        "Q1758871",
+        "Q2060477",
+        "Q10293549",
+        "Q1997841",
+        "Q6107348"
+      ],
+      "avatarIds": [],
+      "placeIds": [
+        "south"
+      ],
+      "sourceRefs": [
+        "north_south",
+        "studio"
+      ]
+    },
+    {
+      "id": "cranefish",
+      "era": "rebuilding",
+      "title": "An industrial settlement grows",
+      "when": "Postwar, before Republic City's later form",
+      "precision": "relative",
+      "after": [
+        "mixed-colonies"
+      ],
+      "event": "Cranefish Town grows into an industrial hub, where economic change sharpens conflict over the roles of benders and non-benders.",
+      "consequence": "The official chronology identifies the settlement as a precursor to Republic City.",
+      "characterIds": [
+        "Q1640011",
+        "Q1758871",
+        "Q2060477",
+        "Q12879"
+      ],
+      "avatarIds": [
+        "aang"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "imbalance",
+        "studio"
+      ]
+    },
+    {
+      "id": "republic-founded",
+      "era": "rebuilding",
+      "title": "The United Republic and its capital take shape",
+      "when": "Between the two television series",
+      "precision": "approximate",
+      "after": [
+        "cranefish"
+      ],
+      "event": "Aang and Zuko help establish a shared postwar political order in former colonial territory. Republic City becomes its capital.",
+      "consequence": "People from different nations have a common urban home. The initial founding is not given an exact year in this dataset.",
+      "characterIds": [
+        "Q1640011",
+        "Q1997841"
+      ],
+      "avatarIds": [
+        "aang"
+      ],
+      "placeIds": [
+        "republic"
+      ],
+      "sourceRefs": [
+        "LOK-B01-E01",
+        "studio",
+        "promise",
+        "imbalance"
+      ]
+    },
+    {
+      "id": "air-nomad-recovery",
+      "era": "rebuilding",
+      "title": "Aang seeks an Air Nomad legacy",
+      "when": "Years after the war, in the adult Aang film",
+      "precision": "approximate",
+      "after": [
+        "war-ends"
+      ],
+      "event": "Aang encounters a surviving airbender and pursues an object tied to an earlier Avatar amid competing efforts to obtain it.",
+      "consequence": "The search forces Aang to weigh recovering a lost culture against the postwar peace he helped build.",
+      "characterIds": [
+        "Q1640011",
+        "Q1758871",
+        "Q2060477",
+        "Q12879",
+        "Q1997841"
+      ],
+      "avatarIds": [
+        "aang",
+        "sonam",
+        "xian"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "film",
+        "film_story",
+        "film_cast",
+        "film_review"
+      ]
+    },
+    {
+      "id": "yakone-trial",
+      "era": "rebuilding",
+      "title": "Yakone is tried in Republic City",
+      "when": "After the city's establishment and before Korra arrives",
+      "precision": "relative",
+      "after": [
+        "republic-founded"
+      ],
+      "event": "Aang intervenes when Yakone uses bloodbending in court and takes away his bending.",
+      "consequence": "Yakone's past later helps explain how the conflict with Amon reaches back into the city's history.",
+      "characterIds": [
+        "Q1640011",
+        "CH1189",
+        "Q12879"
+      ],
+      "avatarIds": [
+        "aang"
+      ],
+      "placeIds": [
+        "republic"
+      ],
+      "sourceRefs": [
+        "LOK-B01-E09",
+        "LOK-B01-E11",
+        "yakone_podcast"
+      ]
+    },
+    {
+      "id": "industrial-city",
+      "era": "republic",
+      "title": "Power, transport and sport reshape the city",
+      "when": "By the time Korra arrives in Republic City",
+      "precision": "approximate",
+      "after": [
+        "republic-founded"
+      ],
+      "event": "Korra encounters motor vehicles, commercial pro-bending, radio and work that uses lightning generation for industrial purposes.",
+      "consequence": "Technology and bending coexist in public life, entertainment and employment.",
+      "characterIds": [
+        "Q2536755",
+        "Q19007298",
+        "Q19839921",
+        "Q6389561"
+      ],
+      "avatarIds": [
+        "korra"
+      ],
+      "placeIds": [
+        "republic",
+        "arena"
+      ],
+      "sourceRefs": [
+        "LOK-B01-E01",
+        "LOK-B01-E02",
+        "LOK-B01-E03",
+        "crosscheck_power"
+      ]
+    },
+    {
+      "id": "republic-council",
+      "era": "republic",
+      "title": "Equal rights and the emergency curfew",
+      "when": "During the Equalist uprising",
+      "precision": "relative",
+      "after": [
+        "industrial-city"
+      ],
+      "event": "As the city reacts to the insurgency, Tarrlok pushes a curfew for non-benders and police arrest people opposing it.",
+      "consequence": "The crisis brings long-standing grievances over bending and the exercise of state power into the open.",
+      "characterIds": [
+        "Q2536755",
+        "Q555242",
+        "Q6139061"
+      ],
+      "avatarIds": [],
+      "placeIds": [
+        "republic"
+      ],
+      "sourceRefs": [
+        "LOK-B01-E08"
+      ]
+    },
+    {
+      "id": "equalists",
+      "era": "republic",
+      "title": "The Equalist crisis",
+      "when": "During the Equalist uprising in Air",
+      "precision": "relative",
+      "after": [
+        "industrial-city"
+      ],
+      "event": "Amon turns grievances over bending and power into an organized movement that takes control of much of Republic City.",
+      "consequence": "His movement collapses after his secret is exposed. By the next book, an elected president replaces the previous council system.",
+      "characterIds": [
+        "Q555242",
+        "Q2536755",
+        "Q5976592",
+        "Q6389561"
+      ],
+      "avatarIds": [
+        "korra"
+      ],
+      "placeIds": [
+        "republic",
+        "arena"
+      ],
+      "sourceRefs": [
+        "LOK-B01-E06",
+        "LOK-B01-E12",
+        "LOK-B02-E01",
+        "studio"
+      ]
+    },
+    {
+      "id": "southern-portal",
+      "era": "republic",
+      "title": "The southern portal opens again",
+      "when": "Before the modern Harmonic Convergence",
+      "precision": "relative",
+      "after": [
+        "equalists"
+      ],
+      "event": "At Unalaq's urging, Korra opens the southern spirit portal.",
+      "consequence": "The decision restores physical access and becomes part of a struggle over authority and the portals.",
+      "characterIds": [
+        "Q2536755",
+        "Q104963797",
+        "Q104910813"
+      ],
+      "avatarIds": [
+        "korra"
+      ],
+      "placeIds": [
+        "south"
+      ],
+      "sourceRefs": [
+        "LOK-B02-E02"
+      ]
+    },
+    {
+      "id": "water-tribe-war",
+      "era": "republic",
+      "title": "Civil war divides the Water Tribes",
+      "when": "After the southern portal reopens",
+      "precision": "relative",
+      "after": [
+        "southern-portal"
+      ],
+      "event": "Unalaq brings Northern forces into the South, where opposition and arrests turn an occupation into open conflict.",
+      "consequence": "The conflict ends with the Southern Water Tribe independent and Tonraq as its chief.",
+      "characterIds": [
+        "Q2536755",
+        "Q104963797",
+        "Q104910813"
+      ],
+      "avatarIds": [
+        "korra"
+      ],
+      "placeIds": [
+        "south",
+        "north"
+      ],
+      "sourceRefs": [
+        "LOK-B02-E03",
+        "LOK-B02-E04",
+        "LOK-B02-E14"
+      ]
+    },
+    {
+      "id": "harmonic-convergence",
+      "era": "republic",
+      "title": "Harmonic Convergence reshapes the worlds",
+      "when": "At the second Convergence depicted on screen",
+      "precision": "relative",
+      "after": [
+        "water-tribe-war"
+      ],
+      "event": "Korra opens the northern portal during the struggle with Unalaq, who temporarily joins with Vaatu. Her past-life connection is severed. She reunites with Raava and chooses to leave both portals open.",
+      "consequence": "Humans and spirits can move between worlds. Korra's restored bond with Raava exists without the previous past-life connection.",
+      "characterIds": [
+        "Q2536755",
+        "Q104963797",
+        "Q55686787",
+        "Q19610299",
+        "Q104651974"
+      ],
+      "avatarIds": [
+        "korra"
+      ],
+      "placeIds": [
+        "north",
+        "south"
+      ],
+      "sourceRefs": [
+        "LOK-B02-E12",
+        "LOK-B02-E13",
+        "LOK-B02-E14",
+        "studio"
+      ]
+    },
+    {
+      "id": "new-airbenders",
+      "era": "republic",
+      "title": "New airbenders appear",
+      "when": "After Harmonic Convergence",
+      "precision": "relative",
+      "after": [
+        "harmonic-convergence"
+      ],
+      "event": "People including Bumi discover airbending. Tenzin and his family help recruit and train the new airbenders.",
+      "consequence": "The Air Nation has a chance to rebuild through people from different backgrounds.",
+      "characterIds": [
+        "Q2536755",
+        "Q2417573",
+        "Q105027826",
+        "Q104651974"
+      ],
+      "avatarIds": [
+        "korra"
+      ],
+      "placeIds": [
+        "northern",
+        "temple"
+      ],
+      "sourceRefs": [
+        "LOK-B03-E01",
+        "LOK-B03-E02",
+        "LOK-B03-E07",
+        "LOK-B03-E13"
+      ]
+    },
+    {
+      "id": "earth-queen-falls",
+      "era": "change",
+      "title": "The Earth Kingdom loses its queen",
+      "when": "After the new airbenders emerge",
+      "precision": "relative",
+      "after": [
+        "new-airbenders"
+      ],
+      "event": "The Red Lotus kills the Earth Queen and urges people in Ba Sing Se to overthrow the existing order.",
+      "consequence": "Political fragmentation creates the conditions in which Kuvira's campaign gains influence.",
+      "characterIds": [
+        "Q19841105",
+        "C017",
+        "Q2536755"
+      ],
+      "avatarIds": [
+        "korra"
+      ],
+      "placeIds": [
+        "walls"
+      ],
+      "sourceRefs": [
+        "LOK-B03-E10",
+        "LOK-B04-E01",
+        "LOK-B04-E03"
+      ]
+    },
+    {
+      "id": "red-lotus-defeat",
+      "era": "change",
+      "title": "The Air Nation takes on a new role",
+      "when": "After the Earth Queen’s death",
+      "precision": "relative",
+      "after": [
+        "earth-queen-falls"
+      ],
+      "event": "Zaheer poisons Korra to try to end the cycle. Jinora coordinates the new airbenders in the rescue. Afterward Tenzin promises that the Air Nation will help protect others while Korra recovers.",
+      "consequence": "The renewed Air Nation takes on a public role, and Korra faces a long physical and emotional recovery.",
+      "characterIds": [
+        "Q2536755",
+        "Q19841105",
+        "Q104651974",
+        "Q2417573"
+      ],
+      "avatarIds": [
+        "korra"
+      ],
+      "placeIds": [
+        "temple"
+      ],
+      "sourceRefs": [
+        "LOK-B03-E13",
+        "LOK-B04-E02",
+        "studio"
+      ]
+    },
+    {
+      "id": "earth-empire",
+      "era": "change",
+      "title": "Kuvira declares the Earth Empire",
+      "when": "At Prince Wu's planned coronation",
+      "precision": "relative",
+      "after": [
+        "red-lotus-defeat"
+      ],
+      "event": "Kuvira rejects the restoration of the Earth Kingdom monarchy and declares a new state under her leadership.",
+      "consequence": "A campaign framed as reunification becomes an authoritarian expansion that threatens Republic City.",
+      "characterIds": [
+        "Q21233533",
+        "C016",
+        "Q2536755"
+      ],
+      "avatarIds": [
+        "korra"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "LOK-B04-E03",
+        "LOK-B04-E11"
+      ]
+    },
+    {
+      "id": "raava-recovery",
+      "era": "change",
+      "title": "Korra seeks help across a divide",
+      "when": "After Kuvira declares the Earth Empire",
+      "precision": "relative",
+      "after": [
+        "earth-empire"
+      ],
+      "event": "Korra turns to the imprisoned Zaheer while trying to enter the Spirit World. With his help she reconnects consciously with Raava after years of struggling.",
+      "consequence": "The episode gives her a route past a specific barrier in her recovery while the wider political crisis continues.",
+      "characterIds": [
+        "Q2536755",
+        "Q19841105",
+        "Q55686787"
+      ],
+      "avatarIds": [
+        "korra"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "LOK-B04-E09"
+      ]
+    },
+    {
+      "id": "city-portal",
+      "era": "change",
+      "title": "A third portal opens",
+      "when": "During the battle for Republic City",
+      "precision": "relative",
+      "after": [
+        "earth-empire"
+      ],
+      "event": "Korra protects Kuvira from the runaway spirit weapon. The release of energy creates a new spirit portal in the city.",
+      "consequence": "Kuvira surrenders. The enduring portal becomes a new point of contact and dispute.",
+      "characterIds": [
+        "Q2536755",
+        "Q21233533",
+        "Q19007298",
+        "Q19839921"
+      ],
+      "avatarIds": [
+        "korra"
+      ],
+      "placeIds": [
+        "republic",
+        "portal"
+      ],
+      "sourceRefs": [
+        "LOK-B04-E12",
+        "LOK-B04-E13",
+        "turf"
+      ]
+    },
+    {
+      "id": "portal-neighbors",
+      "era": "change",
+      "title": "Living beside the new portal",
+      "when": "Immediately following the series finale",
+      "precision": "relative",
+      "after": [
+        "city-portal"
+      ],
+      "event": "In Turf Wars, Korra and Asami return from the Spirit World to disputes over the land around the portal and the city's recovery.",
+      "consequence": "Keeping a portal open becomes a practical question of how humans and spirits share a neighborhood.",
+      "characterIds": [
+        "Q2536755",
+        "Q6389561"
+      ],
+      "avatarIds": [
+        "korra"
+      ],
+      "placeIds": [
+        "republic",
+        "portal"
+      ],
+      "sourceRefs": [
+        "turf",
+        "studio"
+      ]
+    },
+    {
+      "id": "election-threat",
+      "era": "change",
+      "title": "A transition beyond the Earth Empire",
+      "when": "After Turf Wars, during the postwar transition",
+      "precision": "relative",
+      "after": [
+        "portal-neighbors"
+      ],
+      "event": "Ruins of the Empire follows the attempt to move beyond the Earth Empire as its former commanders threaten the transition toward elections.",
+      "consequence": "Ending Kuvira's rule leaves unresolved questions about authoritarian power and political reform.",
+      "characterIds": [
+        "Q2536755",
+        "Q21233533",
+        "C016"
+      ],
+      "avatarIds": [
+        "korra"
+      ],
+      "placeIds": [],
+      "sourceRefs": [
+        "ruins",
+        "studio"
+      ]
+    }
+  ],
+  "wisdom": [
+    {
+      "id": "make-room",
+      "theme": "love-friendship",
+      "title": "Make room to be taught",
+      "episodeId": "ATLA-B01-E04",
+      "characterId": "Q12337660",
+      "scene": {
+        "description": "Suki agrees to train Sokka after he apologizes for dismissing the Kyoshi Warriors.",
+        "sourceRefs": [
+          "ATLA-B01-E04"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Respect becomes tangible when you let someone show you what they know.",
+        "emotionalSignificance": "Their friendship becomes possible once Sokka is willing to be a beginner.",
+        "reflection": "Who could teach you something you have been too quick to dismiss?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "stay-near",
+      "theme": "love-friendship",
+      "title": "Stay near",
+      "episodeId": "LOK-B03-E13",
+      "characterId": "Q6389561",
+      "scene": {
+        "description": "Asami helps Korra prepare for Jinora's ceremony while Korra is still recovering from the poisoning.",
+        "sourceRefs": [
+          "LOK-B03-E13"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Care can mean making it easier for someone to show up on their own terms.",
+        "emotionalSignificance": "A quiet gesture carries weight in a scene centered on someone else's celebration.",
+        "reflection": "What small task could you take off a friend's hands?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "share-memory",
+      "theme": "love-friendship",
+      "title": "Make room for another memory",
+      "episodeId": "LOK-B02-E04",
+      "characterId": "Q105273534",
+      "scene": {
+        "description": "Kya consoles Bumi near their father's statue after he wonders how Aang saw him.",
+        "sourceRefs": [
+          "LOK-B02-E04",
+          "crosscheck_siblings"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Siblings can remember the same parent differently and still reassure each other.",
+        "emotionalSignificance": "Bumi's usual humor gives way to a more vulnerable fear about belonging.",
+        "reflection": "What family memory might someone else tell differently?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "choose-course",
+      "theme": "destiny-identity",
+      "title": "Choose your own course",
+      "episodeId": "ATLA-B03-E11",
+      "characterId": "Q1997841",
+      "scene": {
+        "description": "During the eclipse, Zuko confronts Ozai and commits to helping the Avatar.",
+        "sourceRefs": [
+          "ATLA-B03-E11"
+        ]
+      },
+      "interpretation": {
+        "meaning": "An inherited role can be questioned when it conflicts with the person you want to become.",
+        "emotionalSignificance": "Zuko relinquishes the approval he spent years pursuing.",
+        "reflection": "Which expectation feels inherited, and which would you choose for yourself?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "outside-shadow",
+      "theme": "destiny-identity",
+      "title": "Step outside the shadow",
+      "episodeId": "LOK-B02-E13",
+      "characterId": "Q2417573",
+      "scene": {
+        "description": "In the Fog of Lost Souls, Tenzin faces an appearance of Aang and reclaims his own identity.",
+        "sourceRefs": [
+          "LOK-B02-E13"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Admiring someone and building a life in their image are different commitments.",
+        "emotionalSignificance": "Tenzin loosens the pressure of living as proof of his father's legacy.",
+        "reflection": "Which part of a mentor's example belongs in your life today?"
+      },
+      "communityRefs": [
+        "fans_korra"
+      ]
+    },
+    {
+      "id": "make-own-name",
+      "theme": "destiny-identity",
+      "title": "Be known on your own terms",
+      "episodeId": "ATLA-B02-E06",
+      "characterId": "Q12879",
+      "scene": {
+        "description": "Toph demonstrates her earthbending when she and Aang are captured and later leaves home to join their journey.",
+        "sourceRefs": [
+          "ATLA-B02-E06"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Other people's care can coexist with a mistaken idea of what you can do.",
+        "emotionalSignificance": "Her parents see her skill yet struggle to let go of the role they assigned her.",
+        "reflection": "Where would you like someone to trust your judgment more?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "remember-tenderly",
+      "theme": "loss-grief",
+      "title": "Set aside time to remember",
+      "episodeId": "ATLA-B02-E15",
+      "characterId": "Q2008721",
+      "scene": {
+        "description": "Iroh makes a private memorial for his son Lu Ten at the end of an apparently ordinary day in Ba Sing Se.",
+        "sourceRefs": [
+          "ATLA-B02-E15"
+        ]
+      },
+      "interpretation": {
+        "meaning": "An act of remembrance can leave space for grief alongside ordinary life.",
+        "emotionalSignificance": "The private ending changes how the viewer understands Iroh's public gentleness that day.",
+        "reflection": "Is there a small way you would like to remember someone?"
+      },
+      "communityRefs": [
+        "fans_grief"
+      ]
+    },
+    {
+      "id": "anger-and-grief",
+      "theme": "loss-grief",
+      "title": "Let grief have more than one feeling",
+      "episodeId": "ATLA-B03-E16",
+      "characterId": "Q1758871",
+      "scene": {
+        "description": "Katara locates the man responsible for her mother's death and chooses to leave him alive.",
+        "sourceRefs": [
+          "ATLA-B03-E16"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Deciding against retaliation leaves room for anger and grief to continue on their own terms.",
+        "emotionalSignificance": "Finding the person she sought gives her a decision to make, even though it cannot return what she lost.",
+        "reflection": "What would caring for your grief look like beyond settling the past?"
+      },
+      "communityRefs": [
+        "fans_katara"
+      ]
+    },
+    {
+      "id": "after-sacrifice",
+      "theme": "loss-grief",
+      "title": "Carry the memory forward",
+      "episodeId": "ATLA-B01-E20",
+      "characterId": "Q2060477",
+      "scene": {
+        "description": "Sokka tries to stop Yue from giving her life to restore the Moon Spirit and has to face her decision.",
+        "sourceRefs": [
+          "ATLA-B01-E20"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Loving someone can involve honoring choices you wish they had never needed to make.",
+        "emotionalSignificance": "The return of the moon brings a public victory and a private loss at the same time.",
+        "reflection": "What can you honor about someone even when you feel sorrow about their choice?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "recovery-pace",
+      "theme": "hope-perseverance",
+      "title": "Give recovery its own pace",
+      "episodeId": "LOK-B04-E02",
+      "characterId": "Q2536755",
+      "scene": {
+        "description": "Korra goes through rehabilitation with Katara, then struggles to regain a sense of direction on travels away from home.",
+        "sourceRefs": [
+          "LOK-B04-E02"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Progress can unfold unevenly even when someone is working hard.",
+        "emotionalSignificance": "The episode gives setbacks and exhaustion time to register.",
+        "reflection": "What would count as progress today if the timeline were yours to set?"
+      },
+      "communityRefs": [
+        "fans_mako"
+      ]
+    },
+    {
+      "id": "different-strength",
+      "theme": "hope-perseverance",
+      "title": "See what practice reveals",
+      "episodeId": "ATLA-B03-E04",
+      "characterId": "Q113227995",
+      "scene": {
+        "description": "Piandao accepts Sokka as a student and recognizes the inventiveness he brings to sword training.",
+        "sourceRefs": [
+          "ATLA-B03-E04"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Learning with others can reveal strengths that their usual measures miss.",
+        "emotionalSignificance": "Sokka finds a teacher who takes seriously something he rarely gets credit for.",
+        "reflection": "What skill do you already bring to something you are learning?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "improvise",
+      "theme": "hope-perseverance",
+      "title": "Use what you have",
+      "episodeId": "LOK-B02-E12",
+      "characterId": "Q105027826",
+      "scene": {
+        "description": "Bumi uses a flute and his rapport with a spirit while trying to free his captured family and friends.",
+        "sourceRefs": [
+          "LOK-B02-E12"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Creative attention can make an unlikely resource useful when the original plan fails.",
+        "emotionalSignificance": "The rescue gives Bumi an opening to contribute in his own style.",
+        "reflection": "What small resource have you dismissed because it seems too ordinary?"
+      },
+      "communityRefs": [
+        "fans_bumi"
+      ]
+    },
+    {
+      "id": "hold-a-boundary",
+      "theme": "balance-peace",
+      "title": "Hold onto a boundary",
+      "episodeId": "ATLA-B03-E21",
+      "characterId": "Q1640011",
+      "scene": {
+        "description": "Aang defeats Ozai by removing his bending and lets him live.",
+        "sourceRefs": [
+          "ATLA-B03-E21"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Deciding what you want to preserve can change how you approach a seemingly fixed choice.",
+        "emotionalSignificance": "The solution preserves a commitment that others had asked him to set aside.",
+        "reflection": "Which value would you want a difficult decision to respect?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "room-to-coexist",
+      "theme": "balance-peace",
+      "title": "Make room for coexistence",
+      "episodeId": "LOK-B02-E14",
+      "characterId": "Q2536755",
+      "scene": {
+        "description": "After reuniting with Raava, Korra leaves the spirit portals open.",
+        "sourceRefs": [
+          "LOK-B02-E14"
+        ]
+      },
+      "interpretation": {
+        "meaning": "A better relationship may require learning to inhabit a shared space with real friction.",
+        "emotionalSignificance": "Korra has to make a new decision about balance after losing guidance she relied on.",
+        "reflection": "What would sharing a space fairly require from everyone involved?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "limits-of-control",
+      "theme": "balance-peace",
+      "title": "Recognize what returns",
+      "episodeId": "LOK-B02-E08",
+      "characterId": "Q55686787",
+      "scene": {
+        "description": "Raava tells Wan that the struggle with Vaatu is cyclical, and they confront him together at Harmonic Convergence.",
+        "sourceRefs": [
+          "LOK-B02-E08"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Some tensions call for continuing attention even after an immediate crisis passes.",
+        "emotionalSignificance": "Wan commits to a lasting responsibility when one victory would be easier to imagine.",
+        "reflection": "Which recurring tension would be easier to manage with regular care?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "allow-repair",
+      "theme": "redemption-forgiveness",
+      "title": "Leave a way back",
+      "episodeId": "ATLA-B03-E19",
+      "characterId": "Q2008721",
+      "scene": {
+        "description": "Zuko arrives afraid he has lost Iroh's trust, and Iroh welcomes him after hearing his apology.",
+        "sourceRefs": [
+          "ATLA-B03-E19"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Restoring a relationship can begin with meeting sincere responsibility with care.",
+        "emotionalSignificance": "The embrace releases the fear Zuko has carried since betraying his uncle.",
+        "reflection": "When someone takes responsibility, what helps you decide whether to reconnect?"
+      },
+      "communityRefs": [
+        "fans_zuko"
+      ]
+    },
+    {
+      "id": "try-to-repair",
+      "theme": "redemption-forgiveness",
+      "title": "Give an apology a next step",
+      "episodeId": "ATLA-B03-E12",
+      "characterId": "Q1997841",
+      "scene": {
+        "description": "Zuko apologizes to Aang's group, offers to teach him firebending and later helps defend them.",
+        "sourceRefs": [
+          "ATLA-B03-E12"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Changed behavior gives an apology a chance to earn trust over time.",
+        "emotionalSignificance": "The group has reasons to hesitate, and the episode lets their hesitation stand.",
+        "reflection": "What action could show that you have taken a mistake seriously?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "listen-with-boundaries",
+      "theme": "redemption-forgiveness",
+      "title": "Reopen a conversation carefully",
+      "episodeId": "LOK-B04-E05",
+      "characterId": "Q6389561",
+      "scene": {
+        "description": "Asami visits her imprisoned father after receiving his letters and leaves open the possibility of future visits.",
+        "sourceRefs": [
+          "LOK-B04-E05",
+          "crosscheck_asami"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Reconnecting can start with a limited step whose terms you choose.",
+        "emotionalSignificance": "Affection and hurt both remain present as they speak.",
+        "reflection": "What boundary would make a difficult conversation possible?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "protect-time",
+      "theme": "courage-fear",
+      "title": "Buy time for someone else",
+      "episodeId": "LOK-B01-E10",
+      "characterId": "Q5976592",
+      "scene": {
+        "description": "Lin leaves the airship carrying Tenzin's family to slow their Equalist pursuers and is captured.",
+        "sourceRefs": [
+          "LOK-B01-E10"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Courage can take the form of giving someone else time to get to safety.",
+        "emotionalSignificance": "Her decision protects a family with whom she has a complicated history.",
+        "reflection": "Where could a small action buy someone else needed breathing room?"
+      },
+      "communityRefs": [
+        "fans_korra"
+      ]
+    },
+    {
+      "id": "let-help",
+      "theme": "courage-fear",
+      "title": "Make it safe to admit fear",
+      "episodeId": "LOK-B01-E04",
+      "characterId": "Q2417573",
+      "scene": {
+        "description": "Tenzin comforts Korra when she finally tells him how afraid she is of Amon.",
+        "sourceRefs": [
+          "LOK-B01-E04"
+        ]
+      },
+      "interpretation": {
+        "meaning": "A calm, receptive response makes it easier for someone to ask for help.",
+        "emotionalSignificance": "Korra briefly stops performing the confidence others expect of the Avatar.",
+        "reflection": "How could you respond the next time someone trusts you with a fear?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "risk-with-care",
+      "theme": "courage-fear",
+      "title": "Make the risk count",
+      "episodeId": "LOK-B04-E13",
+      "characterId": "Q19007298",
+      "scene": {
+        "description": "Mako stays to overload the Colossus's power source while sending Bolin away with its operators.",
+        "sourceRefs": [
+          "LOK-B04-E13"
+        ]
+      },
+      "interpretation": {
+        "meaning": "In a crisis, taking responsibility can include getting others out of harm's way first.",
+        "emotionalSignificance": "The brothers have to separate knowing Mako may be unable to get out alone.",
+        "reflection": "In a difficult situation, who needs a clear plan for getting to safety?"
+      },
+      "communityRefs": [
+        "fans_mako"
+      ]
+    },
+    {
+      "id": "listen-to-fear",
+      "theme": "acceptance-growth",
+      "title": "Notice what fear changes",
+      "episodeId": "LOK-B02-E10",
+      "characterId": "Q2008721",
+      "scene": {
+        "description": "Iroh helps a frightened Korra notice how her distress changes the spirits and surroundings around her.",
+        "sourceRefs": [
+          "LOK-B02-E10"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Recognizing a reaction can give you a little more choice about what happens next.",
+        "emotionalSignificance": "Help arrives as companionship and patient observation when Korra feels very small.",
+        "reflection": "What tends to change around you when you are under pressure?"
+      },
+      "communityRefs": [
+        "fans_iroh_korra"
+      ]
+    },
+    {
+      "id": "see-the-person",
+      "theme": "acceptance-growth",
+      "title": "See the person across from you",
+      "episodeId": "LOK-B04-E04",
+      "characterId": "Q104652156",
+      "scene": {
+        "description": "After being captured, Ikki gets the Earth Empire soldiers talking and encourages them to help her search for Korra.",
+        "sourceRefs": [
+          "LOK-B04-E04",
+          "crosscheck_calling"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Curiosity can reveal a person underneath a role that seemed to define them.",
+        "emotionalSignificance": "An apparent threat turns into an unusually human conversation.",
+        "reflection": "Which label could you set aside long enough to ask a real question?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "support-not-substitute",
+      "theme": "acceptance-growth",
+      "title": "Support someone through their own work",
+      "episodeId": "LOK-B04-E04",
+      "characterId": "Q12879",
+      "scene": {
+        "description": "In the swamp, Toph pushes Korra to face the fear surrounding the metal poison and remove it herself.",
+        "sourceRefs": [
+          "LOK-B04-E04",
+          "crosscheck_calling"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Support can make an action possible while leaving the person in charge of doing it.",
+        "emotionalSignificance": "Korra regains some agency without bringing her entire recovery to an end.",
+        "reflection": "What can you offer someone that leaves the next decision in their hands?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "open-the-door",
+      "theme": "love-friendship",
+      "title": "Share the place you came from",
+      "episodeId": "ATLA-B03-E13",
+      "characterId": "Q1997841",
+      "scene": {
+        "description": "Zuko and Aang travel together to the ancient Sun Warrior city to seek a new source of firebending.",
+        "sourceRefs": [
+          "ATLA-B03-E13"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Trust can grow when you risk learning beside someone you once stood against.",
+        "emotionalSignificance": "Two former enemies have to depend on each other to complete the same task.",
+        "reflection": "What might you discover by trying something difficult beside someone you misunderstand?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "choose-a-vow",
+      "theme": "destiny-identity",
+      "title": "Grow into a responsibility",
+      "episodeId": "LOK-B03-E13",
+      "characterId": "Q104651974",
+      "scene": {
+        "description": "Jinora receives her airbending tattoos after helping organize the rescue of Korra.",
+        "sourceRefs": [
+          "LOK-B03-E13"
+        ]
+      },
+      "interpretation": {
+        "meaning": "A role can recognize work you have already begun to do for others.",
+        "emotionalSignificance": "The ceremony honors an Air Nation that is still being built.",
+        "reflection": "Which responsibility are you already living up to in small ways?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "return-to-ruins",
+      "theme": "loss-grief",
+      "title": "Go back with someone beside you",
+      "episodeId": "ATLA-B01-E03",
+      "characterId": "Q1640011",
+      "scene": {
+        "description": "At the Southern Air Temple, Aang finds Gyatso's remains and learns the extent of his loss. Katara and Sokka stay with him.",
+        "sourceRefs": [
+          "ATLA-B01-E03"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Returning to a place of grief can bring truths that are easier to face in company.",
+        "emotionalSignificance": "Aang's hope that the temple will feel familiar gives way to the reality of what happened.",
+        "reflection": "Who would you want beside you when returning to a difficult place?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "borrow-belief",
+      "theme": "hope-perseverance",
+      "title": "Make the first attempt visible",
+      "episodeId": "ATLA-B01-E06",
+      "characterId": "C001",
+      "scene": {
+        "description": "On the prison rig, Haru and his father use available coal to fight back after Katara creates an opening for the captives.",
+        "sourceRefs": [
+          "ATLA-B01-E06"
+        ]
+      },
+      "interpretation": {
+        "meaning": "People can regain confidence collectively when someone makes the first effort visible.",
+        "emotionalSignificance": "The prisoners find one another as allies again after a long period of enforced helplessness.",
+        "reflection": "What small first step could make it easier for others to join you?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "learn-to-carry",
+      "theme": "balance-peace",
+      "title": "Help the people who live here",
+      "episodeId": "ATLA-B03-E03",
+      "characterId": "Q1758871",
+      "scene": {
+        "description": "Katara brings food and healing to an impoverished Fire Nation village under a disguise.",
+        "sourceRefs": [
+          "ATLA-B03-E03"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Where someone lives need not define whether they deserve practical care.",
+        "emotionalSignificance": "Her decision makes a village on the other side of a war visible as people with ordinary needs.",
+        "reflection": "Whose needs become clearer when you set aside a label for a moment?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "accountability-choice",
+      "theme": "redemption-forgiveness",
+      "title": "Hear the person while holding the boundary",
+      "episodeId": "LOK-B04-E13",
+      "characterId": "Q2536755",
+      "scene": {
+        "description": "Korra listens to Kuvira after protecting her from the spirit weapon, and Kuvira agrees to surrender.",
+        "sourceRefs": [
+          "LOK-B04-E13"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Understanding another person's fear can coexist with holding them accountable for what they did.",
+        "emotionalSignificance": "The surrender follows a moment of recognition between two people who understand isolation.",
+        "reflection": "Can you acknowledge someone's fear while being clear about the harm they caused?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "make-quiet-room",
+      "theme": "courage-fear",
+      "title": "Act when the plan changes",
+      "episodeId": "ATLA-B03-E15",
+      "characterId": "Q12337660",
+      "scene": {
+        "description": "During the prison escape, Suki climbs to the warden and takes him hostage to help the group leave.",
+        "sourceRefs": [
+          "ATLA-B03-E15"
+        ]
+      },
+      "interpretation": {
+        "meaning": "Courage can involve making an unfamiliar decision when circumstances change rapidly.",
+        "emotionalSignificance": "The escape depends on Suki seeing possibilities the others have not reached yet.",
+        "reflection": "What option is still available when your original plan stops working?"
+      },
+      "communityRefs": []
+    },
+    {
+      "id": "change-source",
+      "theme": "acceptance-growth",
+      "title": "Find a different reason to keep going",
+      "episodeId": "ATLA-B03-E13",
+      "characterId": "Q1997841",
+      "scene": {
+        "description": "After losing confidence in his firebending, Zuko learns from the dragons alongside Aang.",
+        "sourceRefs": [
+          "ATLA-B03-E13"
+        ]
+      },
+      "interpretation": {
+        "meaning": "A skill can endure even when the reason you first learned it has fallen away.",
+        "emotionalSignificance": "Zuko finds a way to continue a practice that had become bound up with anger.",
+        "reflection": "What familiar skill would you approach differently if your reason for using it changed?"
+      },
+      "communityRefs": []
+    }
+  ],
+  "dailyWisdomOrder": [
+    "make-room",
+    "choose-course",
+    "remember-tenderly",
+    "recovery-pace",
+    "hold-a-boundary",
+    "allow-repair",
+    "protect-time",
+    "listen-to-fear",
+    "stay-near",
+    "outside-shadow",
+    "anger-and-grief",
+    "different-strength",
+    "room-to-coexist",
+    "try-to-repair",
+    "let-help",
+    "see-the-person",
+    "share-memory",
+    "make-own-name",
+    "after-sacrifice",
+    "improvise",
+    "limits-of-control",
+    "listen-with-boundaries",
+    "risk-with-care",
+    "support-not-substitute",
+    "open-the-door",
+    "choose-a-vow",
+    "return-to-ruins",
+    "borrow-belief",
+    "learn-to-carry",
+    "accountability-choice",
+    "make-quiet-room",
+    "change-source"
+  ],
+  "sources": [
+    {
+      "id": "ATLA-B01-E01",
+      "kind": "episode",
+      "title": "The Boy in the Iceberg",
+      "url": "https://www.tvmaze.com/episodes/51716/avatar-the-last-airbender-1x01-book-one-water-chapter-one-the-boy-in-the-iceberg"
+    },
+    {
+      "id": "ATLA-B01-E02",
+      "kind": "episode",
+      "title": "The Avatar Returns",
+      "url": "https://www.tvmaze.com/episodes/51717/avatar-the-last-airbender-1x02-book-one-water-chapter-two-the-avatar-returns"
+    },
+    {
+      "id": "ATLA-B01-E03",
+      "kind": "episode",
+      "title": "The Southern Air Temple",
+      "url": "https://www.tvmaze.com/episodes/51718/avatar-the-last-airbender-1x03-book-one-water-chapter-three-the-southern-air-temple"
+    },
+    {
+      "id": "ATLA-B01-E04",
+      "kind": "episode",
+      "title": "The Warriors of Kyoshi",
+      "url": "https://www.tvmaze.com/episodes/51719/avatar-the-last-airbender-1x04-book-one-water-chapter-four-the-warriors-of-kyoshi"
+    },
+    {
+      "id": "ATLA-B01-E06",
+      "kind": "episode",
+      "title": "Imprisoned",
+      "url": "https://www.tvmaze.com/episodes/51721/avatar-the-last-airbender-1x06-book-one-water-chapter-six-imprisoned"
+    },
+    {
+      "id": "ATLA-B01-E08",
+      "kind": "episode",
+      "title": "Avatar Roku (Winter Solstice, Part 2)",
+      "url": "https://www.tvmaze.com/episodes/51723/avatar-the-last-airbender-1x08-book-one-water-chapter-eight-avatar-roku-winter-solstice-part-2"
+    },
+    {
+      "id": "ATLA-B01-E19",
+      "kind": "episode",
+      "title": "The Siege of the North, Part 1",
+      "url": "https://www.tvmaze.com/episodes/51734/avatar-the-last-airbender-1x19-book-one-water-chapter-nineteen-the-siege-of-the-north-part-1"
+    },
+    {
+      "id": "ATLA-B01-E20",
+      "kind": "episode",
+      "title": "The Siege of the North, Part 2",
+      "url": "https://www.tvmaze.com/episodes/51735/avatar-the-last-airbender-1x20-book-one-water-chapter-twenty-the-siege-of-the-north-part-2"
+    },
+    {
+      "id": "ATLA-B02-E01",
+      "kind": "episode",
+      "title": "The Avatar State",
+      "url": "https://www.tvmaze.com/episodes/51736/avatar-the-last-airbender-2x01-book-two-earth-chapter-one-the-avatar-state"
+    },
+    {
+      "id": "ATLA-B02-E05",
+      "kind": "episode",
+      "title": "Avatar Day",
+      "url": "https://www.tvmaze.com/episodes/51740/avatar-the-last-airbender-2x05-book-two-earth-chapter-five-avatar-day"
+    },
+    {
+      "id": "ATLA-B02-E06",
+      "kind": "episode",
+      "title": "The Blind Bandit",
+      "url": "https://www.tvmaze.com/episodes/51741/avatar-the-last-airbender-2x06-book-two-earth-chapter-six-the-blind-bandit"
+    },
+    {
+      "id": "ATLA-B02-E14",
+      "kind": "episode",
+      "title": "City of Walls and Secrets",
+      "url": "https://www.tvmaze.com/episodes/51749/avatar-the-last-airbender-2x14-book-two-earth-chapter-fourteen-city-of-walls-and-secrets"
+    },
+    {
+      "id": "ATLA-B02-E15",
+      "kind": "episode",
+      "title": "The Tales of Ba Sing Se",
+      "url": "https://www.tvmaze.com/episodes/51750/avatar-the-last-airbender-2x15-book-two-earth-chapter-fifteen-the-tales-of-ba-sing-se"
+    },
+    {
+      "id": "ATLA-B02-E20",
+      "kind": "episode",
+      "title": "The Crossroads of Destiny",
+      "url": "https://www.tvmaze.com/episodes/51755/avatar-the-last-airbender-2x20-book-two-earth-chapter-twenty-the-crossroads-of-destiny"
+    },
+    {
+      "id": "ATLA-B03-E03",
+      "kind": "episode",
+      "title": "The Painted Lady",
+      "url": "https://www.tvmaze.com/episodes/51758/avatar-the-last-airbender-3x03-book-three-fire-chapter-three-the-painted-lady"
+    },
+    {
+      "id": "ATLA-B03-E04",
+      "kind": "episode",
+      "title": "Sokka's Master",
+      "url": "https://www.tvmaze.com/episodes/51759/avatar-the-last-airbender-3x04-book-three-fire-chapter-four-sokkas-master"
+    },
+    {
+      "id": "ATLA-B03-E06",
+      "kind": "episode",
+      "title": "The Avatar and the Firelord",
+      "url": "https://www.tvmaze.com/episodes/51761/avatar-the-last-airbender-3x06-book-three-fire-chapter-six-the-avatar-and-the-firelord"
+    },
+    {
+      "id": "ATLA-B03-E11",
+      "kind": "episode",
+      "title": "The Day of Black Sun, Part 2: The Eclipse",
+      "url": "https://www.tvmaze.com/episodes/51766/avatar-the-last-airbender-3x11-book-three-fire-chapter-eleven-the-day-of-black-sun-part-2-the-eclipse"
+    },
+    {
+      "id": "ATLA-B03-E12",
+      "kind": "episode",
+      "title": "The Western Air Temple",
+      "url": "https://www.tvmaze.com/episodes/51767/avatar-the-last-airbender-3x12-book-three-fire-chapter-twelve-the-western-air-temple"
+    },
+    {
+      "id": "ATLA-B03-E13",
+      "kind": "episode",
+      "title": "The Firebending Masters",
+      "url": "https://www.tvmaze.com/episodes/51768/avatar-the-last-airbender-3x13-book-three-fire-chapter-thirteen-the-firebending-masters"
+    },
+    {
+      "id": "ATLA-B03-E15",
+      "kind": "episode",
+      "title": "The Boiling Rock, Part 2",
+      "url": "https://www.tvmaze.com/episodes/51770/avatar-the-last-airbender-3x15-book-three-fire-chapter-fifteen-the-boiling-rock-part-2"
+    },
+    {
+      "id": "ATLA-B03-E16",
+      "kind": "episode",
+      "title": "The Southern Raiders",
+      "url": "https://www.tvmaze.com/episodes/51771/avatar-the-last-airbender-3x16-book-three-fire-chapter-sixteen-the-southern-raiders"
+    },
+    {
+      "id": "ATLA-B03-E19",
+      "kind": "episode",
+      "title": "Sozin's Comet, Part 2: The Old Masters",
+      "url": "https://www.tvmaze.com/episodes/51774/avatar-the-last-airbender-3x19-book-three-fire-chapter-nineteen-sozins-comet-part-2-the-old-masters"
+    },
+    {
+      "id": "ATLA-B03-E20",
+      "kind": "episode",
+      "title": "Sozin's Comet, Part 3: Into the Inferno",
+      "url": "https://www.tvmaze.com/episodes/51775/avatar-the-last-airbender-3x20-book-three-fire-chapter-twenty-sozins-comet-part-3-into-the-inferno"
+    },
+    {
+      "id": "ATLA-B03-E21",
+      "kind": "episode",
+      "title": "Sozin's Comet, Part 4: Avatar Aang",
+      "url": "https://www.tvmaze.com/episodes/51776/avatar-the-last-airbender-3x21-book-three-fire-chapter-twenty-one-sozins-comet-part-4-avatar-aang"
+    },
+    {
+      "id": "LOK-B01-E01",
+      "kind": "episode",
+      "title": "Welcome to Republic City",
+      "url": "https://www.tvmaze.com/episodes/12891/the-legend-of-korra-1x01-welcome-to-republic-city"
+    },
+    {
+      "id": "LOK-B01-E02",
+      "kind": "episode",
+      "title": "A Leaf in the Wind",
+      "url": "https://www.tvmaze.com/episodes/12892/the-legend-of-korra-1x02-a-leaf-in-the-wind"
+    },
+    {
+      "id": "LOK-B01-E03",
+      "kind": "episode",
+      "title": "The Revelation",
+      "url": "https://www.tvmaze.com/episodes/12889/the-legend-of-korra-1x03-the-revelation"
+    },
+    {
+      "id": "LOK-B01-E04",
+      "kind": "episode",
+      "title": "The Voice in the Night",
+      "url": "https://www.tvmaze.com/episodes/12888/the-legend-of-korra-1x04-the-voice-in-the-night"
+    },
+    {
+      "id": "LOK-B01-E06",
+      "kind": "episode",
+      "title": "And the Winner is...",
+      "url": "https://www.tvmaze.com/episodes/12893/the-legend-of-korra-1x06-and-the-winner-is"
+    },
+    {
+      "id": "LOK-B01-E08",
+      "kind": "episode",
+      "title": "When Extremes Meet",
+      "url": "https://www.tvmaze.com/episodes/12895/the-legend-of-korra-1x08-when-extremes-meet"
+    },
+    {
+      "id": "LOK-B01-E09",
+      "kind": "episode",
+      "title": "Out of the Past",
+      "url": "https://www.tvmaze.com/episodes/12896/the-legend-of-korra-1x09-out-of-the-past"
+    },
+    {
+      "id": "LOK-B01-E10",
+      "kind": "episode",
+      "title": "Turning the Tides",
+      "url": "https://www.tvmaze.com/episodes/12897/the-legend-of-korra-1x10-turning-the-tides"
+    },
+    {
+      "id": "LOK-B01-E11",
+      "kind": "episode",
+      "title": "Skeletons in the Closet",
+      "url": "https://www.tvmaze.com/episodes/12898/the-legend-of-korra-1x11-skeletons-in-the-closet"
+    },
+    {
+      "id": "LOK-B01-E12",
+      "kind": "episode",
+      "title": "Endgame",
+      "url": "https://www.tvmaze.com/episodes/12899/the-legend-of-korra-1x12-endgame"
+    },
+    {
+      "id": "LOK-B02-E01",
+      "kind": "episode",
+      "title": "Rebel Spirit",
+      "url": "https://www.tvmaze.com/episodes/12900/the-legend-of-korra-2x01-rebel-spirit"
+    },
+    {
+      "id": "LOK-B02-E02",
+      "kind": "episode",
+      "title": "The Southern Lights",
+      "url": "https://www.tvmaze.com/episodes/12901/the-legend-of-korra-2x02-the-southern-lights"
+    },
+    {
+      "id": "LOK-B02-E03",
+      "kind": "episode",
+      "title": "Civil Wars, Part 1",
+      "url": "https://www.tvmaze.com/episodes/12902/the-legend-of-korra-2x03-civil-wars-part-1"
+    },
+    {
+      "id": "LOK-B02-E04",
+      "kind": "episode",
+      "title": "Civil Wars, Part 2",
+      "url": "https://www.tvmaze.com/episodes/12903/the-legend-of-korra-2x04-civil-wars-part-2"
+    },
+    {
+      "id": "LOK-B02-E07",
+      "kind": "episode",
+      "title": "Beginnings, Part 1",
+      "url": "https://www.tvmaze.com/episodes/12906/the-legend-of-korra-2x07-beginnings-part-1"
+    },
+    {
+      "id": "LOK-B02-E08",
+      "kind": "episode",
+      "title": "Beginnings, Part 2",
+      "url": "https://www.tvmaze.com/episodes/12916/the-legend-of-korra-2x08-beginnings-part-2"
+    },
+    {
+      "id": "LOK-B02-E10",
+      "kind": "episode",
+      "title": "A New Spiritual Age",
+      "url": "https://www.tvmaze.com/episodes/12964/the-legend-of-korra-2x10-a-new-spiritual-age"
+    },
+    {
+      "id": "LOK-B02-E12",
+      "kind": "episode",
+      "title": "Harmonic Convergence",
+      "url": "https://www.tvmaze.com/episodes/12971/the-legend-of-korra-2x12-harmonic-convergence"
+    },
+    {
+      "id": "LOK-B02-E13",
+      "kind": "episode",
+      "title": "Darkness Falls",
+      "url": "https://www.tvmaze.com/episodes/12972/the-legend-of-korra-2x13-darkness-falls"
+    },
+    {
+      "id": "LOK-B02-E14",
+      "kind": "episode",
+      "title": "Light in the Dark",
+      "url": "https://www.tvmaze.com/episodes/12973/the-legend-of-korra-2x14-light-in-the-dark"
+    },
+    {
+      "id": "LOK-B03-E01",
+      "kind": "episode",
+      "title": "A Breath of Fresh Air",
+      "url": "https://www.tvmaze.com/episodes/12974/the-legend-of-korra-3x01-a-breath-of-fresh-air"
+    },
+    {
+      "id": "LOK-B03-E02",
+      "kind": "episode",
+      "title": "Rebirth",
+      "url": "https://www.tvmaze.com/episodes/12975/the-legend-of-korra-3x02-rebirth"
+    },
+    {
+      "id": "LOK-B03-E07",
+      "kind": "episode",
+      "title": "Original Airbenders",
+      "url": "https://www.tvmaze.com/episodes/12980/the-legend-of-korra-3x07-original-airbenders"
+    },
+    {
+      "id": "LOK-B03-E10",
+      "kind": "episode",
+      "title": "Long Live the Queen",
+      "url": "https://www.tvmaze.com/episodes/12983/the-legend-of-korra-3x10-long-live-the-queen"
+    },
+    {
+      "id": "LOK-B03-E13",
+      "kind": "episode",
+      "title": "Venom of the Red Lotus",
+      "url": "https://www.tvmaze.com/episodes/12986/the-legend-of-korra-3x13-venom-of-the-red-lotus"
+    },
+    {
+      "id": "LOK-B04-E01",
+      "kind": "episode",
+      "title": "After All These Years",
+      "url": "https://www.tvmaze.com/episodes/12988/the-legend-of-korra-4x01-after-all-these-years"
+    },
+    {
+      "id": "LOK-B04-E02",
+      "kind": "episode",
+      "title": "Korra Alone",
+      "url": "https://www.tvmaze.com/episodes/12989/the-legend-of-korra-4x02-korra-alone"
+    },
+    {
+      "id": "LOK-B04-E03",
+      "kind": "episode",
+      "title": "The Coronation",
+      "url": "https://www.tvmaze.com/episodes/14074/the-legend-of-korra-4x03-the-coronation"
+    },
+    {
+      "id": "LOK-B04-E04",
+      "kind": "episode",
+      "title": "The Calling",
+      "url": "https://www.tvmaze.com/episodes/14891/the-legend-of-korra-4x04-the-calling"
+    },
+    {
+      "id": "LOK-B04-E05",
+      "kind": "episode",
+      "title": "Enemy at the Gates",
+      "url": "https://www.tvmaze.com/episodes/39560/the-legend-of-korra-4x05-enemy-at-the-gates"
+    },
+    {
+      "id": "LOK-B04-E09",
+      "kind": "episode",
+      "title": "Beyond the Wilds",
+      "url": "https://www.tvmaze.com/episodes/45771/the-legend-of-korra-4x09-beyond-the-wilds"
+    },
+    {
+      "id": "LOK-B04-E11",
+      "kind": "episode",
+      "title": "Kuvira's Gambit",
+      "url": "https://www.tvmaze.com/episodes/46324/the-legend-of-korra-4x11-kuviras-gambit"
+    },
+    {
+      "id": "LOK-B04-E12",
+      "kind": "episode",
+      "title": "Day of the Colossus",
+      "url": "https://www.tvmaze.com/episodes/58139/the-legend-of-korra-4x12-day-of-the-colossus"
+    },
+    {
+      "id": "LOK-B04-E13",
+      "kind": "episode",
+      "title": "The Last Stand",
+      "url": "https://www.tvmaze.com/episodes/58140/the-legend-of-korra-4x13-the-last-stand"
+    },
+    {
+      "id": "crosscheck_asami",
+      "kind": "secondary",
+      "title": "Reunion scene guide",
+      "url": "https://atla.vvd.world/be3ade",
+      "locator": "Asami recalls visiting her father in Enemy at the Gates",
+      "scope": "Cross-check of continuity only."
+    },
+    {
+      "id": "crosscheck_calling",
+      "kind": "secondary",
+      "title": "The Mary Sue review of The Calling",
+      "url": "https://www.themarysue.com/the-legend-of-korra-the-calling/",
+      "locator": "Ikki and the soldiers, plus Korra and Toph",
+      "scope": "Corroboration for episode scene locator only."
+    },
+    {
+      "id": "crosscheck_power",
+      "kind": "secondary",
+      "title": "The Revelation scene guide",
+      "url": "https://atla.vvd.world/138745",
+      "locator": "Mako's power plant job",
+      "scope": "Corroboration for episode scene locator only."
+    },
+    {
+      "id": "crosscheck_siblings",
+      "kind": "secondary",
+      "title": "Civil Wars, Part 2 scene guide",
+      "url": "https://atla.vvd.world/284cfe",
+      "locator": "Kya and Bumi in the statue room",
+      "scope": "Corroboration for episode scene locator only."
+    },
+    {
+      "id": "dawn",
+      "kind": "novel",
+      "title": "The Dawn of Yangchen",
+      "url": "https://gizmodo.com/avatar-the-last-airbender-dawn-of-yangchen-novel-excl-1848951006",
+      "locator": "Authorized prologue excerpt and context",
+      "scope": "Gun reference in a bounded public excerpt."
+    },
+    {
+      "id": "fans_bumi",
+      "kind": "community",
+      "title": "Korra viewers discuss iconic scenes",
+      "url": "https://www.reddit.com/r/legendofkorra/comments/1tinn3a",
+      "locator": "Bumi's rescue using a flute",
+      "scope": "Qualitative scene recognition only."
+    },
+    {
+      "id": "fans_grief",
+      "kind": "community",
+      "title": "Fan discussion of memorable teachings",
+      "url": "https://www.reddit.com/r/TheLastAirbender/comments/11toyh7/what_is_your_favorite_avatar_tla_quote_iroh_always/",
+      "locator": "Comments about Iroh mourning Lu Ten",
+      "scope": "Qualitative scene recognition only."
+    },
+    {
+      "id": "fans_iroh_korra",
+      "kind": "community",
+      "title": "Fan discussion of Iroh's advice to Korra",
+      "url": "https://www.reddit.com/r/TheLastAirbender/comments/rwgqvm",
+      "locator": "Different readings of Iroh's advice to Korra",
+      "scope": "Qualitative scene recognition and contrasting opinions."
+    },
+    {
+      "id": "fans_katara",
+      "kind": "community",
+      "title": "Fan discussion of The Southern Raiders",
+      "url": "https://www.reddit.com/r/TheLastAirbender/comments/mv9t2w",
+      "locator": "Katara's choice about Yon Rha",
+      "scope": "Qualitative scene recognition and differing readings."
+    },
+    {
+      "id": "fans_korra",
+      "kind": "community",
+      "title": "Korra viewers discuss favorite moments",
+      "url": "https://www.reddit.com/r/legendofkorra/comments/15r5cai",
+      "locator": "Lin's sacrifice and Tenzin's experience in the Fog",
+      "scope": "Qualitative scene recognition only."
+    },
+    {
+      "id": "fans_mako",
+      "kind": "community",
+      "title": "Korra viewers discuss memorable scenes",
+      "url": "https://www.reddit.com/r/legendofkorra/comments/1e0hofx",
+      "locator": "Mako at the Colossus and Korra's recovery",
+      "scope": "Qualitative scene recognition only."
+    },
+    {
+      "id": "fans_zuko",
+      "kind": "community",
+      "title": "Fan discussion of Iroh and Zuko's relationship",
+      "url": "https://www.reddit.com/r/TheLastAirbender/comments/qq3gdu",
+      "locator": "Comments about their reunion",
+      "scope": "Qualitative scene recognition only."
+    },
+    {
+      "id": "film",
+      "kind": "film",
+      "title": "Avatar Aang: The Last Airbender",
+      "url": "https://www.paramountplus.com/movies/video/ALVE01KRF3YJMCEJB92T78193MJ4HP/",
+      "locator": "Official film listing",
+      "scope": "Released animated continuation. Viewing depends on region and subscription."
+    },
+    {
+      "id": "film_cast",
+      "kind": "official",
+      "title": "Paramount+ official film cast guide",
+      "url": "https://www.paramountplus.com/sneak-peak/avatar-aang-meet-the-voice-cast/",
+      "locator": "Supporting voices",
+      "scope": "Confirms Sonam and Xian as Avatars, with unknown ordinal positions."
+    },
+    {
+      "id": "film_clip",
+      "kind": "official",
+      "title": "Assembling the Gaang official film clip",
+      "url": "https://www.paramountplus.com/sneak-peak/avatar-aang-the-last-airbender-assembling-the-gaang-scene/",
+      "locator": "Assembling the Gaang clip page uses Sonum",
+      "scope": "Official alternate romanization and evidence that the staff was hers."
+    },
+    {
+      "id": "film_review",
+      "kind": "secondary",
+      "title": "CultureSlate review of Avatar Aang",
+      "url": "https://www.cultureslate.com/film-reviews/avatar-aang-the-last-airbender-spoiler-review",
+      "locator": "Released film's Sonam and Xian account",
+      "scope": "Scene-level corroboration for Sonam's airbending, the staff and Xian's guidance."
+    },
+    {
+      "id": "film_story",
+      "kind": "official",
+      "title": "Paramount+ film overview",
+      "url": "https://www.paramountplus.com/sneak-peak/the-legend-of-aang-the-last-airbender-everything-you-need-to-know/",
+      "locator": "Official premise",
+      "scope": "Aang's reconstruction-era search during rebuilding."
+    },
+    {
+      "id": "imbalance",
+      "kind": "comic",
+      "title": "Imbalance Omnibus",
+      "url": "https://www.penguinrandomhouse.com/books/724228/avatar-the-last-airbender--imbalance-omnibus-by-written-by-faith-erin-hicks-michael-dante-dimartino-and-bryan-konietzko-illustrated-by-peter-wartman-colored-by-ryan-hill-and-adele-matera/",
+      "locator": "Distributor synopsis",
+      "scope": "Industrial civic conflict with historical framing from the studio timeline."
+    },
+    {
+      "id": "kuruk_short",
+      "kind": "official",
+      "title": "Escape from the Spirit World, Kuruk's story",
+      "url": "https://www.avatarstudiosofficial.com/timeline/#the-era-of-avatar-kuruk",
+      "locator": "Kuruk's wedding and the Spirit Oasis, see heading for the animated short",
+      "scope": "Official studio locator, supplemented by Kuruk's scene in The Old Masters."
+    },
+    {
+      "id": "luyu_art",
+      "kind": "author",
+      "title": "Jake Panian's production artwork for Luyu",
+      "url": "https://www.instagram.com/p/DchsRVEFKeY/",
+      "locator": "Production designer's public caption identifies the Avatar in the film's end-credit illustration",
+      "scope": "Firsthand identification. The caption does not establish a native element, origin or succession."
+    },
+    {
+      "id": "luyu_coverage",
+      "kind": "secondary",
+      "title": "AirspeedPrime coverage of Luyu's identification",
+      "url": "https://www.youtube.com/watch?v=R4P2wnKOey8&t=325s",
+      "locator": "Luyu segment and description link to Panian’s post",
+      "scope": "Secondary locator for the production-source identification."
+    },
+    {
+      "id": "north_south",
+      "kind": "comic",
+      "title": "North and South",
+      "url": "https://www.penguinrandomhouse.com/series/AVA/avatar-the-last-airbender/",
+      "locator": "Distributor listing for parts one through three",
+      "scope": "Katara and the Southern Water Tribe's modernization and conflict over union."
+    },
+    {
+      "id": "official_cycle",
+      "kind": "official",
+      "title": "Official Avatar timeline video",
+      "url": "https://www.youtube.com/watch?v=Y9s5Xkg7gpg",
+      "locator": "Avatar channel's past-life overview",
+      "scope": "Official corroboration for Gun and Salai."
+    },
+    {
+      "id": "promise",
+      "kind": "comic",
+      "title": "The Promise Omnibus",
+      "url": "https://www.penguinrandomhouse.com/books/635068/avatar-the-last-airbender--the-promise-omnibus-by-written-by-gene-luen-yang-michael-dante-dimartino-and-bryan-konietzko-illustrated-by-gurihiru/9781506717845/",
+      "locator": "Dark Horse distributor synopsis",
+      "scope": "Immediate postwar dispute corroborated with official timeline."
+    },
+    {
+      "id": "ribay",
+      "kind": "author",
+      "title": "Randy Ribay on The Reckoning of Roku",
+      "url": "https://aiptcomics.com/2024/07/24/the-chronicles-of-the-avatar-the-reckoning-of-roku-randy-ribay-interview/",
+      "locator": "Author explains naming Zalir",
+      "scope": "Direct creator confirmation of name and statue."
+    },
+    {
+      "id": "rift",
+      "kind": "comic",
+      "title": "The Rift Omnibus",
+      "url": "https://www.penguinrandomhouse.com/books/667432/avatar-the-last-airbender--the-rift-omnibus-by-written-by-gene-luen-yang-illustrated-by-gurihiru-and-lettered-by-michael-heisler/",
+      "locator": "Publisher synopsis and official timeline entries for Yangchen and Aang",
+      "scope": "Old Iron and the consequences of industry on sacred ground."
+    },
+    {
+      "id": "rise",
+      "kind": "novel",
+      "title": "The Rise of Kyoshi",
+      "url": "https://www.abramsbooks.com/product/avatar-the-last-airbender-the-rise-of-kyoshi_9781419735042/",
+      "locator": "Chapter Promises, with the title and synopsis on author site",
+      "scope": "Salai name corroborated separately. The linked synopsis does not expose that sentence."
+    },
+    {
+      "id": "roku_awake",
+      "kind": "novel",
+      "title": "The Awakening of Roku",
+      "url": "https://prod.abramsbooks.com/product/avatar-the-last-airbender-the-awakening-of-roku_9781419780660/",
+      "locator": "Publisher synopsis",
+      "scope": "Later part of the Roku duology, used for the young Roku entry."
+    },
+    {
+      "id": "roku_book",
+      "kind": "novel",
+      "title": "The Reckoning of Roku",
+      "url": "https://prod.abramsbooks.com/product/avatar-the-last-airbender-the-reckoning-of-roku_9781419776038/",
+      "locator": "Publisher synopsis, with the statue scene identified in author interview",
+      "scope": "Roku's mission and book provenance."
+    },
+    {
+      "id": "ruins",
+      "kind": "comic",
+      "title": "Ruins of the Empire Omnibus",
+      "url": "https://www.penguinrandomhouse.com/books/720186/the-legend-of-korra-ruins-of-the-empire-omnibus-by-written-by-bryan-konietzko-and-michael-dante-dimartino-illustrated-by-michelle-wong-and-killian-ng/",
+      "locator": "Distributor synopsis",
+      "scope": "Post-Earth Empire stability and Guan."
+    },
+    {
+      "id": "salai_recap",
+      "kind": "secondary",
+      "title": "Salai and the Kyoshi-novel references",
+      "url": "https://duniaku.idntimes.com/film/internasional/siapa-sih-avatar-salai-00-rgfzd-r240k8",
+      "locator": "Mentions in Rise and Shadow",
+      "scope": "Identity corroboration of the mention only."
+    },
+    {
+      "id": "search",
+      "kind": "comic",
+      "title": "The Search Omnibus",
+      "url": "https://www.penguinrandomhouse.com/books/658457/avatar-the-last-airbender--the-search-omnibus-by-written-by-gene-luen-yang-with-art-by-gurihiru/9781506721729/",
+      "locator": "Publisher synopsis and commercial sequence",
+      "scope": "Zuko, Ursa and the immediate postwar Fire Nation."
+    },
+    {
+      "id": "shadow",
+      "kind": "novel",
+      "title": "The Shadow of Kyoshi",
+      "url": "https://prod.abramsbooks.com/product/avatar-the-last-airbender-the-kyoshi-novels-ultimate-collectors-edition_9781419786051/",
+      "locator": "Szeto and Kuruk histories and the publisher catalogue",
+      "scope": "Specific context corroborated by timeline or recap."
+    },
+    {
+      "id": "shadow_recap",
+      "kind": "secondary",
+      "title": "The Shadow of Kyoshi recap",
+      "url": "https://littlecornerreads.wordpress.com/2021/06/20/recap-the-shadow-of-kyoshi-kyoshi-novels-2-f-c-yee/",
+      "locator": "Fire court history",
+      "scope": "Secondary corroboration for Szeto through original summary."
+    },
+    {
+      "id": "studio",
+      "kind": "official",
+      "title": "Avatar Studios timeline",
+      "url": "https://www.avatarstudiosofficial.com/timeline/",
+      "locator": "Historical eras and adaptation entries",
+      "scope": "Official synthesis for broad sequence and era framing."
+    },
+    {
+      "id": "treasury",
+      "kind": "comic",
+      "title": "Team Avatar Treasury Omnibus",
+      "url": "https://www.penguinrandomhouse.com/books/790432/avatar-the-last-airbender--team-avatar-treasury-omnibus-by-written-by-faith-erin-hicks-illustrated-by-peter-wartman-and-adele-matera/",
+      "locator": "Toph's Metalbending Academy in publisher synopsis",
+      "scope": "The training of new metalbenders."
+    },
+    {
+      "id": "turf",
+      "kind": "comic",
+      "title": "Turf Wars Omnibus",
+      "url": "https://www.penguinrandomhouse.com/books/546239/the-legend-of-korra-turf-wars-omnibus-by-written-by-michael-dante-dimartino-illustrated-by-irene-koh-and-colored-by-killian-ng-co-created-by-bryan-konietzko/",
+      "locator": "Distributor synopsis",
+      "scope": "Official continuation and portal disputes."
+    },
+    {
+      "id": "wiki_discovery",
+      "kind": "secondary",
+      "title": "Avatar Wiki entry on the Avatar cycle",
+      "url": "https://atla.vvd.world/cb65ae",
+      "locator": "Public mirror of the Avatar Wiki topic",
+      "scope": "Discovery and corroboration for known affiliations only. Speculative dates and lineages excluded."
+    },
+    {
+      "id": "xian_review",
+      "kind": "secondary",
+      "title": "Avatar Aang home release review",
+      "url": "https://www.kedrix.net/avatar-aang-the-last-airbender-blu-ray-review/",
+      "locator": "Xian described as a former Avatar from the Earth Realm",
+      "scope": "Corroborates the Earth association of the film character."
+    },
+    {
+      "id": "yakone_podcast",
+      "kind": "official",
+      "title": "Braving the Elements, Out of the Past",
+      "url": "https://www.youtube.com/watch?v=dXuYG33FQg8",
+      "locator": "Official franchise podcast, Book One episode nine discussion",
+      "scope": "Corroboration for the Yakone trial and Aang's memory."
+    },
+    {
+      "id": "yangchen",
+      "kind": "novel",
+      "title": "The Legacy of Yangchen",
+      "url": "https://prod.abramsbooks.com/product/avatar-the-last-airbender-the-legacy-of-yangchen_9781419756795/",
+      "locator": "Publisher description",
+      "scope": "Political stakes and Yangchen's relationships, based on the summary."
+    },
+    {
+      "id": "yee",
+      "kind": "official",
+      "title": "F. C. Yee's Avatar novels guide",
+      "url": "https://www.fcyee.com/new-page",
+      "locator": "Kyoshi and Yangchen summaries",
+      "scope": "Author overview limited to the coverage of the public material."
+    }
+  ],
+  "coverage": {
+    "avatarTiers": {
+      "profile": 8,
+      "attestation": 6
+    },
+    "eventEras": {
+      "ancient": 5,
+      "earlier": 11,
+      "war": 7,
+      "rebuilding": 9,
+      "republic": 7,
+      "change": 7
+    },
+    "wisdomThemes": {
+      "love-friendship": 4,
+      "destiny-identity": 4,
+      "loss-grief": 4,
+      "hope-perseverance": 4,
+      "balance-peace": 4,
+      "redemption-forgiveness": 4,
+      "courage-fear": 4,
+      "acceptance-growth": 4
+    },
+    "wisdomSeries": {
+      "ATLA": 16,
+      "LOK": 16
+    }
+  }
+}

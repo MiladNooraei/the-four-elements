@@ -9,5 +9,6 @@ export default defineConfig({
   server: { fs: { strict: true, allow: [
     fileURLToPath(new URL('./', import.meta.url)),
     fileURLToPath(new URL('../data/public/analysis.json', import.meta.url)),
+    fileURLToPath(new URL('../data/public/avatar_legacy.json', import.meta.url)),
   ] } },
 })
