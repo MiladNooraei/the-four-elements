@@ -1,6 +1,6 @@
 # The Four Elements
 
-An independent study of how dialogue shifts across the three books of *Avatar: The Last Airbender* and the four books of *The Legend of Korra*. The analytical foundation is complete. This repository contains Python workflows, source records, validation results and compact aggregate datasets. The React frontend includes the interactive world atlas, enchanted library, [Character Chronicles](docs/character_chronicles.md) and [Master the Elements](docs/master_the_elements.md).
+An independent study of how dialogue shifts across the three books of *Avatar: The Last Airbender* and the four books of *The Legend of Korra*. The analytical foundation is complete. This repository contains Python workflows, source records, validation results and compact aggregate datasets. The React frontend includes the interactive world atlas, enchanted library, [Character Chronicles](docs/character_chronicles.md) and [Master the Elements](docs/master_the_elements.md), and [Echoes Across Generations](docs/echoes_spirit_world.md).
 
 [Full analytical report](docs/phase4_report.md) · [Aggregate data](data/public/analysis.json) · [Field guide](data/public/README.md) · [Source audit](docs/data_source_audit.md)
 
@@ -11,6 +11,9 @@ Run `npm ci` in `frontend/`, then `npm run dev`. Use `npm run build` to check Ty
 Choose **Character Chronicles** from the hub to explore 261 profiles and 345 documented or editorially classified relationships. Search either view by name. The network supports orbit, pan and zoom, while the continuous portrait wall provides a keyboard-friendly alternative. [Implementation notes](docs/character_chronicles.md) describe the evidence, original artwork, navigation and limitations.
 
 Choose **Master the Elements** to explore the four elemental trees, Energybending and the Avatar State. The five trees connect 41 entries to episode examples and practitioner profiles. **Across generations** compares the people featured in those examples. It cannot establish how common an ability is. The separate Avatar State gateway follows seven named Avatars from Wan to Korra and explains the role of Raava.
+
+
+Choose **Echoes Across Generations** for two Spirit World portals. **Personality DNA** compares the complete-series profiles of 50 characters through named traits and episode-backed examples. **Discover Your Avatar Identity** builds a profile from selected traits, actions, and values. Its optional follow-ups and character matching run locally in the browser. The results distinguish supported and exploratory matches and can leave ties unresolved. See the [matching methodology and held-out comparisons](docs/build_your_personality.md).
 
 ## Coverage
 
@@ -47,6 +50,7 @@ python -m pip check
 python scripts/validate.py
 python scripts/phase3.py
 PYTHONPATH=scripts python -m unittest discover -s tests
+node --test tests/test_adaptive_quiz.mjs tests/test_identity_builder.mjs
 ```
 
 The Phase 3 command rebuilds synopsis coverage only. The tests check the saved Phase 4 aggregates and use synthetic parser fixtures. All requirements for the analytical workflow are in [requirements-phase4.txt](requirements-phase4.txt), which includes [requirements.txt](requirements.txt).

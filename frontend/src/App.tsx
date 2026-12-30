@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { Landing } from './landing/Landing'
 import { loadEraCounts, type EraCounts } from './data/eras'
+import type { EchoLink } from './echoes/Echoes'
 import { Hub } from './hub/Hub'
 import gateways from './assets/gateways.webp'
 import panorama from './assets/eras.webp'
@@ -9,17 +10,25 @@ const World = lazy(() => import('./world/World'))
 const Library = lazy(() => import('./books/Library'))
 const Hall = lazy(() => import('./characters/Hall'))
 const Sanctuary = lazy(() => import('./elements/Sanctuary'))
-type Screen = 'landing' | 'hub' | 'world' | 'books' | 'characters' | 'elements'
+const Echoes = lazy(() => import('./echoes/Echoes'))
+type Screen = 'echoes' | 'landing' | 'hub' | 'world' | 'books' | 'characters' | 'elements'
 
 export function App() {
   const [screen, setScreen] = useState<Screen>('landing')
   const [destination, setDestination] = useState<Screen | null>(null)
   const [counts, setCounts] = useState<EraCounts | null>(null)
   const [failed, setFailed] = useState(false)
+  const [echoLink, setEchoLink] = useState<EchoLink>()
   const previous = useRef(screen)
+
+  function returnToEchoes() {
+    setEchoLink(undefined)
+    requestAnimationFrame(() => document.getElementById('echo-title')?.focus({ preventScroll: true }))
+  }
 
   function go(next: Screen) {
     if (destination) return
+    if (next === 'echoes') void import('./echoes/Echoes')
     if (next === 'elements') void import('./elements/Sanctuary')
     if (next === 'characters') void import('./characters/Hall')
     if (next === 'books') void import('./books/Library')
@@ -51,6 +60,11 @@ export function App() {
   return <>
     {screen === 'landing'
       ? <Landing onEnter={() => go('hub')} busy={!!destination}/>
+      : screen === 'echoes'
+      ? <Suspense fallback={<p role="status">Loading Echoes…</p>}>
+          <div hidden={!!echoLink}><Echoes back={() => go('hub')} follow={setEchoLink}/></div>
+          {echoLink?.kind === 'character' && <Hall initialPerson={echoLink.id} back={returnToEchoes}/>}
+        </Suspense>
       : screen !== 'hub'
       ? <Suspense fallback={<button onClick={() => go('hub')}>Return to paths</button>}>
           {screen === 'world'

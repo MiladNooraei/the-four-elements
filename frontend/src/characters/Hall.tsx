@@ -51,9 +51,9 @@ export function Profile({person:p,visit,data,failed}:{person:Person,visit:(p:Per
   </article>
 }
 
-export default function Hall({back}:{back:()=>void}){
+export default function Hall({back,initialPerson}:{back:()=>void;initialPerson?:string}){
   const [query,search]=useState('')
-  const [stack,setStack]=useState<Person[]>([])
+  const [stack,setStack]=useState<Person[]>(() => initialPerson ? roster.filter(person => person.id === initialPerson) : [])
   const [data,ready]=useState<Analysis>()
   const [failed,fail]=useState(false)
   const detail=stack.at(-1)
@@ -94,7 +94,10 @@ export default function Hall({back}:{back:()=>void}){
     if(!detail)focus.current=(wall?'wall-':'face-')+p.id
     setStack(prev=>[...prev,p])
   }
-  function leave(){if(detail)setStack(stack.slice(0,-1));else back()}
+  function leave(){
+    if(detail && (!initialPerson || stack.length > 1)) setStack(stack.slice(0,-1))
+    else back()
+  }
   return <main className="hall archive" aria-label="Hall of Characters" onKeyDown={e=>{
     if(e.key==='Escape'&&!about.current?.open){e.preventDefault();leave()}
   }}>
@@ -142,7 +145,7 @@ export default function Hall({back}:{back:()=>void}){
       </div>
     </section>
     <dialog ref={panel} className={'archive-panel'+(wall?'':' beside')} onCancel={e=>{e.preventDefault();leave()}} aria-labelledby="person-name">
-      <div className="panel-controls"><button onClick={leave}>← Back</button><button aria-label="Close profile" onClick={()=>setStack([])}>×</button></div>
+      <div className="panel-controls"><button onClick={leave}>← Back</button><button aria-label="Close profile" onClick={()=>initialPerson ? back() : setStack([])}>×</button></div>
       {detail&&<Profile key={detail.id} person={detail} visit={visit} data={data} failed={failed}/>}
     </dialog>
   </main>

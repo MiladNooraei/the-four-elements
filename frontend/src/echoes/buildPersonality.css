@@ -1,0 +1,45 @@
+.personality-builder{max-width:870px;margin:0 auto;text-align:center}
+.builder-progress{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;max-width:650px;margin:0 auto 14px;
+  padding:0;list-style:none;
+}
+.builder-progress li{
+  display:grid;justify-items:center;align-content:center;gap:3px;min-height:53px;padding:5px;
+  color:#d3c6e5;border-bottom:1px solid #bca4de85;font-size:clamp(.69rem,1.15vw,.92rem);
+}
+.builder-progress li[data-state=current]{color:#eafff5;border-color:#a6ffec;background:linear-gradient(transparent,#1b425583)}
+.builder-progress li[data-state=done] span{color:#a6ffec}
+.builder-progress span{color:#d9acef;font-size:1.15rem;line-height:1}
+.builder-stage{animation:spirit-arrive 230ms ease-out both;padding:7px 0 3px}
+.builder-stage h2{font-size:clamp(25px,4.1vw,43px);margin:.2em 0;color:#ffedc8}
+.builder-guidance{color:#e3d7f3}
+.builder-chips{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:8px;
+  margin:13px auto;max-width:780px;padding:clamp(9px,2vw,20px);
+  border-block:1px solid #b6a1d95f;border-radius:15px;
+  background:linear-gradient(115deg,#18162fec,#101e34db);
+}
+.echoes .builder-chips button{
+  position:relative;display:inline-flex;align-items:center;gap:7px;
+  min-height:39px;text-align:left;border-radius:25px;padding:6px 12px;background:#1d1a3df2;color:#efe7fc;
+}
+.builder-chips button span{color:#d0a9ec;line-height:1}
+.echoes .builder-chips button[aria-pressed=true]{
+  border-color:#adfff3;background:#214958;color:#e8fff9;box-shadow:inset 0 0 12px #a9fff12e;
+}
+.builder-chips button[aria-pressed=true] span{color:#a7ffef;animation:builder-spark 210ms ease-out}
+@keyframes builder-spark{from{opacity:.45;transform:scale(.65)}to{opacity:1;transform:scale(1)}}
+.builder-mixed{display:block;margin:auto;max-width:540px}
+.builder-footnote{display:block;margin-top:8px;color:#d4c4e8}
+.builder-refinement .builder-chips{max-width:560px;display:grid}
+.builder-threshold .quiz-sigil{margin:25px auto 18px}
+.builder-threshold h2{margin:.25em 0}
+.builder-orbit small{font-size:.72rem;color:#e6c7fa}
+.builder-summary{max-width:660px;margin:5px auto!important;color:#e1d5f5}
+.personality-builder-reveal .echo-orbit{min-height:clamp(185px,31dvh,307px)}
+@media(max-width:540px){
+ .builder-chips{gap:6px}
+ .echoes .builder-chips button{font-size:.8rem;min-height:38px;padding:6px 9px}
+ .builder-stage h2{font-size:25px}
+ .builder-summary{font-size:.82rem}
+}

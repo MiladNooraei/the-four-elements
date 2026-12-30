@@ -1,0 +1,78 @@
+.identity-controls {display:flex;justify-content:center;align-items:start;gap:clamp(12px,4vw,50px);max-width:850px;margin:auto}
+.identity-controls>label {width:min(270px,44vw)}
+.identity-picker {position:relative;display:grid;gap:5px;width:min(280px,100%);text-align:left}
+.identity-picker small,.identity-match small {color:#ecd7ad}
+.echoes .identity-trigger,.identity-results button {display:flex;align-items:center;gap:8px}
+.identity-trigger .likeness,.identity-results .likeness {width:30px;height:30px;border-radius:50%;flex:none}
+.identity-results {position:absolute;top:46px;inset-inline:0;background:#0a1829;border:1px solid #d4ae72;padding:7px;z-index:5;box-shadow:0 10px 24px #030611aa}
+.identity-results>div {display:grid;gap:3px;max-height:min(38dvh,290px);overflow:auto;margin-top:6px}
+.echoes .identity-results button {text-align:left}
+.identity-face {display:block;border:1px solid #ffce82;border-radius:50%;aspect-ratio:1;overflow:hidden;box-shadow:0 0 24px #f1ba704a;background:#102536}
+.identity-face .likeness,.identity-trigger .likeness,.identity-results .likeness {display:block;object-fit:cover;background-size:400% 200%}
+.identity-face .likeness {width:100%;height:100%}
+.echoes .sheet-0 {background-image:url('../assets/portraits-0.webp')}
+.echoes .sheet-1 {background-image:url('../assets/portraits-1.webp')}
+.echoes .sheet-2 {background-image:url('../assets/portraits-2.webp')}
+.echoes .sheet-3 {background-image:url('../assets/portraits-3.webp')}
+.identity-constellation,.identity-duet {position:relative;isolation:isolate}
+.identity-constellation {display:grid;align-items:center;min-height:clamp(250px,48dvh,480px);margin:10px auto 0;max-width:1120px}
+.identity-anchor {position:absolute;inset:50% auto auto 50%;translate:-50% -50%;margin:0;text-align:center;pointer-events:none}
+.identity-anchor .identity-face {width:clamp(95px,19vw,235px);outline:1px solid #d8ac68;outline-offset:7px}
+.identity-anchor figcaption {font:600 clamp(16px,3vw,36px)/1.2 Cinzel,serif;color:var(--gold);margin:14px 0 0}
+.identity-energy {position:absolute;z-index:-1;pointer-events:none;inset:30% 5% auto;height:110px}
+.identity-energy i {position:absolute;inset:0;border-radius:50%;border-top:2px solid #ffda83;box-shadow:0 -5px 20px #f4bb5670;rotate:12deg;animation:echo-flow 4s ease-in-out infinite alternate}
+.identity-energy i:nth-child(2) {rotate:-12deg;border-color:#8beefe;box-shadow:0 -5px 20px #79eafc70;animation-delay:-1.7s}
+.identity-paths {display:grid;grid-template-columns:1fr 1fr;gap:10px clamp(105px,28vw,380px);align-content:center;max-height:48dvh;overflow:auto;padding:8px;animation:echo-reveal 230ms ease-out both}
+.identity-group {display:grid;gap:5px;align-content:start;border-left:1px solid #e6bd6b77;padding-left:7px}
+.identity-group:nth-child(even) {border-color:#82e5ee88}
+.identity-near {font-size:.76rem;color:#ffe2aa}
+.echoes .identity-match {width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;text-align:left;padding:5px 7px;background:#091928c9}
+.identity-match strong {font-variant-numeric:tabular-nums;color:#95edf4}
+.identity-match .identity-face {width:clamp(32px,4.5vw,58px);transition:transform 150ms ease-out}
+.identity-match:hover .identity-face,.identity-match:focus-visible .identity-face {transform:scale(1.06)}
+.identity-match small {display:block}
+.identity-foot {text-align:center;margin-top:5px}
+.identity-foot p {margin:6px 0}
+.identity-detail details {margin-bottom:12px}
+.identity-duet {display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,10vw,140px);max-width:850px;margin:auto;text-align:center}
+.identity-duet section {min-width:0;display:grid;justify-items:center;align-content:start;gap:6px}
+.identity-duet .identity-face {width:clamp(88px,23dvh,220px)}
+.identity-duet section:last-child .identity-face {border-color:var(--cyan);box-shadow:0 0 24px #73eff764}
+.echoes .identity-link {color:var(--cyan);border:0;background:transparent;text-decoration:underline;text-underline-offset:3px;padding:3px}
+.identity-tabs {display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:12px 0 8px}
+.identity-evidence {max-width:960px;margin:auto;padding:8px 0;text-align:center;border-top:1px solid #d7b47781;animation:echo-reveal 180ms ease-out}
+.identity-evidence p {margin:3px 0 8px}
+.identity-evidence-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 22px;margin:6px 0}
+.identity-evidence-grid>div {border-bottom:1px solid #b09a693e}
+.identity-rates {display:grid;grid-template-columns:1fr 1fr;gap:6px;font-variant-numeric:tabular-nums}
+.identity-rates span {position:relative;isolation:isolate;text-align:end;padding-inline:4px}
+.identity-rates span:first-child {text-align:start}
+.identity-rates i {position:absolute;inset:3px auto 3px 0;background:#21778a;z-index:-1;border-radius:3px;transition:width 200ms ease-out}
+.identity-rates span:first-child i {inset:3px 0 3px auto;background:#795829}
+.identity-evidence-pair {display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.identity-evidence-pair h2 {font-size:clamp(16px,2vw,25px)}
+@media(max-width:700px) {
+  .identity-constellation {display:block}
+  .identity-anchor {position:relative;inset:auto;translate:none;margin:13px auto}
+  .identity-anchor .identity-face {margin:auto;width:110px}
+  .identity-paths {gap:7px 12px;max-height:43dvh}
+  .identity-match {font-size:.84rem!important}
+  .identity-evidence-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .identity-picker {font-size:.85rem}
+}
+@media(max-width:420px) {
+  .identity-paths {grid-template-columns:1fr}
+  .identity-controls {gap:9px}
+  .identity-controls>label {flex:1;min-width:0}
+  .identity-controls .identity-picker {width:53%}
+}
+@media(min-width:701px) and (max-height:770px) {
+  .echoes[data-page=compare] {padding-block:12px}
+  .echoes[data-page=compare] .echo-header {margin-bottom:9px}
+  .identity-duet .identity-face {width:clamp(84px,17dvh,145px)}
+  .identity-duet section {gap:3px}
+  .identity-tabs {margin:7px 0 4px}
+  .identity-evidence {padding-block:5px}
+  .identity-evidence p {margin:2px 0 4px}
+  .identity-evidence-grid {gap:3px 18px;margin:4px 0}
+}

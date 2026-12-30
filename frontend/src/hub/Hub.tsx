@@ -7,7 +7,7 @@ import { paths, type PathId } from './paths'
 interface Props {
   counts: EraCounts | null
   failed: boolean
-  explore: (path: 'world' | 'books' | 'characters' | 'elements') => void
+  explore: (path: 'world' | 'books' | 'characters' | 'elements' | 'echoes') => void
   back: () => void
 }
 
@@ -42,8 +42,8 @@ export function Hub({ counts, failed, explore, back }: Props) {
     <div className="gateways">
       {paths.map(({ id, title }, i) => <button key={id} className="gateway"
         style={{'--x': (i % 3) * 50 + '%', '--y': i < 3 ? '0%' : '100%'} as CSSProperties}
-        aria-pressed={id === 'world' || id === 'books' || id === 'characters' || id === 'elements' ? undefined : preview === id}
-        onClick={() => id === 'world' || id === 'books' || id === 'characters' || id === 'elements' ? explore(id) : setPreview(preview === id ? null : id)}>
+        aria-pressed={id !== 'legacy' ? undefined : preview === id}
+        onClick={() => id !== 'legacy' ? explore(id) : setPreview(preview === id ? null : id)}>
         <span className="gate-face">
           <span className="gate-art" aria-hidden="true"><span className="gate-ink"/></span>
           <span className="gate-label">{title}</span>
