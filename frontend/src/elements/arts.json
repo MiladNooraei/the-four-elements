@@ -1,0 +1,1235 @@
+{
+  "Water": {
+    "name": "Water",
+    "story": "A waterbender turns the force of a current back on itself. The same water can carry a boat, close a wound or become a blade of ice.",
+    "history": "The moon taught the first waterbenders through the pull of the tides. Wan’s story traces the gift of elemental power itself to the lion turtles.",
+    "episodes": [
+      "ATLA-B01-E20",
+      "LOK-B02-E08"
+    ],
+    "roster": [
+      "Q1640011",
+      "Q1758871",
+      "Q2536755",
+      "Q55686773",
+      "Q3439891",
+      "Q555242",
+      "Q10293616",
+      "Q104910813",
+      "Q104963797",
+      "Q105273534",
+      "Q1122316",
+      "Q12683026",
+      "Q6139061",
+      "Q125599249",
+      "Q130494429",
+      "Q130494430",
+      "C012",
+      "C020",
+      "C023",
+      "CH1077",
+      "CH1089",
+      "CH1135",
+      "CH1144",
+      "CH1165",
+      "CH1188",
+      "CH1189"
+    ],
+    "arts": [
+      {
+        "name": "Healing",
+        "kind": "Subskill",
+        "symbol": "heal",
+        "story": "A healer guides water across an injury to help the body recover.",
+        "history": "The Northern Tribe teaches healing separately from combat. Katara goes on to practise both and later helps Korra recover.",
+        "scenes": [
+          {
+            "episode": "ATLA-B01-E16",
+            "people": [
+              "Q1758871"
+            ],
+            "moment": "Katara discovers the gift after Aang accidentally burns her hands."
+          },
+          {
+            "episode": "ATLA-B01-E18",
+            "people": [
+              "CH1144"
+            ],
+            "moment": "Yugoda teaches a class at the North Pole."
+          },
+          {
+            "episode": "ATLA-B03-E21",
+            "people": [
+              "Q1758871"
+            ],
+            "moment": "Katara treats Zuko after the Agni Kai."
+          },
+          {
+            "episode": "LOK-B01-E05",
+            "people": [
+              "Q2536755"
+            ],
+            "moment": "Korra heals Bolin’s shoulder after their match."
+          },
+          {
+            "episode": "LOK-B02-E14",
+            "people": [
+              "Q105273534"
+            ],
+            "moment": "Kya treats the wounded during Harmonic Convergence."
+          },
+          {
+            "episode": "LOK-B04-E02",
+            "people": [
+              "Q1758871"
+            ],
+            "moment": "Katara helps Korra through rehabilitation in the South."
+          }
+        ]
+      },
+      {
+        "name": "Bloodbending",
+        "kind": "Subskill",
+        "symbol": "blood",
+        "story": "Control of the water inside a living body allows a bender to override movement.",
+        "history": "Hama develops the skill in captivity under a full moon. Yakone’s family later demonstrates that the moon is not an absolute requirement.",
+        "scenes": [
+          {
+            "episode": "ATLA-B03-E08",
+            "people": [
+              "Q10293616",
+              "Q1758871"
+            ],
+            "moment": "Hama forces Katara to use the very skill she rejects."
+          },
+          {
+            "episode": "ATLA-B03-E16",
+            "people": [
+              "Q1758871"
+            ],
+            "moment": "Katara immobilises the captain aboard a Southern Raiders ship."
+          },
+          {
+            "episode": "LOK-B01-E08",
+            "people": [
+              "Q6139061"
+            ],
+            "moment": "Tarrlok overwhelms Korra without a full moon."
+          },
+          {
+            "episode": "LOK-B01-E09",
+            "people": [
+              "CH1189"
+            ],
+            "moment": "A courtroom memory reveals Yakone’s reach."
+          },
+          {
+            "episode": "LOK-B01-E11",
+            "people": [
+              "Q555242",
+              "Q6139061",
+              "CH1189"
+            ],
+            "moment": "Tarrlok reveals how his father trained both brothers."
+          }
+        ]
+      },
+      {
+        "name": "Plantbending",
+        "kind": "Subskill",
+        "symbol": "leaf",
+        "story": "Moving the water in living plants lets a bender move the vegetation itself.",
+        "history": "In the Foggy Swamp, a local defence of the forest looks like a single giant creature. Extracting moisture from plants is a different use of water.",
+        "scenes": [
+          {
+            "episode": "ATLA-B02-E04",
+            "people": [
+              "CH1089"
+            ],
+            "moment": "Huu builds a moving body from vines and roots."
+          }
+        ]
+      },
+      {
+        "name": "Ice shaping",
+        "kind": "Technique",
+        "symbol": "ice",
+        "story": "Freezing and melting turn a current into solid architecture, restraints or weapons.",
+        "history": "At the North Pole, ice is part of everyday construction. The northern twins later make it a means of rapid pursuit.",
+        "scenes": [
+          {
+            "episode": "ATLA-B01-E02",
+            "people": [
+              "Q1640011"
+            ],
+            "moment": "Aang freezes the guards aboard Zuko’s ship."
+          },
+          {
+            "episode": "ATLA-B01-E18",
+            "people": [
+              "Q1758871",
+              "C012"
+            ],
+            "moment": "Katara and Pakku turn the ice around them into weapons."
+          },
+          {
+            "episode": "ATLA-B03-E21",
+            "people": [
+              "Q1758871"
+            ],
+            "moment": "Katara freezes herself and Azula above a drain."
+          },
+          {
+            "episode": "LOK-B02-E05",
+            "people": [
+              "Q130494429",
+              "Q130494430"
+            ],
+            "moment": "The twins race across the ocean after Korra."
+          },
+          {
+            "episode": "LOK-B03-E13",
+            "people": [
+              "C020"
+            ],
+            "moment": "Ming-Hua fights Mako inside a cavern."
+          }
+        ]
+      },
+      {
+        "name": "Water arms",
+        "kind": "Technique",
+        "symbol": "wave",
+        "story": "Streams held close to the body act as articulated limbs, extending reach in several directions.",
+        "history": "Katara surrounds herself with moving tendrils. Ming-Hua uses water as a continuous extension of her body.",
+        "scenes": [
+          {
+            "episode": "ATLA-B02-E20",
+            "people": [
+              "Q1758871"
+            ],
+            "moment": "Katara confronts Azula and Zuko beneath Ba Sing Se."
+          },
+          {
+            "episode": "LOK-B03-E02",
+            "people": [
+              "C020"
+            ],
+            "moment": "Newly freed, Ming-Hua takes up water in place of arms."
+          }
+        ]
+      },
+      {
+        "name": "Moisture extraction",
+        "kind": "Technique",
+        "symbol": "drop",
+        "story": "A bender gathers water from air or draws it out of plants where no open water is visible.",
+        "history": "Hama teaches Katara to look beyond her waterskin and demonstrates the cost to a field of flowers.",
+        "scenes": [
+          {
+            "episode": "ATLA-B03-E08",
+            "people": [
+              "Q10293616"
+            ],
+            "moment": "The forest becomes a hidden reserve of water."
+          }
+        ]
+      },
+      {
+        "name": "Spiritbending",
+        "kind": "Subskill",
+        "symbol": "spirit",
+        "story": "Spiralling ribbons of water alter a spirit’s balance. This is a water technique with a spiritual purpose.",
+        "history": "Unalaq demonstrates a way to calm a dark spirit. Korra later uses the same practice on a much greater scale.",
+        "scenes": [
+          {
+            "episode": "LOK-B02-E01",
+            "people": [
+              "Q104963797"
+            ],
+            "moment": "Unalaq calms a spirit at the festival."
+          },
+          {
+            "episode": "LOK-B02-E14",
+            "people": [
+              "Q2536755"
+            ],
+            "moment": "Korra brings the confrontation with Unavaatu to an end."
+          }
+        ]
+      },
+      {
+        "name": "Water whip",
+        "kind": "Technique",
+        "symbol": "whip",
+        "story": "A thin, flexible stream snaps out from the bender’s stance.",
+        "history": "A stolen scroll gives two young learners access to a form that neither has a teacher to demonstrate.",
+        "scenes": [
+          {
+            "episode": "ATLA-B01-E09",
+            "people": [
+              "Q1640011",
+              "Q1758871"
+            ],
+            "moment": "Katara and Aang practise from the pirates’ scroll."
+          }
+        ]
+      }
+    ]
+  },
+  "Earth": {
+    "name": "Earth",
+    "story": "Earthbenders work through a solid stance and a willingness to meet force directly. Other forms depend on much finer perception.",
+    "history": "The story of Oma and Shu credits badgermoles as teachers. Toph learns from the same animals and turns their way of sensing movement into a new discipline.",
+    "episodes": [
+      "ATLA-B02-E02",
+      "ATLA-B02-E06",
+      "ATLA-B03-E13"
+    ],
+    "roster": [
+      "Q1640011",
+      "Q12879",
+      "Q2536755",
+      "Q19839921",
+      "Q5976592",
+      "Q21233533",
+      "Q55686773",
+      "Q3439891",
+      "Q104831881",
+      "Q1122316",
+      "Q125506116",
+      "Q12683026",
+      "Q125599249",
+      "Q130359059",
+      "Q130359061",
+      "Q130359062",
+      "C001",
+      "C008",
+      "C010",
+      "C011",
+      "C021",
+      "C025",
+      "CH1069",
+      "CH1079",
+      "CH1084",
+      "CH1123",
+      "CH1138",
+      "CH1141",
+      "CH1213",
+      "CH1214"
+    ],
+    "arts": [
+      {
+        "name": "Metalbending",
+        "kind": "Subskill",
+        "symbol": "metal",
+        "story": "The bender senses and moves traces of earth inside refined metal. Very pure metal can resist this grip.",
+        "history": "Toph escapes a metal cell. By Korra’s time metal cables are police equipment, and Zaofu has made the craft part of its architecture and art.",
+        "scenes": [
+          {
+            "episode": "ATLA-B02-E19",
+            "people": [
+              "Q12879"
+            ],
+            "moment": "Toph discovers the earth within her prison."
+          },
+          {
+            "episode": "LOK-B01-E06",
+            "people": [
+              "Q5976592"
+            ],
+            "moment": "Lin uses her cables during the attack on the arena."
+          },
+          {
+            "episode": "LOK-B03-E05",
+            "people": [
+              "Q104831881",
+              "Q130359059",
+              "Q130359061",
+              "Q130359062"
+            ],
+            "moment": "Zaofu brings sculpture, sport and metal architecture together."
+          },
+          {
+            "episode": "LOK-B03-E06",
+            "people": [
+              "Q2536755",
+              "Q104831881"
+            ],
+            "moment": "Suyin teaches Korra to move metal."
+          },
+          {
+            "episode": "LOK-B04-E01",
+            "people": [
+              "Q21233533"
+            ],
+            "moment": "Kuvira subdues bandits with metal strips."
+          },
+          {
+            "episode": "LOK-B04-E03",
+            "people": [
+              "Q12879"
+            ],
+            "moment": "Toph recognises the metal still inside Korra."
+          }
+        ]
+      },
+      {
+        "name": "Lavabending",
+        "kind": "Subskill",
+        "symbol": "lava",
+        "story": "Earth flows when a bender turns rock molten. Cooling the flow can save lives as readily as creating it can threaten them.",
+        "history": "Earlier Avatar stories link the skill to volcanoes. Ghazan and Bolin show that an earthbender can wield it without being the Avatar.",
+        "scenes": [
+          {
+            "episode": "ATLA-B02-E05",
+            "people": [
+              "Q12683026"
+            ],
+            "moment": "Kyoshi separates the peninsula from the mainland."
+          },
+          {
+            "episode": "ATLA-B03-E06",
+            "people": [
+              "Q3439891"
+            ],
+            "moment": "Roku confronts the eruption on his island."
+          },
+          {
+            "episode": "LOK-B03-E02",
+            "people": [
+              "C021"
+            ],
+            "moment": "Ghazan melts fragments of earth to escape."
+          },
+          {
+            "episode": "LOK-B03-E12",
+            "people": [
+              "C021",
+              "Q19839921"
+            ],
+            "moment": "Bolin stops the lava threatening his friends at the temple."
+          }
+        ]
+      },
+      {
+        "name": "Sandbending",
+        "kind": "Subskill",
+        "symbol": "sand",
+        "story": "Loose grains need a different touch from bedrock. A controlled swirl can drive a sand-sailer.",
+        "history": "Desert crews travel by manipulating sand. Toph struggles to sense detail in the dunes before learning to sculpt a city in miniature.",
+        "scenes": [
+          {
+            "episode": "ATLA-B02-E11",
+            "people": [
+              "CH1084",
+              "CH1123"
+            ],
+            "moment": "Aang confronts the desert clan over Appa."
+          },
+          {
+            "episode": "ATLA-B03-E18",
+            "people": [
+              "Q12879"
+            ],
+            "moment": "Toph recreates Ba Sing Se on the beach."
+          }
+        ]
+      },
+      {
+        "name": "Seismic sense",
+        "kind": "Subskill",
+        "symbol": "sense",
+        "story": "Vibrations passing through a surface reveal movement and hidden structures. Losing contact can break that picture.",
+        "history": "Toph uses her feet to read an arena. Lin later applies that perception to a search beneath Republic City.",
+        "scenes": [
+          {
+            "episode": "ATLA-B02-E06",
+            "people": [
+              "Q12879"
+            ],
+            "moment": "Toph tracks her opponents through the ground."
+          },
+          {
+            "episode": "ATLA-B03-E21",
+            "people": [
+              "Q1640011"
+            ],
+            "moment": "Aang senses an attack from behind."
+          },
+          {
+            "episode": "LOK-B01-E07",
+            "people": [
+              "Q5976592"
+            ],
+            "moment": "Lin investigates the ground beneath the Sato estate."
+          },
+          {
+            "episode": "LOK-B01-E09",
+            "people": [
+              "Q5976592"
+            ],
+            "moment": "Lin searches the Equalist tunnels for her officers."
+          }
+        ]
+      },
+      {
+        "name": "Rock armour",
+        "kind": "Technique",
+        "symbol": "shield",
+        "story": "Layers of stone close around the body as a moving shell.",
+        "history": "Aang adapts the terrain to protect himself when a fight closes in.",
+        "scenes": [
+          {
+            "episode": "ATLA-B02-E20",
+            "people": [
+              "Q1640011"
+            ],
+            "moment": "Aang shields himself in the crystal catacombs."
+          },
+          {
+            "episode": "ATLA-B03-E20",
+            "people": [
+              "Q1640011"
+            ],
+            "moment": "Aang takes cover inside a sphere of rock."
+          }
+        ]
+      },
+      {
+        "name": "Earth tunnelling",
+        "kind": "Technique",
+        "symbol": "tunnel",
+        "story": "Opening a route through solid rock turns a barrier into a passage.",
+        "history": "Oma and Shu pass beneath the mountains separating their villages. Their story survives in the name of a city.",
+        "scenes": [
+          {
+            "episode": "ATLA-B02-E02",
+            "people": [
+              "CH1213",
+              "CH1214"
+            ],
+            "moment": "A legend explains the maze under the mountain."
+          }
+        ]
+      },
+      {
+        "name": "Metal cables",
+        "kind": "Technique",
+        "symbol": "whip",
+        "story": "A metalbender launches and retracts spools of cable to swing, catch or restrain.",
+        "history": "Republic City officers carry flexible metal with them, taking a grounded discipline into the skyline.",
+        "scenes": [
+          {
+            "episode": "LOK-B01-E06",
+            "people": [
+              "Q5976592"
+            ],
+            "moment": "Lin catches Korra above the arena."
+          },
+          {
+            "episode": "LOK-B03-E06",
+            "people": [
+              "Q5976592"
+            ],
+            "moment": "Lin recalls the police pursuit that left a scar."
+          }
+        ]
+      },
+      {
+        "name": "Lie detection",
+        "kind": "Technique",
+        "symbol": "pulse",
+        "story": "Small physical changes sensed through the ground can suggest that a speaker is lying. An unusually calm subject can defeat the reading.",
+        "history": "Toph tests a royal prisoner. In Zaofu the same sensitivity becomes an official role.",
+        "scenes": [
+          {
+            "episode": "ATLA-B03-E11",
+            "people": [
+              "Q12879"
+            ],
+            "moment": "Azula fools Toph during the eclipse."
+          },
+          {
+            "episode": "LOK-B03-E08",
+            "people": [
+              "C025"
+            ],
+            "moment": "Aiwei questions the residents of Zaofu."
+          }
+        ]
+      },
+      {
+        "name": "Metal extraction",
+        "kind": "Technique",
+        "symbol": "drop",
+        "story": "A metalbender isolates a metallic poison inside the body and draws it out.",
+        "history": "Suyin intervenes after the Red Lotus attack. Years later Korra must remove the last traces herself.",
+        "scenes": [
+          {
+            "episode": "LOK-B03-E13",
+            "people": [
+              "Q104831881"
+            ],
+            "moment": "Suyin draws out the poison."
+          },
+          {
+            "episode": "LOK-B04-E04",
+            "people": [
+              "Q2536755"
+            ],
+            "moment": "Korra takes control of her recovery in the swamp."
+          }
+        ]
+      }
+    ]
+  },
+  "Fire": {
+    "name": "Fire",
+    "story": "Breath sustains fire. Its practitioners can create heat, direct a blast or guide electricity through a safe path.",
+    "history": "The dragons show Aang and Zuko a source beyond anger. Wan also learns by matching a dragon’s movements.",
+    "episodes": [
+      "ATLA-B03-E13",
+      "LOK-B02-E07"
+    ],
+    "roster": [
+      "Q1640011",
+      "Q1997841",
+      "Q2008721",
+      "Q1995776",
+      "Q2536755",
+      "Q19007298",
+      "Q55686773",
+      "Q3439891",
+      "Q125537676",
+      "Q3887810",
+      "Q1122316",
+      "Q12683026",
+      "Q1808839",
+      "Q18276080",
+      "Q6054594",
+      "Q125599249",
+      "C005",
+      "C007",
+      "C022",
+      "CH1068",
+      "CH1088",
+      "CH1108",
+      "CH1126",
+      "CH1174",
+      "CH1202",
+      "CH1203",
+      "CH1210",
+      "CH1216",
+      "CH1218"
+    ],
+    "arts": [
+      {
+        "name": "Lightning generation",
+        "kind": "Subskill",
+        "symbol": "bolt",
+        "story": "Separating opposing energies produces a discharge that the bender guides toward a target.",
+        "history": "The royal family uses lightning in duels. Republic City also pays skilled benders to supply electrical power.",
+        "scenes": [
+          {
+            "episode": "ATLA-B02-E09",
+            "people": [
+              "Q2008721"
+            ],
+            "moment": "Iroh demonstrates how to generate lightning."
+          },
+          {
+            "episode": "ATLA-B02-E20",
+            "people": [
+              "Q1995776"
+            ],
+            "moment": "Azula strikes Aang beneath Ba Sing Se."
+          },
+          {
+            "episode": "ATLA-B03-E11",
+            "people": [
+              "Q3887810"
+            ],
+            "moment": "Ozai attacks as the eclipse passes."
+          },
+          {
+            "episode": "LOK-B01-E03",
+            "people": [
+              "Q19007298",
+              "CH1174"
+            ],
+            "moment": "Mako works at a power station. Zolt challenges Amon."
+          },
+          {
+            "episode": "LOK-B01-E12",
+            "people": [
+              "Q125537676"
+            ],
+            "moment": "General Iroh fights aircraft above the city."
+          }
+        ]
+      },
+      {
+        "name": "Lightning redirection",
+        "kind": "Technique",
+        "symbol": "redirect",
+        "story": "A bender guides incoming electricity across the body and out through the opposite arm, keeping it away from the heart.",
+        "history": "Iroh borrows the principle of yielding from waterbenders. Knowing the path does not require generating the bolt.",
+        "scenes": [
+          {
+            "episode": "ATLA-B01-E12",
+            "people": [
+              "Q2008721"
+            ],
+            "moment": "Iroh diverts lightning during a storm."
+          },
+          {
+            "episode": "ATLA-B03-E11",
+            "people": [
+              "Q1997841"
+            ],
+            "moment": "Zuko turns Ozai’s attack aside."
+          },
+          {
+            "episode": "ATLA-B03-E20",
+            "people": [
+              "Q1640011"
+            ],
+            "moment": "Aang chooses where to release Ozai’s lightning."
+          }
+        ]
+      },
+      {
+        "name": "Combustionbending",
+        "kind": "Subskill",
+        "symbol": "burst",
+        "story": "Focused energy travels from the forehead to a distant point of detonation. A blow to the focus can interrupt the technique.",
+        "history": "Aang faces an assassin who can attack from a cliff. The Red Lotus later deploys P’Li against defenders in the mountains.",
+        "scenes": [
+          {
+            "episode": "ATLA-B03-E12",
+            "people": [
+              "CH1218"
+            ],
+            "moment": "Sokka interrupts the assassin’s aim."
+          },
+          {
+            "episode": "LOK-B03-E12",
+            "people": [
+              "C022"
+            ],
+            "moment": "P’Li pins down the rescuers at the mountain pass."
+          }
+        ]
+      },
+      {
+        "name": "Fire jets",
+        "kind": "Technique",
+        "symbol": "flame",
+        "story": "Directed flames create thrust for a leap, a change of course or sustained movement.",
+        "history": "The comet magnifies the distances Ozai can cover. General Iroh later manoeuvres between aircraft without its boost.",
+        "scenes": [
+          {
+            "episode": "ATLA-B03-E15",
+            "people": [
+              "Q1995776"
+            ],
+            "moment": "Azula propels herself toward the gondola."
+          },
+          {
+            "episode": "ATLA-B03-E20",
+            "people": [
+              "Q3887810"
+            ],
+            "moment": "Ozai pursues Aang through stone pillars."
+          },
+          {
+            "episode": "LOK-B01-E12",
+            "people": [
+              "Q125537676"
+            ],
+            "moment": "Iroh crosses the sky above the fleet."
+          },
+          {
+            "episode": "LOK-B03-E13",
+            "people": [
+              "Q2536755"
+            ],
+            "moment": "Korra pursues Zaheer in the Avatar State."
+          }
+        ]
+      },
+      {
+        "name": "Heat transfer",
+        "kind": "Technique",
+        "symbol": "wave",
+        "story": "Drawing heat away from a surface can cool it without smothering the flames.",
+        "history": "A brief intervention by Sozin during the volcanic eruption on Roku’s island illustrates the distinction between fire and heat.",
+        "scenes": [
+          {
+            "episode": "ATLA-B03-E06",
+            "people": [
+              "Q6054594"
+            ],
+            "moment": "Sozin draws heat from a lava flow."
+          }
+        ]
+      },
+      {
+        "name": "Fire breath",
+        "kind": "Technique",
+        "symbol": "wind",
+        "story": "Controlled breathing maintains heat or releases a short burst of flame from the mouth.",
+        "history": "Iroh’s breathing lessons help Zuko survive polar water. Iroh later makes a dramatic demonstration in Ba Sing Se.",
+        "scenes": [
+          {
+            "episode": "ATLA-B01-E19",
+            "people": [
+              "Q1997841"
+            ],
+            "moment": "Zuko withstands the icy passage into the North."
+          },
+          {
+            "episode": "ATLA-B02-E20",
+            "people": [
+              "Q2008721"
+            ],
+            "moment": "Iroh demonstrates why he is called the Dragon of the West."
+          }
+        ]
+      },
+      {
+        "name": "Fire wall",
+        "kind": "Technique",
+        "symbol": "shield",
+        "story": "A broad curtain of flame closes a route or holds an attacker at a distance.",
+        "history": "Jeong Jeong uses walls first as an obstacle, then on the scale of city streets during the liberation of Ba Sing Se.",
+        "scenes": [
+          {
+            "episode": "ATLA-B01-E16",
+            "people": [
+              "Q18276080"
+            ],
+            "moment": "The deserter blocks the river with fire."
+          },
+          {
+            "episode": "ATLA-B03-E20",
+            "people": [
+              "Q18276080"
+            ],
+            "moment": "Jeong Jeong sweeps enemy vehicles through the streets."
+          }
+        ]
+      }
+    ]
+  },
+  "Air": {
+    "name": "Air",
+    "story": "Airbenders evade and redirect, using the space around an obstacle instead of pushing against it.",
+    "history": "Air Nomads learned from flying bison. After Harmonic Convergence, new airbenders join a tradition that Aang once carried almost alone.",
+    "episodes": [
+      "ATLA-B01-E17",
+      "LOK-B03-E01",
+      "LOK-B03-E07"
+    ],
+    "roster": [
+      "Q1640011",
+      "Q2536755",
+      "Q2417573",
+      "Q104651974",
+      "Q2735569",
+      "Q55686773",
+      "Q3439891",
+      "Q104831857",
+      "Q19841105",
+      "Q10331821",
+      "Q104651486",
+      "Q104651798",
+      "Q104652156",
+      "Q105027826",
+      "Q1122316",
+      "Q12683026",
+      "Q125599249",
+      "CH1157",
+      "CH1172",
+      "CH1179",
+      "CH1192",
+      "CH1195",
+      "CH1199",
+      "CH1200",
+      "CH1212"
+    ],
+    "arts": [
+      {
+        "name": "Unaided flight",
+        "kind": "Subskill",
+        "symbol": "wing",
+        "story": "The practitioner rises without a glider, jets or an air spout. The freedom described here belongs to a rare human discipline.",
+        "history": "Zaheer studies the writings of Guru Laghima. After losing P’Li he breaks his last earthly tether.",
+        "scenes": [
+          {
+            "episode": "LOK-B03-E12",
+            "people": [
+              "CH1212",
+              "Q19841105"
+            ],
+            "moment": "An ancient teaching becomes a means of escape."
+          }
+        ]
+      },
+      {
+        "name": "Spiritual projection",
+        "kind": "Spiritual ability",
+        "symbol": "spirit",
+        "story": "A projected presence can travel away from the body and communicate across a distance. Jinora describes it as a high-level airbender practice.",
+        "history": "Jinora’s spiritual sensitivity helps her use this technique to locate people beyond physical barriers.",
+        "scenes": [
+          {
+            "episode": "LOK-B03-E04",
+            "people": [
+              "Q104651974"
+            ],
+            "moment": "Jinora searches for Kai below the city."
+          }
+        ]
+      },
+      {
+        "name": "Air scooter",
+        "kind": "Technique",
+        "symbol": "wheel",
+        "story": "A fast rotating ball of air carries its rider just above the ground.",
+        "history": "Aang turns an invention into a game. His grandchildren use the same form in races on Air Temple Island.",
+        "scenes": [
+          {
+            "episode": "ATLA-B01-E02",
+            "people": [
+              "Q1640011"
+            ],
+            "moment": "Aang races along the deck of Zuko’s ship."
+          },
+          {
+            "episode": "LOK-B02-E01",
+            "people": [
+              "Q2536755",
+              "Q104651974",
+              "Q104651798",
+              "Q104652156"
+            ],
+            "moment": "Korra draws on the Avatar State during a race."
+          }
+        ]
+      },
+      {
+        "name": "Air gliding",
+        "kind": "Technique",
+        "symbol": "wing",
+        "story": "A folding staff becomes a wing. Directed currents provide lift and steer the glider.",
+        "history": "Aang encounters gliders built for people without bending. The new Air Nation later adopts wingsuits.",
+        "scenes": [
+          {
+            "episode": "ATLA-B01-E17",
+            "people": [
+              "Q1640011"
+            ],
+            "moment": "Aang tests the skies over the Northern Air Temple."
+          },
+          {
+            "episode": "LOK-B04-E01",
+            "people": [
+              "Q104651486",
+              "Q104831857"
+            ],
+            "moment": "Kai and Opal patrol in wingsuits."
+          }
+        ]
+      },
+      {
+        "name": "Tornado",
+        "kind": "Technique",
+        "symbol": "wind",
+        "story": "Circulating air forms a column strong enough to move objects or pull a flier from the sky.",
+        "history": "Aang uses rotation against a natural disaster. Jinora coordinates a whole group to create a single vortex.",
+        "scenes": [
+          {
+            "episode": "ATLA-B01-E14",
+            "people": [
+              "Q1640011"
+            ],
+            "moment": "Aang cools the advancing lava with a vortex."
+          },
+          {
+            "episode": "LOK-B03-E13",
+            "people": [
+              "Q104651974",
+              "Q104651486",
+              "Q104831857"
+            ],
+            "moment": "Jinora leads the effort to bring Zaheer down."
+          }
+        ]
+      },
+      {
+        "name": "Breath removal",
+        "kind": "Technique",
+        "symbol": "drop",
+        "story": "A controlled pocket of air can isolate a target from the atmosphere.",
+        "history": "Zaheer turns the element associated with freedom into an instrument of coercion.",
+        "scenes": [
+          {
+            "episode": "LOK-B03-E10",
+            "people": [
+              "Q19841105"
+            ],
+            "moment": "The Earth Queen falls in her throne room."
+          }
+        ]
+      },
+      {
+        "name": "Sound amplification",
+        "kind": "Technique",
+        "symbol": "pulse",
+        "story": "Air carries sound. A concentrated gust can give a voice extraordinary reach.",
+        "history": "Aang applies the technique to a whistle rather than an attack.",
+        "scenes": [
+          {
+            "episode": "ATLA-B02-E15",
+            "people": [
+              "Q1640011"
+            ],
+            "moment": "Aang guides the animals of Ba Sing Se to a new home."
+          }
+        ]
+      }
+    ]
+  },
+  "Energy": {
+    "name": "Energy",
+    "story": "The lion turtle teaches Aang to work with energy itself. Spiritual practices and physical counters appear here for comparison, each under its own classification.",
+    "history": "Wan receives elemental powers from lion turtles. That history differs from the later accounts of humans learning their forms from animals and the moon.",
+    "episodes": [
+      "LOK-B02-E07",
+      "LOK-B02-E08",
+      "ATLA-B03-E21"
+    ],
+    "roster": [
+      "Q1640011",
+      "Q2536755"
+    ],
+    "arts": [
+      {
+        "name": "Bending removal",
+        "kind": "Energybending",
+        "symbol": "burst",
+        "story": "Aang confronts another person’s energy to take away an elemental power.",
+        "history": "The lion turtle offers an alternative to killing Ozai. Aang later uses the method against Yakone. Amon’s similar-looking result comes from bloodbending.",
+        "scenes": [
+          {
+            "episode": "ATLA-B03-E21",
+            "people": [
+              "Q1640011"
+            ],
+            "moment": "Aang ends Ozai’s firebending."
+          },
+          {
+            "episode": "LOK-B01-E09",
+            "people": [
+              "Q1640011"
+            ],
+            "moment": "A memory reveals how Yakone lost his power."
+          }
+        ]
+      },
+      {
+        "name": "Bending restoration",
+        "kind": "Energybending",
+        "symbol": "heal",
+        "story": "Lost access to elemental powers can be restored through energybending.",
+        "history": "Korra first receives help from a previous Avatar, then extends the same gift to others.",
+        "scenes": [
+          {
+            "episode": "LOK-B01-E12",
+            "people": [
+              "Q1640011",
+              "Q2536755"
+            ],
+            "moment": "Aang restores Korra’s abilities. Korra restores Lin’s."
+          }
+        ]
+      },
+      {
+        "name": "Spirit energy",
+        "kind": "Energybending",
+        "symbol": "bolt",
+        "story": "Korra directs the force released by a spirit-vine weapon.",
+        "history": "The industrial use of spirit vines culminates in a blast that changes the geography of Republic City.",
+        "scenes": [
+          {
+            "episode": "LOK-B04-E13",
+            "people": [
+              "Q2536755"
+            ],
+            "moment": "Korra shields Kuvira as a new portal forms."
+          }
+        ]
+      },
+      {
+        "name": "Avatar State",
+        "kind": "Spiritual ability",
+        "symbol": "wheel",
+        "story": "A bond with Raava grants an Avatar a heightened state. Access to past lives changes over the course of Korra’s story.",
+        "history": "Wan’s union with Raava begins the cycle. The separation during Harmonic Convergence cuts Korra’s connection to the earlier Avatars.",
+        "scenes": [
+          {
+            "episode": "ATLA-B02-E01",
+            "people": [
+              "Q1640011",
+              "Q3439891"
+            ],
+            "moment": "Roku explains the power and its risk."
+          },
+          {
+            "episode": "LOK-B02-E08",
+            "people": [
+              "Q55686773"
+            ],
+            "moment": "Wan joins permanently with Raava."
+          },
+          {
+            "episode": "LOK-B03-E13",
+            "people": [
+              "Q2536755"
+            ],
+            "moment": "Korra fights to survive the Red Lotus poison."
+          }
+        ]
+      },
+      {
+        "name": "Spirit travel",
+        "kind": "Spiritual ability",
+        "symbol": "spirit",
+        "story": "Meditation can carry a consciousness into the Spirit World while the body stays behind. Crossing an open portal is different.",
+        "history": "Aang enters to seek advice. Jinora guides Korra, and Zaheer uses meditation to communicate beyond his physical reach.",
+        "scenes": [
+          {
+            "episode": "ATLA-B01-E20",
+            "people": [
+              "Q1640011"
+            ],
+            "moment": "Aang seeks the identity of two spirits."
+          },
+          {
+            "episode": "LOK-B02-E09",
+            "people": [
+              "Q2536755",
+              "Q104651974"
+            ],
+            "moment": "Jinora guides Korra across."
+          },
+          {
+            "episode": "LOK-B03-E09",
+            "people": [
+              "Q19841105",
+              "C025"
+            ],
+            "moment": "Zaheer and Aiwei meet beyond the physical world."
+          }
+        ]
+      },
+      {
+        "name": "Chi blocking",
+        "kind": "Non-bending skill",
+        "symbol": "pulse",
+        "story": "Precise strikes disrupt movement and temporarily prevent bending without using an element.",
+        "history": "Ty Lee uses it in close combat. The Equalists later train fighters to incapacitate benders by similar means. Their anonymous fighters are outside this roster.",
+        "scenes": [
+          {
+            "episode": "ATLA-B02-E03",
+            "people": [
+              "Q3243375"
+            ],
+            "moment": "Ty Lee disables Katara’s arms."
+          },
+          {
+            "episode": "ATLA-B02-E13",
+            "people": [
+              "Q3243375"
+            ],
+            "moment": "Ty Lee takes on the Terra Team at the drill."
+          }
+        ]
+      },
+      {
+        "name": "Bending suppression",
+        "kind": "Bloodbending",
+        "symbol": "blood",
+        "story": "Amon uses bloodbending to prevent access to bending. The effect resembles energybending but has a different basis.",
+        "history": "Tarrlok’s account connects Amon’s power to Yakone’s training. Korra later reverses its effects.",
+        "scenes": [
+          {
+            "episode": "LOK-B01-E03",
+            "people": [
+              "Q555242"
+            ],
+            "moment": "Zolt loses access to fire."
+          },
+          {
+            "episode": "LOK-B01-E11",
+            "people": [
+              "Q555242"
+            ],
+            "moment": "Tarrlok explains his brother’s ability."
+          }
+        ]
+      },
+      {
+        "name": "Chi pathways",
+        "kind": "Spiritual ability",
+        "symbol": "leaf",
+        "story": "Guided meditation can address blocks in the flow of energy. This is spiritual instruction rather than a fifth element.",
+        "history": "Guru Pathik leads Aang through seven chakras. His last lesson forces Aang to confront attachment.",
+        "scenes": [
+          {
+            "episode": "ATLA-B02-E19",
+            "people": [
+              "Q12687367",
+              "Q1640011"
+            ],
+            "moment": "A student and teacher examine what prevents the energy from flowing."
+          }
+        ]
+      },
+      {
+        "name": "Electrified glove",
+        "kind": "Non-bending skill",
+        "symbol": "bolt",
+        "story": "Technology can incapacitate a bender without elemental power. The effect differs from chi blocking.",
+        "history": "Equalist equipment gives Asami a choice between following her father and protecting her friends.",
+        "scenes": [
+          {
+            "episode": "LOK-B01-E07",
+            "people": [
+              "Q6389561"
+            ],
+            "moment": "Asami turns the glove against Hiroshi."
+          }
+        ]
+      },
+      {
+        "name": "Cosmic projection",
+        "kind": "Spiritual ability",
+        "symbol": "spirit",
+        "story": "Korra manifests an enormous spiritual form during Harmonic Convergence.",
+        "history": "Separated from Raava, Korra meditates in the Tree of Time. This exceptional event differs from Jinora’s communication technique.",
+        "scenes": [
+          {
+            "episode": "LOK-B02-E14",
+            "people": [
+              "Q2536755"
+            ],
+            "moment": "Korra confronts Unavaatu in Republic City."
+          }
+        ]
+      }
+    ]
+  }
+}

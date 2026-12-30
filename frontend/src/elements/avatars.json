@@ -1,0 +1,44 @@
+[
+  {
+    "id":"Q55686773","element":"Fire","era":"Age of the lion turtles","eyes":[42,28,60,28],
+    "story":"Wan first received fire, long before there was a Fire Nation. Raava carried the other elements until he could wield them.",
+    "moment":"During Harmonic Convergence, Wan joined permanently with Raava. Together they drew on all four elements to imprison Vaatu.",
+    "episodes":["LOK-B02-E07","LOK-B02-E08"]
+  },
+  {
+    "id":"Q125599249","element":"Air","era":"Before Kuruk’s lifetime","eyes":[49,26,69,28],
+    "story":"In the Avatar State, Yangchen unleashes a vast surge of wind. Roku shows Aang this feat as an example of the power held by earlier Avatars.",
+    "moment":"When Aang later seeks her advice about Ozai, Yangchen asks him to weigh his own spiritual ideals against his duty to the world.",
+    "episodes":["ATLA-B02-E01","ATLA-B03-E19"]
+  },
+  {
+    "id":"Q1122316","element":"Water","era":"Between Yangchen and Kyoshi","eyes":[57,24,76,29],
+    "story":"Kuruk raises an immense wave in the Avatar State. In Roku’s account, the ocean itself becomes a measure of the force an Avatar can summon.",
+    "moment":"When Aang calls on Kuruk before confronting Ozai, Kuruk speaks about loss and the cost of failing to act.",
+    "episodes":["ATLA-B02-E01","ATLA-B03-E19"]
+  },
+  {
+    "id":"Q12683026","element":"Earth","era":"Chin’s conquest of the Earth Kingdom","eyes":[51,28,71,34],
+    "story":"Roku’s vision shows Kyoshi moving enormous stone statues in the Avatar State.",
+    "moment":"Facing Chin’s army, Kyoshi enters the State and draws on several elements to separate her people’s home from the mainland. The peninsula becomes Kyoshi Island.",
+    "episodes":["ATLA-B02-E01","ATLA-B02-E05"]
+  },
+  {
+    "id":"Q3439891","element":"Fire","era":"Sozin’s reign before the Hundred Year War","eyes":[44,26,61,26],
+    "story":"Roku demonstrates the State’s scale through a volcanic eruption. He later explains to Aang why such power comes with a unique danger.",
+    "moment":"At the winter solstice, Roku appears through Aang at the Fire Temple. Their encounter gives Aang a glimpse of how a past life can act through him.",
+    "episodes":["ATLA-B01-E08","ATLA-B02-E01","ATLA-B03-E06"]
+  },
+  {
+    "id":"Q1640011","element":"Air","era":"Hundred Year War and early reconstruction","eyes":[37,33,63,33],
+    "story":"Aang first experiences the State as a defence he struggles to control. When Azula strikes him with lightning as he enters it, Katara’s healing saves him.",
+    "moment":"Against Ozai, Aang surrounds himself with all four elements. He stops the final blow and later uses a separate skill, energybending, to take away Ozai’s firebending.",
+    "episodes":["ATLA-B02-E01","ATLA-B02-E20","ATLA-B03-E21"]
+  },
+  {
+    "id":"Q2536755","element":"Water","era":"Republic City and the return of the spirits","eyes":[42,31,63,31],
+    "story":"Unalaq tears Raava from Korra. Their reunion restores the bond between human and spirit, but Korra can no longer reach the earlier Avatars.",
+    "moment":"The Red Lotus uses poison to force Korra into the State, hoping to end the cycle. Her fight against Zaheer shows that the State’s power survives the loss of her past lives.",
+    "episodes":["LOK-B02-E13","LOK-B02-E14","LOK-B03-E13"]
+  }
+]

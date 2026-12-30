@@ -17,3 +17,8 @@ dist/
 !/src/assets/portraits-2.webp
 !/src/assets/portraits-3.webp
 !/src/assets/faces/[0-9]*.webp
+!/src/elements/sanctuary.webp
+!/src/elements/Water.webp
+!/src/elements/Earth.webp
+!/src/elements/Fire.webp
+!/src/elements/Air.webp

@@ -19,7 +19,7 @@ function Connections({person,visit}:{person:Person,visit:(p:Person)=>void}){
  </button>)}</div>:<p>No documented connections yet.</p>
 }
 
-function Profile({person:p,visit,data,failed}:{person:Person,visit:(p:Person)=>void,data?:Analysis,failed:boolean}){
+export function Profile({person:p,visit,data,failed}:{person:Person,visit:(p:Person)=>void,data?:Analysis,failed:boolean}){
   const [tab,setTab]=useState(0)
   const relations=bonds(p.id)
   const abilities=p.bending.filter(a=>!['Companion','Spirit','Unknown'].includes(a)).map(a=>a==='Non-bender'?a:a.toLowerCase()+'bending')

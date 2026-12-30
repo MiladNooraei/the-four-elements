@@ -1,0 +1,83 @@
+.sanctuary .portal:is(.Energy,.Ascension){
+ grid-column:1/3;justify-self:end;align-self:center;flex-direction:row;justify-content:center;
+ border-radius:60px;gap:1.15em;width:min(100%,38dvh);padding:0 1em;height:9dvh;min-height:50px;animation-delay:.32s
+}
+.sanctuary .portal.Ascension{grid-column:3/5;justify-self:start;--glow:#9cfaff;border-color:#fff1bb;box-shadow:0 0 0 4px #072439,0 0 0 5px #eac581,0 0 26px #5befff55}
+.portal.Ascension:before{display:none}
+.Ascension .portal-view i{filter:hue-rotate(-58deg);background-position:50% 40%}
+.Ascension .portal-view:after{background:linear-gradient(115deg,#03798a77,#03182fdb 49%,#0fa6ab77)}
+.Ascension .portal-seal{width:min(5.5dvh,54px)}
+.portal.Ascension strong{font-size:clamp(15px,2.45dvh,32px);color:#edffff;text-shadow:0 0 12px #1dddf9,0 2px 5px #01061a}
+.portal:is(.Energy,.Ascension) strong{white-space:nowrap}
+.beacon{display:block;width:92%;filter:drop-shadow(0 0 4px #6cffff);color:white}
+.sanctuary.ascended{--glow:#a3fcff}
+.sanctuary.ascended .shrine-scene{background:radial-gradient(ellipse at center,#1587a76b 0%,#03192b99 55%,#02091de0 95%),url(./sanctuary.webp) center/cover;filter:hue-rotate(-28deg)}
+.ascended>h1{color:#fffae4;text-shadow:0 0 18px #76edff99,0 2px 6px #020818}
+.state-circle{width:min(96vw,137dvh);height:76dvh;position:relative;isolation:isolate}
+.state-circle:before,.state-circle:after{content:"";position:absolute;inset:12% 10% 6%;border-radius:50%;pointer-events:none;z-index:-1;border:1px solid #fce09d75;mask-image:linear-gradient(black 52%,transparent 90%)}
+.state-circle:after{inset:13% 11% 7%;border:1px dashed #8dedff62}
+.currents{width:82%;height:94%;position:absolute;top:6%;left:9%;pointer-events:none;fill:none;z-index:-1;filter:drop-shadow(0 0 5px #88f9ff80)}
+.currents path{stroke-width:1.2;opacity:.47;stroke-dasharray:40 10 3 4 6 37;animation:element-current 12s linear infinite}
+.currents path:first-child{stroke-width:2.6;opacity:.9;animation-duration:9s}
+.currents path:last-child{animation-duration:16s}
+@keyframes element-current{to{stroke-dashoffset:-100}}
+.sanctuary .state-heart,.sanctuary .state-avatar{position:absolute;translate:-50% -50%;display:grid;place-items:center;border-radius:50%;aspect-ratio:1}
+.sanctuary .state-heart{
+ width:min(22vw,29dvh);left:50%;top:53%;border:1px solid #ffeebb;
+ background:radial-gradient(circle,#e6ffff 0%,#46d0ea66 24%,#06254aec 64%,#12a7bc);box-shadow:0 0 0 5px #113447b3,0 0 0 7px #d6ffffbd,0 0 42px #71ffff96,inset 0 0 34px #64fffe
+}
+.state-heart:after{position:absolute;content:"✦";inset:-9%;border:1px dashed #fff4bdba;color:#fff3b1;line-height:0;border-radius:50%;animation:orbit-seal 38s linear infinite}
+.state-heart .beacon{width:88%;filter:drop-shadow(0 0 7px #72eeff) drop-shadow(0 0 20px #05daff)}
+.state-heart:hover .beacon,.state-heart:focus-visible .beacon{filter:drop-shadow(0 0 12px white) drop-shadow(0 0 28px cyan)}
+.state-heart span,.state-avatar strong{position:absolute;top:104%;background:linear-gradient(90deg,transparent,#061c31ed 14% 86%,transparent);padding:.15em 1.3em;white-space:nowrap;font:600 clamp(15px,2.5dvh,30px)/1.3 Cinzel,serif;color:#ffe7ad;text-shadow:0 2px 4px #01061a}
+.state-heart span{top:116%;color:white;font:550 clamp(13px,1.9dvh,21px)/1.5 "Inter Variable",sans-serif}
+.state-avatar{width:min(13vw,16dvh)}
+.state-avatar:nth-of-type(2){left:22%;top:82%}
+.state-avatar:nth-of-type(3){left:10%;top:48%}
+.state-avatar:nth-of-type(4){left:24%;top:18%}
+.state-avatar:nth-of-type(5){left:50%;top:11%}
+.state-avatar:nth-of-type(6){left:76%;top:18%}
+.state-avatar:nth-of-type(7){left:90%;top:48%}
+.state-avatar:nth-of-type(8){left:78%;top:82%}
+.halo{width:100%;height:100%;position:relative;display:block;border:2px solid var(--gold);border-radius:50%;box-shadow:0 0 0 4px #03172c,0 0 0 5px #fbebbaab,0 0 22px #6ff4ff66;transition:box-shadow .23s}
+.halo .likeness,.state-visit .likeness{display:block;width:100%;height:100%;object-fit:fill;border-radius:50%;aspect-ratio:1}
+.halo:after{position:absolute;content:"";inset:0;border-radius:50%;box-shadow:inset 0 0 19px #47e8ff7a}
+.halo i{position:absolute;width:7%;height:2.8%;translate:-50% -50%;border-radius:70%;background:#ecffff;box-shadow:0 0 3px 1px white,0 0 8px 2px #1cfbff;opacity:.82}
+.state-avatar:is(:hover,:focus-visible) .halo{box-shadow:0 0 0 4px #115572,0 0 0 6px #fffbcf,0 0 30px #aafcff}
+.state-circle small{position:absolute;bottom:-2%;width:100%;text-align:center;color:#d9eff4;text-shadow:0 2px 5px #010813;font-size:clamp(11px,1.5dvh,16px)}
+.sanctuary .state-visit{display:flex;align-items:center;gap:12px;color:var(--gold);text-align:left;margin-top:1.6em}
+.state-visit .likeness{width:60px;height:60px;border:1px solid var(--gold);flex:none}
+.state-visit:hover{text-decoration:underline}
+.state-era{color:var(--glow)}
+@media(max-width:760px) and (orientation:portrait){
+ .sanctuary .portal:is(.Energy,.Ascension){grid-column:1;gap:5px;width:104%;padding:0 4px;height:7dvh;min-height:40px}
+ .sanctuary .portal.Ascension{grid-column:2}
+ .portal:is(.Energy,.Ascension) strong{font-size:clamp(10px,3.05vw,19px);letter-spacing:0}
+ .portal:is(.Energy,.Ascension) .portal-seal{width:6.4vw;box-shadow:0 0 7px var(--glow)}
+ .state-circle{height:min(79dvh,157vw);width:96vw}
+ .state-avatar{width:19vw}
+ .state-avatar:nth-of-type(3){left:13%}
+ .state-avatar:nth-of-type(7){left:87%}
+ .state-avatar:nth-of-type(4){left:16%;top:20%}
+ .state-avatar:nth-of-type(6){left:84%;top:20%}
+ .state-avatar:nth-of-type(2),.state-avatar:nth-of-type(8){top:78%}
+ .state-avatar strong{top:107%;font-size:clamp(11px,3.25vw,17px)}
+ .sanctuary .state-heart{width:30vw}
+ .state-heart span{font-size:clamp(11px,3.1vw,15px);top:122%}
+ .state-circle small{bottom:0;padding:0 12px}
+ .currents{width:96%;left:2%}
+}
+@media(max-height:550px) and (orientation:landscape){
+ .sanctuary .portal:is(.Energy,.Ascension){width:100%;max-width:220px;min-height:32px;height:10dvh;gap:.8em}
+ .portal:is(.Energy,.Ascension) strong{font-size:12px}
+ .state-circle{height:73dvh}
+ .state-avatar{width:14dvh}
+ .state-avatar strong{font-size:11px;top:109%}
+ .state-avatar:nth-of-type(2),.state-avatar:nth-of-type(8){top:75%}
+ .state-circle small{font-size:10px}
+ .state-heart span{font-size:11px}
+}
+@media (min-width:761px) and (orientation:portrait){
+ .portal:is(.Energy,.Ascension) strong{font-size:min(2.45dvh,2.75vw)}
+ .portal:is(.Energy,.Ascension) .portal-seal{width:5.8vw}
+}

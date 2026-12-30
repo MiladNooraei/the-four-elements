@@ -1,0 +1,143 @@
+.sanctuary {
+ --gold:#ffdc92;--glow:#dbb5ff;--view:url(./sanctuary.webp);
+ position:relative;isolation:isolate;overflow:hidden;height:100dvh;display:flex;flex-direction:column;
+ align-items:center;justify-content:center;padding:4dvh 0;
+ font:500 clamp(14px,1.1vw,18px)/1.45 "Inter Variable",sans-serif;color:#fff1d0;background:#041326
+}
+.sanctuary .shrine-profile{display:contents}
+.sanctuary .Water,.sanctuary.Water{--view:url(./Water.webp);--glow:#7eeaff}
+.sanctuary .Earth,.sanctuary.Earth{--view:url(./Earth.webp);--glow:#bcff96}
+.sanctuary .Fire,.sanctuary.Fire{--view:url(./Fire.webp);--glow:#ff9963}
+.sanctuary .Air,.sanctuary.Air{--view:url(./Air.webp);--glow:#ffe69d}
+.sanctuary .Energy,.sanctuary.Energy{--view:url(./sanctuary.webp);--glow:#d4a2ff}
+.shrine-scene,.shrine-motes{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.shrine-scene{background:linear-gradient(#030b1cef,transparent 38%,#050e22ab),var(--view) center/cover;animation:cross-veil .88s ease-out both}
+.sanctuary:not(.atrium) .shrine-scene{background:radial-gradient(ellipse,#041429a6,#060d20a6 60%,#020917ed),linear-gradient(#030917b5,transparent 50%,#081328aa),var(--view) center 42%/cover}
+@keyframes cross-veil{from{opacity:0;transform:scale(1.13)}}
+.shrine-motes i{position:absolute;width:3px;height:3px;border-radius:50%;color:var(--glow);background:currentColor;box-shadow:0 0 7px 2px;animation:rise 7s infinite linear}
+@keyframes rise{0%,100%{opacity:0}45%{opacity:.86}to{transform:translate(36px,-112px)}}
+.sanctuary :is(button,input){font:inherit;cursor:pointer}
+.sanctuary :where(button:not(.archive-panel *)){border:none;color:inherit;background:none;padding:0}
+.sanctuary :focus-visible{outline:3px solid #fff3bf;outline-offset:5px}
+.sanctuary :is(h1,h2):focus{outline:none}
+.sanctuary>h1,.scroll-sheet h2,.portal strong{font:600 clamp(28px,min(4.7vw,6dvh),80px)/1.18 Cinzel,serif;letter-spacing:.035em;color:#ffe6ac;margin:0;text-shadow:0 3px 10px #010514,0 0 32px #ffd46a40;text-align:center}
+.sanctuary .shrine-back,.sanctuary .generations,.scroll-sheet .compare-link{border:1px solid #ffce797a;border-radius:50px;padding:.6em 1.25em;background:#041428ce;color:var(--gold);z-index:2}
+.sanctuary .shrine-back{position:absolute;top:3dvh;left:2vw}
+.sanctuary :is(.shrine-back,.generations,.compare-link):hover{border-color:var(--gold);box-shadow:0 0 20px #ffbf5166}
+.crest{display:flex;align-items:center;gap:12px;margin:1dvh 0 2dvh;color:var(--gold);text-shadow:0 0 10px;line-height:1}
+.crest:before,.crest:after{content:"";height:1px;width:min(16vw,21dvh);background:linear-gradient(90deg,transparent,#ffdc92)}
+.crest:after{transform:scaleX(-1)}
+.sanctum{width:min(86vw,135dvh,1720px);height:74dvh;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:79% 16%;gap:5% 2.4%;align-items:stretch;padding-top:2dvh}
+.sanctuary .portal{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:1.6dvh;padding:0 0 4dvh;border-radius:50% 50% 4% 4% / 28% 28% 2% 2%;border:2px solid #edc481;background:#081020;box-shadow:0 0 0 4px #101828,0 0 0 5px #b68548,0 15px 40px #010510;transition:transform .45s,box-shadow .45s;animation:threshold .72s backwards}
+.portal:nth-child(2),.portal:nth-child(3){animation-delay:.1s}
+.portal:nth-child(4){animation-delay:.2s}
+@keyframes threshold{from{opacity:0;translate:0 25px}}
+.portal:before{content:"";width:13px;height:13px;position:absolute;top:-10px;rotate:45deg;border:2px solid var(--gold);background:#ffe6a0;box-shadow:0 0 12px var(--glow),inset 0 0 0 3px #513719;z-index:1}
+.portal:after{content:"";position:absolute;inset:6px;border:1px solid #ffe3a494;border-radius:inherit;pointer-events:none}
+.portal-view,.portal-view i,.portal-view:after,.portal-view em{position:absolute;inset:0}
+.portal-view{z-index:-1;border-radius:inherit;overflow:hidden}
+.portal-view i{background:var(--view) center/cover;transition:scale .95s;animation:breathe-in 10s ease-in-out infinite alternate}
+.portal-view:after{content:"";background:linear-gradient(transparent 35%,#01091b3d 58%,#01081dd9 86%,#040f22);box-shadow:inset 0 0 36px #04132980}
+@keyframes breathe-in{to{transform:scale(1.07) translateY(-1%)}}
+.sanctuary .portal:hover,.sanctuary .portal:focus-visible{transform:translateY(-7px);box-shadow:0 0 0 4px #101828,0 0 0 5px var(--gold),0 0 35px color-mix(in srgb,var(--glow) 55%,transparent)}
+.portal:is(:hover,:focus-visible) i{scale:1.1}
+.portal strong{font-size:clamp(19px,min(2.5vw,4dvh),48px);color:#fff0c2;letter-spacing:.06em}
+.portal-seal,.art-node>span,.sanctuary .source-node{display:grid;place-items:center;border-radius:50%;width:min(6vw,10dvh);aspect-ratio:1;color:var(--glow);background:radial-gradient(circle at 50% 20%,color-mix(in srgb,var(--glow) 26%,#06172b),#051125 72%);border:1px solid var(--gold);box-shadow:0 0 0 4px #061126a6,0 0 0 5px #ffdf8e7d,0 0 24px color-mix(in srgb,var(--glow) 65%,transparent)}
+.seal{width:66%;display:block;filter:drop-shadow(0 0 5px currentColor)}
+.sanctuary .portal.Energy{grid-column:1/-1;justify-self:center;align-self:center;flex-direction:row;justify-content:center;border-radius:60px;gap:1.3em;padding:0 2.5em;height:9dvh;min-height:50px;animation-delay:.32s}
+.Energy .portal-view i{background-position:center 40%}
+.Energy .portal-view:after{background:#13082699}
+.Energy .portal-seal{width:min(5.5dvh,54px)}
+.portal.Energy strong{font-size:clamp(15px,2.45dvh,32px)}
+.portal.Energy:before{display:none}
+.Water .portal-view em{top:44%;height:28%;border:2px solid #cdfaff;border-radius:50%;animation:current 4s ease-out infinite;box-shadow:0 0 14px #8bf1ff}
+@keyframes current{from{transform:scale(.1,.03)}to{transform:scale(1.7,.65);opacity:0}}
+.Earth .portal-view em{inset:36% auto auto 22%;width:12px;height:16px;background:#30452c;rotate:30deg;border:2px solid #93b87a;box-shadow:70px -85px 0 -2px #425036,32px 18px 0 -3px #477054;animation:levitate 4s ease-in-out alternate infinite}
+@keyframes levitate{to{translate:2px -18px;rotate:4deg}}
+.Fire .portal-view em{background:radial-gradient(circle at 51% 38%,#ff8532a6,transparent 47%);mix-blend-mode:screen;animation:spark .47s alternate infinite}
+@keyframes spark{from{opacity:.26}to{opacity:.95;scale:1.14}}
+.Air .portal-view em{width:148%;left:-30%;top:27%;height:28%;rotate:-15deg;border-radius:50%;border-bottom:3px solid #fffbd8bb;box-shadow:0 8px 12px #fff7ee99;animation:gust 6s ease-in-out infinite}
+@keyframes gust{0%,100%{transform:translateX(-70%);opacity:0}50%{transform:translateX(25%);opacity:.86}100%{transform:translateX(90%)}}
+.art-tree{position:relative;width:min(97vw,150dvh,1720px);height:68dvh;margin-bottom:3dvh}
+.threads{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 0 5px var(--glow))}
+.threads path{stroke:var(--glow);stroke-width:1.65;vector-effect:non-scaling-stroke;fill:none;stroke-dasharray:1;animation:awaken .86s ease-out backwards}
+@keyframes awaken{from{stroke-dashoffset:1}}
+.sanctuary .source-node,.art-node{position:absolute;translate:-50% -50%;display:grid;justify-items:center;transition:scale .28s}
+.sanctuary .source-node{left:50%;top:50%;width:min(14vw,20dvh);animation:bud .6s backwards}
+.source-node:after{position:absolute;content:"✦";inset:-13%;border:1px dashed var(--gold);border-radius:50%;line-height:0;color:var(--gold);animation:orbit-seal 38s linear infinite}
+@keyframes orbit-seal{to{rotate:1turn}}
+.sanctuary .art-node{width:max-content;animation:bud .42s backwards}
+@keyframes bud{from{opacity:0;scale:.65}}
+.art-node>span{width:min(6.2vw,8.4dvh)}
+.art-node strong,.source-node strong{position:absolute;top:calc(100% + 7px);font-size:clamp(12px,min(1.25vw,2dvh),20px);font-weight:550;white-space:nowrap;background:#021124e8;padding:.22em .78em;border-radius:20px;text-shadow:0 1px 4px black}
+.source-node strong{top:116%;color:var(--gold)}
+.sanctuary :is(.source-node,.art-node):is(:hover,:focus-visible){scale:1.095;z-index:1}
+.sanctuary .art-node:hover strong{color:var(--glow)}
+.scroll-sheet{width:min(480px,96vw);max-width:none;height:100dvh;max-height:100dvh;margin:0 0 0 auto;padding:0 clamp(18px,2vw,32px) 36px;background:linear-gradient(165deg,color-mix(in srgb,var(--glow) 15%,#061127),#041528 45%);color:#fff4dc;border:none;border-left:1px solid #ecc480;scrollbar-width:thin;font-size:clamp(14px,1.03vw,16px);animation:shrine-unfold .36s ease-out}
+.scroll-sheet::backdrop{background:#010b1b73}
+@keyframes shrine-unfold{from{transform:translateX(100%)}}
+.scroll-sheet header{display:flex;align-items:center;justify-content:space-between;color:var(--glow);position:sticky;top:0;padding:14px 0;background:#0a1b30;box-shadow:0 0 0 40px #0a1b30;clip-path:inset(0 -40px);z-index:1}
+.scroll-sheet header button{width:38px;height:38px;border-radius:50%;font-size:24px;border:1px solid #ffe4b08a!important}
+.scroll-sheet h2{text-align:left;font-size:clamp(22px,3.4dvh,33px);margin:1em 0 .55em;overflow-wrap:anywhere}
+.scroll-sheet h3{font:600 1.15em Cinzel;color:var(--gold);margin:1.45em 0 .7em}
+.scroll-sheet p{line-height:1.58;margin:0 0 .86em}
+.origin-note,.art-episode{border-left:1px solid var(--glow);padding-left:14px}
+.scroll-sheet small{color:#c2d4db;font-size:.86em}
+.masters{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.masters button{display:flex;align-items:center;gap:10px;text-align:left;font-size:.93em!important}
+.masters .likeness{width:48px;height:48px;flex:none;object-fit:cover;border-radius:50%;border:1px solid var(--gold)}
+.masters button:hover,.art-episode a,.compare-list b{color:var(--gold)}
+.art-episode{margin-bottom:16px}
+.art-episode p{margin:.35em 0}
+.art-compare{display:flex;justify-content:space-between;gap:1em;padding:14px 0;color:var(--glow)}
+.art-compare>div{flex:1}
+.art-compare span{color:white;margin-left:5px}
+.seeds{display:flex;gap:7px;padding-top:9px}
+.seeds i{height:9px;width:9px;background:currentColor;box-shadow:0 0 8px;border-radius:45% 5%;rotate:45deg;animation:bud .45s backwards}
+.compare-list button{display:block;width:100%;text-align:left;border-top:1px solid #dfba734d!important;padding-top:1em!important;margin-top:1em}
+.compare-list button:hover{background:#ffffff08}
+@media(max-width:760px) and (orientation:portrait){
+ .sanctuary{padding:2dvh 0}
+ .sanctuary>h1{font-size:clamp(16px,4.8vw,30px)}
+ .sanctuary .shrine-back{padding:0;top:2dvh;left:2vw;width:35px;height:35px}
+ .shrine-back span{display:none}
+ .sanctum{width:86vw;height:83dvh;grid-template-columns:1fr 1fr;grid-template-rows:39% 39% 12%;gap:5% 6%;padding-top:0}
+ .sanctuary .portal{padding-bottom:1.9dvh}
+ .portal-seal{width:min(10vw,5.8dvh)}
+ .portal strong{font-size:min(5vw,3dvh)}
+ .sanctuary .portal.Energy{min-height:40px;height:7dvh}
+ .art-tree{height:69dvh;width:100%}
+ .sanctuary .art-node:nth-of-type(even){left:21%!important}
+ .sanctuary .art-node:nth-of-type(odd){left:79%!important}
+ .art-node>span{width:min(14vw,7dvh)}
+ .art-node strong{font-size:clamp(11px,3.3vw,15px);white-space:normal;text-align:center;width:39vw;overflow-wrap:anywhere;padding:.25em}
+ .source-node strong{font-size:12px}
+ .sanctuary .source-node{width:15vw}
+ .masters{gap:12px 5px}
+ .masters button{gap:6px}
+ .masters .likeness{width:37px;height:37px}
+}
+@media(max-height:550px) and (orientation:landscape){
+ .sanctuary{padding:1dvh 0}
+ .sanctuary>h1{font-size:6dvh}
+ .sanctuary .portal.Energy{min-height:32px;height:10dvh}
+ .crest{margin:1dvh 0}
+ .art-node strong{font-size:11px;top:100%}
+ .sanctuary .generations{font-size:12px;padding:5px 12px}
+}
+@media(prefers-reduced-motion:reduce){.sanctuary *,.sanctuary *:before,.sanctuary *:after{transition:none!important;animation:none!important}}
+.threads path{stroke-dasharray:none;animation:thread-dawn .78s ease-out backwards}
+@keyframes thread-dawn{from{opacity:0;transform:scale(.6);transform-origin:center}to{opacity:1;transform:scale(1);transform-origin:center}}
+.sanctuary .art-node{padding:0}
+.sanctuary .source-node{padding:0}
+.sanctuary .portal.Fire .portal-view:before{content:"";position:absolute;inset:0;background:linear-gradient(125deg,transparent 38%,#ffca9770,transparent 80%);animation:fork-light 8s infinite;z-index:1}
+@keyframes fork-light{0%,75%,79%,86%,100%{opacity:0}77%,81%{opacity:.7}}
+.sanctuary .portal.Earth .portal-view:before{content:"";position:absolute;z-index:1;inset:57% 25% 24%;border:1px solid #ecffcc;border-radius:50%;animation:quake 5s ease-out infinite}
+@keyframes quake{0%,60%{opacity:0;scale:.4 .2}65%{opacity:.6}100%{opacity:0;scale:2 .5}}
+@media(max-width:760px) and (orientation:portrait){
+ .art-node strong{width:37vw}
+ .source-node strong{font-size:10px}
+ .sanctuary .portal.Energy{padding-inline:1.6em}
+}
+.discovery{border-block:1px solid #ffdb894d;margin:.75em 0;padding-top:.8em}
+.discovery span{display:block;margin-bottom:.6em;color:var(--glow)}
