@@ -44,13 +44,15 @@ export function Hub({ counts, failed, explore, back }: Props) {
         style={{'--x': (i % 3) * 50 + '%', '--y': i < 3 ? '0%' : '100%'} as CSSProperties}
         aria-pressed={id === 'world' || id === 'books' || id === 'characters' || id === 'elements' ? undefined : preview === id}
         onClick={() => id === 'world' || id === 'books' || id === 'characters' || id === 'elements' ? explore(id) : setPreview(preview === id ? null : id)}>
-        <span className="gate-art" aria-hidden="true"/>
-        <span className="gate-label">{title}</span>
-        <span className="gate-detail" aria-live="polite">
-          {preview === id ? 'Coming soon' :
-            <svg viewBox="0 0 140 14" aria-hidden="true" fill="currentColor">
-              <path d="M0 7 53 6 57 4 61 7 57 10 53 8ZM140 7 87 6 83 4 79 7 83 10 87 8ZM70 0 72 5 77 7 72 9 70 14 68 9 63 7 68 5Z"/>
-            </svg>}
+        <span className="gate-face">
+          <span className="gate-art" aria-hidden="true"><span className="gate-ink"/></span>
+          <span className="gate-label">{title}</span>
+          <span className="gate-detail" aria-live="polite">
+            {preview === id ? 'Coming soon' :
+              <svg viewBox="0 0 140 14" aria-hidden="true" fill="currentColor">
+                <path d="M0 7 53 6 57 4 61 7 57 10 53 8ZM140 7 87 6 83 4 79 7 83 10 87 8ZM70 0 72 5 77 7 72 9 70 14 68 9 63 7 68 5Z"/>
+              </svg>}
+          </span>
         </span>
       </button>)}
     </div>

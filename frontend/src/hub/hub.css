@@ -45,30 +45,54 @@
 }
 .hub .gateway {
   --frame:polygon(0 16px,16px 0,calc(100% - 16px) 0,100% 16px,100% calc(100% - 16px),calc(100% - 16px) 100%,16px 100%,0 calc(100% - 16px));
-  position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:end;
-  align-items:center;gap:.35em;padding:0 5% 4%;text-shadow:0 2px 5px #000;
-  filter:drop-shadow(0 6px 9px #001025b3);
+  position:relative;isolation:isolate;
   font-size:clamp(15px,min(1.61vw,2.6dvh),30px);line-height:1.15;
-  transition:transform .45s,filter .45s;
+  --lift:180ms cubic-bezier(.15,.8,.25,1);
 }
-.gateway::before,.gateway::after,.gate-art,.gate-art::before,.gate-art::after {
+/* Keep the hit target stationary even at the lower edge of a lifted card. */
+.gate-face {
+  position:absolute;inset:0;isolation:isolate;pointer-events:none;
+  display:flex;flex-direction:column;justify-content:end;
+  align-items:center;gap:.35em;padding:0 5% 4%;text-shadow:0 2px 5px #000;
+  will-change:transform;transition:transform var(--lift);
+}
+.gateway::before,.gateway::after {
+  content:"";position:absolute;inset:3px;border-radius:18px;pointer-events:none;
+  box-shadow:0 6px 14px 3px #001025b3;will-change:opacity;transition:opacity 120ms ease-out;
+}
+.gateway::after {
+  opacity:0;inset:0 3px 6px;
+  box-shadow:0 0 16px 3px color-mix(in srgb,var(--light) 60%,transparent);
+}
+.gate-face::before,.gate-face::after,.gate-art,.gate-ink,.gate-art::after {
   content:"";position:absolute;inset:0;clip-path:var(--frame);pointer-events:none;
 }
-.gateway::before {z-index:-2;background:linear-gradient(135deg,#ffeaac,#a76e29 26%,#ffe4a0 56%,#96662a 79%,#ffeaac)}
-.gateway::after {inset:6px;background:#ffdb8f99;mask:linear-gradient(black,black) content-box,linear-gradient(black,black);mask-composite:exclude;padding:1px;clip-path:none}
+.gate-face::before {z-index:-2;background:linear-gradient(135deg,#ffeaac,#a76e29 26%,#ffe4a0 56%,#96662a 79%,#ffeaac)}
+.gate-face::after {inset:6px;background:#ffdb8f99;mask:linear-gradient(black,black) content-box,linear-gradient(black,black);mask-composite:exclude;padding:1px;clip-path:none}
 .gate-art {inset:2px;z-index:-1;background:#04182a;overflow:hidden}
-.gate-art::before {
+.gate-ink {
   inset:-2%;background:url(../assets/gateways.webp) var(--x) var(--y)/300% 200%;
-  transition:transform .85s,filter .6s;
+  will-change:transform;transition:transform var(--lift);
+}
+/* Crossfade the same sprite with a fixed highlight instead of animating filters. */
+.gate-ink::after {
+  content:"";position:absolute;inset:0;background:inherit;
+  filter:brightness(1.18) saturate(1.13);opacity:0;will-change:opacity;transition:opacity 120ms ease-out;
 }
 .gate-art::after {background:linear-gradient(transparent 35%,#01122444 51%,#011022ef 83%,#020f1e)}
 .gate-detail {display:grid;place-items:center;font:italic 600 clamp(14px,min(1.28vw,2.1dvh),23px)/1.1 'Cormorant Garamond',serif;color:var(--light);min-height:1.1em}
 .gate-detail svg {width:7em;height:.8em}
-.hub .gateway:is(:hover,:focus-visible,[aria-pressed=true]) {transform:translateY(-3px);filter:drop-shadow(0 0 10px color-mix(in srgb,var(--light) 60%,transparent));color:white}
-.gateway:is(:hover,:focus-visible,[aria-pressed=true]) .gate-art::before {transform:scale(1.07);filter:brightness(1.18) saturate(1.13)}
+.hub .gateway:is(:hover,:focus-visible,[aria-pressed=true]) {
+  color:white;
+  &::before {opacity:0}
+  &::after,.gate-ink::after {opacity:1}
+  .gate-face {transform:translateY(-3px)}
+  .gate-ink {transform:scale(1.07)}
+}
 @media(max-aspect-ratio: 1/1),(max-width:700px) and (orientation:portrait){
   .gateways{width:92vw;height:max(420px,min(74dvh,137vw));grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,1fr)}
-  .hub .gateway{font-size:clamp(13px,3.55vw,22px);padding:0 7% 8%;gap:3px}
+  .hub .gateway{font-size:clamp(13px,3.55vw,22px)}
+  .gate-face{padding:0 7% 8%;gap:3px}
   .gate-art::after{background:linear-gradient(transparent 25%,#021226e6 78%,#011021)}
   #hub-title{font-size:6vw}
   .hub .back{top:2dvh;left:1vw}
@@ -77,10 +101,11 @@
 @media(orientation:landscape) and (max-height:550px){
   .hub{--gap:8px;padding:2dvh 0}
   .gateways{height:70dvh;width:min(92vw,175dvh)}
-  .hub .gateway{font-size:clamp(12px,1.65vw,16px);padding-bottom:9px;gap:1px}
+  .hub .gateway{font-size:clamp(12px,1.65vw,16px)}
+  .gate-face{padding-bottom:9px;gap:1px}
   .gate-detail{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){
-  .hub *,.hub *::before{animation:none!important;transition:none!important;transform:none!important}
+  .hub *,.hub *::before,.hub *::after{animation:none!important;transition:none!important;transform:none!important}
   .motes{display:none}
 }

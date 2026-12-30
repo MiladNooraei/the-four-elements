@@ -39,7 +39,7 @@
   width:var(--book);aspect-ratio:2/3;isolation:isolate;padding-bottom:calc(var(--book)*.12);
   color:#ffebb5;font-size:calc(var(--book)*.153);border-radius:6% 2% 2% 6%;
   box-shadow:3px 2px #c4934c,5px 4px #382115,0 12px 22px #0c0410;
-  transform:rotateY(-7deg);transition:transform .5s,box-shadow .5s;
+  will-change:transform;transform:rotateY(-7deg);transition:transform 200ms cubic-bezier(.15,.8,.25,1);
 }
 .jacket,.chapter-paint {
   background:var(--paper) var(--col) var(--row)/400% 200%;

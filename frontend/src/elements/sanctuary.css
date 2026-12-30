@@ -28,7 +28,7 @@
 .crest:before,.crest:after{content:"";height:1px;width:min(16vw,21dvh);background:linear-gradient(90deg,transparent,#ffdc92)}
 .crest:after{transform:scaleX(-1)}
 .sanctum{width:min(86vw,135dvh,1720px);height:74dvh;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:79% 16%;gap:5% 2.4%;align-items:stretch;padding-top:2dvh}
-.sanctuary .portal{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:1.6dvh;padding:0 0 4dvh;border-radius:50% 50% 4% 4% / 28% 28% 2% 2%;border:2px solid #edc481;background:#081020;box-shadow:0 0 0 4px #101828,0 0 0 5px #b68548,0 15px 40px #010510;transition:transform .45s,box-shadow .45s;animation:threshold .72s backwards}
+.sanctuary .portal{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:1.6dvh;padding:0 0 4dvh;border-radius:50% 50% 4% 4% / 28% 28% 2% 2%;border:2px solid #edc481;background:#081020;box-shadow:0 0 0 4px #101828,0 0 0 5px #b68548,0 15px 40px #010510;transition:transform 200ms cubic-bezier(.15,.8,.25,1);animation:threshold .72s backwards}
 .portal:nth-child(2),.portal:nth-child(3){animation-delay:.1s}
 .portal:nth-child(4){animation-delay:.2s}
 @keyframes threshold{from{opacity:0;translate:0 25px}}
@@ -36,7 +36,7 @@
 .portal:after{content:"";position:absolute;inset:6px;border:1px solid #ffe3a494;border-radius:inherit;pointer-events:none}
 .portal-view,.portal-view i,.portal-view:after,.portal-view em{position:absolute;inset:0}
 .portal-view{z-index:-1;border-radius:inherit;overflow:hidden}
-.portal-view i{background:var(--view) center/cover;transition:scale .95s;animation:breathe-in 10s ease-in-out infinite alternate}
+.portal-view i{background:var(--view) center/cover;transition:scale 240ms cubic-bezier(.15,.8,.25,1);animation:breathe-in 10s ease-in-out infinite alternate}
 .portal-view:after{content:"";background:linear-gradient(transparent 35%,#01091b3d 58%,#01081dd9 86%,#040f22);box-shadow:inset 0 0 36px #04132980}
 @keyframes breathe-in{to{transform:scale(1.07) translateY(-1%)}}
 .sanctuary .portal:hover,.sanctuary .portal:focus-visible{transform:translateY(-7px);box-shadow:0 0 0 4px #101828,0 0 0 5px var(--gold),0 0 35px color-mix(in srgb,var(--glow) 55%,transparent)}
