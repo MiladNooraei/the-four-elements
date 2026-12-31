@@ -50,7 +50,7 @@ function Reveal({data,selections,followUps,follow,back,retake}:{
     <h2 tabIndex={-1} ref={heading}>{lead?'Your Spirit Echoes':'Your path is still taking shape'}</h2>
     {traits.length>0&&<p className="builder-summary">Your choices included {andList.format(traits.slice(0,3))}{values.length>0?'. You highlighted '+andList.format(values.slice(0,2))+' as important':''}.</p>}
     {match?<>
-      <div className="echo-orbit builder-orbit" aria-label="Your character counterparts">
+      <div className="echo-orbit builder-orbit" role="group" aria-label="Your character counterparts">
         <span className="echo-orbit-ring" aria-hidden="true"/>
         {result.matches.map((m,i)=><button key={m.id}
           className={i===0?'echo-focus':'echo-satellite echo-satellite-'+i}

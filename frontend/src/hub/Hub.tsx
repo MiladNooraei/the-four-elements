@@ -39,7 +39,7 @@ export function Hub({ counts, failed, explore, back }: Props) {
       {totals ? `${totals.books} Books · ${totals.episodes} Episodes` : failed ? 'Counts unavailable' : null}
     </div>
     <div className="gateways">
-      {paths.map(({ id, title }, i) => <button key={id} className="gateway"
+      {paths.map(({ id, title }, i) => <button key={id} id={'path-'+id} className="gateway"
         style={{'--x': (i % 3) * 50 + '%', '--y': i < 3 ? '0%' : '100%'} as CSSProperties}
         onClick={() => explore(id)}>
         <span className="gate-face">

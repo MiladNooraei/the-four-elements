@@ -1,4 +1,4 @@
-import {useLayoutEffect,useRef,useState} from 'react'
+import {memo,useLayoutEffect,useMemo,useRef,useState} from 'react'
 import {connections,roster,type Person} from './model'
 import {space,edges,anchor,radius,type Vec} from './space'
 import {Portrait} from './Portrait'
@@ -10,7 +10,7 @@ const index=new Map(roster.map((p,i)=>[p.id,i]))
 const neighbours=roster.map(p=>new Set(connections.get(p.id)!.map(b=>index.get(b.person.id)!)))
 type Point={x:number,y:number}
 type Props={detail?:Person, destination?:{person:Person}, visit:(p:Person)=>void}
-export function Network({detail,destination,visit}:Props){
+export const Network=memo(function Network({detail,destination,visit}:Props){
  const stage=useRef<HTMLDivElement>(null)
  const [panMode,mode]=useState(false)
  const engine=useRef<ReturnType<typeof createScene>|null>(null)
@@ -21,14 +21,17 @@ export function Network({detail,destination,visit}:Props){
  },[])
  useLayoutEffect(()=>{if(destination)engine.current?.locate(destination.person)},[destination])
  useLayoutEffect(()=>engine.current?.profile(detail),[detail])
+ // The camera reveals visible portraits after their first projection. Keeping
+ // the unpositioned buttons hidden prevents their images loading at the origin.
+ const portraits=useMemo(()=>roster.map((p,i)=><button key={p.id} id={'face-'+p.id} className={'orb'+(anchor(i)?' sun':'')}
+   aria-label={p.name} tabIndex={-1} hidden onClick={()=>visit(p)}>
+     <Portrait p={p}/><b>{p.name}</b>
+ </button>),[visit])
  return <div ref={stage} className="sky" role="region" tabIndex={0}
    aria-label="Character constellation. Arrows rotate, Shift and arrows pan, plus and minus zoom, Home resets."
    onContextMenu={e=>e.preventDefault()}>
    <canvas aria-hidden="true"/>
-   {roster.map((p,i)=><button key={p.id} id={'face-'+p.id} className={'orb'+(anchor(i)?' sun':'')}
-    aria-label={p.name} tabIndex={-1} onClick={()=>visit(p)}>
-      <Portrait p={p}/><b>{p.name}</b>
-   </button>)}
+   {portraits}
    <div className="sky-tools">
     <button aria-label="Zoom out" onClick={()=>engine.current?.zoom(1.25)}>−</button>
     <button aria-pressed={panMode} title="Toggle drag to pan" onClick={()=>mode(!panMode)}>Pan</button>
@@ -36,7 +39,7 @@ export function Network({detail,destination,visit}:Props){
     <button aria-label="Zoom in" onClick={()=>engine.current?.zoom(.8)}>+</button>
    </div>
  </div>
-}
+})
 
 function createScene(el:HTMLDivElement){
  const canvas=el.querySelector('canvas')!
@@ -46,7 +49,7 @@ function createScene(el:HTMLDivElement){
  let width=0,height=0,frame=0,last=0
  let camera=home(),goal=home(),saved:Camera|undefined
  let hot=-1,selected=-1,found=-1
- const dots=space.map((_,i)=>({i,x:0,y:0,r:0,depth:0,alpha:0,priority:0}))
+ const dots=space.map((_,i)=>({i,x:0,y:0,r:0,depth:0,alpha:0,priority:0,level:-1,opacity:''}))
  const control=new AbortController()
  const signal=control.signal
  const lens=()=>Math.min(width*1.18,height*1.15,1250)
@@ -63,17 +66,19 @@ function createScene(el:HTMLDivElement){
    }
    const {yaw,pitch,d,shift}=camera,cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch)
    const active=selected>=0?selected:hot>=0?hot:found
+   const linked=neighbours[active]
+   const focalLength=lens(), centerX=width*(.5-shift), centerY=height*.465
    // Translate into camera coordinates, rotate about the orbit target,
    // then perspective-divide each billboard by its own camera depth.
    for(const q of dots){
      const i=q.i,p=space[i],x=p.x-camera.x,y=p.y-camera.y,z=p.z-camera.z
      const forward=z*cy-x*sy
      q.depth=d-(forward*cp+y*sp)
-     const scale=lens()/Math.max(1,q.depth)
-     q.x=width*(.5-shift)+(x*cy+z*sy)*scale
-     q.y=height*.465+(y*cp-forward*sp)*scale
+     const scale=focalLength/Math.max(1,q.depth)
+     q.x=centerX+(x*cy+z*sy)*scale
+     q.y=centerY+(y*cp-forward*sp)*scale
      q.r=clamp(radius[i]*scale,3,anchor(i)?98:81)
-     q.priority=(i===active?10000:anchor(i)?400:neighbours[active]?.has(i)?180:0)+q.r+Math.min(24,neighbours[i].size*3)
+     q.priority=(i===active?10000:anchor(i)?400:linked?.has(i)?180:0)+q.r+Math.min(24,neighbours[i].size*3)
      q.alpha=0
    }
    const visible:typeof dots=[]
@@ -84,7 +89,7 @@ function createScene(el:HTMLDivElement){
      if(depth<65||x< -r||y< -r||x>width+r||y>height+r){
        if(!b.hidden)b.hidden=true;continue
      }
-     const direct=neighbours[active]?.has(i),primary=active===i
+     const direct=linked?.has(i),primary=active===i
      const crowded=visible.some(v=>{
        const gap=anchor(v.i)?20:8
        return (v.x-x)**2+(v.y-y)**2<(r+v.r+gap)**2
@@ -95,9 +100,14 @@ function createScene(el:HTMLDivElement){
      if(star)continue
      visible.push(q)
      b.style.transform='translate3d('+x+'px,'+y+'px,0) scale('+r/50+')'
-     b.style.opacity=q.alpha.toFixed(2)
-     b.style.zIndex=primary?"4":direct?"3":"2"
-     b.classList.toggle('bright',primary||!!direct)
+     const opacity=q.alpha.toFixed(2)
+     if(q.opacity!==opacity){q.opacity=opacity;b.style.opacity=opacity}
+     const level=primary?4:direct?3:2
+     if(q.level!==level){
+       q.level=level
+       b.style.zIndex=String(level)
+       b.classList.toggle('bright',level>2)
+     }
    }
    ctx.clearRect(0,0,width,height)
    ctx.strokeStyle='#ffd68b'
@@ -133,7 +143,7 @@ function createScene(el:HTMLDivElement){
    for(const {i,x,y,r} of visible){
      const label=buttons[i].lastElementChild as HTMLElement
      const w=Math.min(168,roster[i].name.length*8+24)/2,ly=y+r+14
-     const show=i===active||anchor(i)&&r>24||((r>27||neighbours[active]?.has(i))&&x>w&&x<width-w&&ly<height-12
+     const show=i===active||anchor(i)&&r>24||((r>27||linked?.has(i))&&x>w&&x<width-w&&ly<height-12
        &&!labels.some(l=>Math.abs(l.x-x)<l.w+w&&Math.abs(l.y-ly)<30)
        &&!visible.some(v=>v.i!==i&&Math.abs(v.x-x)<v.r+w&&Math.abs(v.y-ly)<v.r+10))
      if(label.hidden===Boolean(show))label.hidden=!show

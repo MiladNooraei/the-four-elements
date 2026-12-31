@@ -29,6 +29,7 @@ export function Reader({volume:v,data}:{volume:Volume,data:Analysis}) {
   const [term,pick] = useState(0)
   const [topic,cluster] = useState(()=>Math.max(0,data.topics.findIndex(t=>t.examples.some(e=>e.startsWith(v.scope)))))
   const info = useRef<HTMLDialogElement>(null)
+  const sectionNav = useRef<HTMLElement>(null)
   const book = data.books.find(b=>b.scope===v.scope)!
   const series = data.books.find(b=>b.scope===v.series)!
   const cast = data.characters.filter(c=>c.scope===v.scope).sort((a,b)=>b.words-a.words)
@@ -41,6 +42,10 @@ export function Reader({volume:v,data}:{volume:Volume,data:Analysis}) {
   const peak = shares.indexOf(high)
   const token = v.terms[term]
   const group = data.topics[topic]
+  function jumpToSection(next: number) {
+    section(next)
+    sectionNav.current?.querySelectorAll('button')[next]?.focus({preventScroll:true})
+  }
   const paging = (i:number,n:number,change:(i:number)=>void,label:string)=>
     <div className="page-turn">
       <button disabled={i===0} aria-label={'Previous '+label} onClick={()=>change(i-1)}>←</button>
@@ -57,7 +62,7 @@ export function Reader({volume:v,data}:{volume:Volume,data:Analysis}) {
       <a href={current.source} target="_blank" rel="noreferrer">Episode metadata · TVmaze ↗</a>
       <button onClick={()=>info.current?.close()}>Close</button>
     </dialog>
-    <nav aria-label="Book sections">
+    <nav ref={sectionNav} aria-label="Book sections">
       {sections.map((name,i)=><button key={name} aria-pressed={tab===i} onClick={()=>section(i)}>{name}</button>)}
     </nav>
     <div className="spread">
@@ -80,7 +85,7 @@ export function Reader({volume:v,data}:{volume:Volume,data:Analysis}) {
             <p className="annotation">{fmt(current.words)} words · {v.hero}’s share {percent(current.lead_pct)}
               {current.recovered && ' · Recovered text'}</p>
           </div>
-          <button className="ink" onClick={()=>section(1)}>Explore the voices →</button>
+          <button className="ink" onClick={()=>jumpToSection(1)}>Explore the voices →</button>
         </section>
       </>}
       {tab===1 && <>
@@ -99,7 +104,7 @@ export function Reader({volume:v,data}:{volume:Volume,data:Analysis}) {
         <section className="leaf">
           <h2>{speaker.name}</h2>
           <p>{fmt(speaker.words)} words · {percent(speaker.pct)} of {v.name}</p>
-          <div className="voice-trail" key={speaker.id} aria-label="Episode word shares">
+          <div className="voice-trail" key={speaker.id} role="group" aria-label="Episode word shares">
             {shares.map((share,i)=><button key={i} aria-pressed={i===index}
               aria-label={'Episode '+(i+1)+' · '+percent(share)} title={episodes[i].title+' · '+percent(share)}
               onClick={()=>select(i)}>
@@ -108,7 +113,7 @@ export function Reader({volume:v,data}:{volume:Volume,data:Analysis}) {
           </div>
           <div className="trail-ends"><span>1</span><span>Episode</span><span>{episodes.length}</span></div>
           <div aria-live="polite">
-            <button className="ink" onClick={()=>section(0)}>{index+1}. {current.title} ↗</button>
+            <button className="ink" onClick={()=>jumpToSection(0)}>{index+1}. {current.title} ↗</button>
             <p>{fmt(words[index])} of {fmt(current.words)} words · {percent(shares[index])}</p>
           </div>
           <button className="ink" onClick={()=>select(peak)}>Highest share · Ep. {peak+1} · {percent(shares[peak])}</button>

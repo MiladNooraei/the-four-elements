@@ -26,6 +26,8 @@ The constellation uses a deterministic three-dimensional spring layout in [space
 
 Drag to orbit. Shift-drag, right-drag or enable Pan to move the target. Pinch or scroll to zoom. Use the arrow keys, Shift and arrows, +, − and Home for keyboard control. In search use arrows and Enter to locate, then Enter again to open. Escape goes back. Profiles retain visit history and restore the camera or scroll position. Reduced motion applies camera targets without interpolation.
 
+The Character Wall first mounts when selected and retains its scroll position on subsequent switches. Network portraits become eligible for lazy loading after the camera projects them into view. [Phase 10 performance results](phase10_quality_review.md#performance)
+
 ## Journey metrics
 
 [character_stats.py](../scripts/character_stats.py) reads the existing normalized snapshot locally and emits [numeric episode counts](../frontend/src/characters/words.json) for the 56 characters with qualifying series profiles. The 58 character–series profiles span 209 character–book combinations and 3,223 character–episode totals. Only Katara and Toph qualify in both series. The remaining 205 profiles have no comparable journey. They stay visible without fabricated measurements.

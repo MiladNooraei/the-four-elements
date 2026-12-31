@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, useMemo, type CSSProperties } from 'react'
+import { memo, useCallback, useEffect, useRef, useState, useMemo, type CSSProperties } from 'react'
 import { loadAnalysis, type Analysis } from '../data/analysis'
 import { bonds, episodes, roster, type Person } from './model'
 import { Journey } from './Journey'
@@ -12,6 +12,11 @@ const accents:Record<string,string>={Water:'#86dafa',Earth:'#a9d48a',Fire:'#ff98
 
 import {Portrait} from './Portrait'
 import {Network} from './Network'
+const PortraitWall=memo(function PortraitWall({list,visit,hidden}:{list:Person[];visit:(person:Person)=>void;hidden:boolean}){
+  return <div hidden={hidden} className="portrait-wall">
+    {list.map(p=><button key={p.id} id={'wall-'+p.id} className="tile" onClick={()=>visit(p)}><Portrait p={p}/><b>{p.name}</b></button>)}
+  </div>
+})
 function Connections({person,visit}:{person:Person,visit:(p:Person)=>void}){
  const all=bonds(person.id)
  return all.length?<div className="bond-list">{all.map(b=><button key={b.person.id} onClick={()=>visit(b.person)} title={episodes.get(b.source)?.title??'Lineage'}>
@@ -35,7 +40,7 @@ export function Profile({person:p,visit,data,failed}:{person:Person,visit:(p:Per
         {p.bio&&<p>{p.bio}</p>}
         <div className="hall-origin">{[p.nation==='Unknown'?'':p.nation,p.affiliation].filter(Boolean).join(' · ')}</div>
         <div className="hall-skill">{[...abilities,p.special].filter(Boolean).join(' · ') || (p.kind==='Human'?'Bending not established':'')}</div>
-        <h3>{p.moments.some(m=>m.note)?'Story moments':'Episode references'}</h3>
+        <h2>{p.moments.some(m=>m.note)?'Story moments':'Episode references'}</h2>
         {p.moments.map(m=>{
           const e=episodes.get(m.episode)!
           return <div key={m.episode} className="moment">
@@ -62,6 +67,7 @@ export default function Hall({back,initialPerson}:{back:()=>void;initialPerson?:
   useEffect(()=>{void loadAnalysis().then(ready).catch(()=>fail(true))},[])
 
   const [wall,toggle]=useState(false)
+  const [wallOpened,setWallOpened]=useState(false)
   const panel=useRef<HTMLDialogElement>(null)
   const aliases:Record<string,string>={'Amon':'noatak','Bumi (Aang’s son)':'tenzin brother','Ming-Hua':'ming hua',"P'Li":'pli p-li','Zhu Li':'zhu li moon','Varrick':'iknik blackstone','Zuko':'blue spirit','Dock / Xu':'bushi','Toph Beifong':'blind bandit','Kanna':'gran gran','Bum-Ju':'bumi junior'}
   const list=useMemo(()=>[...roster]
@@ -90,10 +96,10 @@ export default function Hall({back,initialPerson}:{back:()=>void;initialPerson?:
       requestAnimationFrame(()=>document.getElementById(focus.current)?.focus({preventScroll:true}))
     }
   },[detail])
-  function visit(p:Person){
+  const visit=useCallback((p:Person)=>{
     if(!detail)focus.current=(wall?'wall-':'face-')+p.id
     setStack(prev=>[...prev,p])
-  }
+  },[detail,wall])
   function leave(){
     if(detail && (!initialPerson || stack.length > 1)) setStack(stack.slice(0,-1))
     else back()
@@ -106,8 +112,8 @@ export default function Hall({back,initialPerson}:{back:()=>void;initialPerson?:
     </div>
     <button className="hall-back" aria-label="Back to paths" onClick={back}>← <span>Paths</span></button>
     <button className="hall-info" aria-label="About Character Chronicles" onClick={()=>about.current?.showModal()}>i</button>
-    <dialog ref={about}>
-      <h2>About the hall</h2>
+    <dialog ref={about} aria-labelledby="hall-about-title">
+      <h2 id="hall-about-title">About the hall</h2>
       <p>Portraits are interpretive. Episode references include credits and historical accounts. Hover to trace direct connections. Drag to orbit. Shift-drag, enable Pan, or use two fingers to move. Scroll or pinch to zoom. Arrow keys rotate, Shift and arrows pan, and Home resets. Search and press Enter to locate a portrait, then Enter to open it. Series includes flashbacks. Nation groups characters by cultural or regional ties, including companions’ homes. Abilities and relationships are highlights, with spoilers.</p>
       <p>Journeys use only series with at least 30 attributed rows, 200 words and three episodes. Book bars scale to the highest book share. Episode bars use the highest episode share across qualifying series. A zero means no words matched.</p>
       <p>Dialogue from Appa via TidyTuesday, projectATLA and Avatar Wiki contributors. Episodes via TVmaze. Connections follow story evidence and <a href="https://en.wikipedia.org/wiki/List_of_Avatar%3A_The_Last_Airbender_characters" target="_blank" rel="noreferrer">character references ↗</a>.</p>
@@ -116,12 +122,12 @@ export default function Hall({back,initialPerson}:{back:()=>void;initialPerson?:
     <h1 id="hall-title" tabIndex={-1}>Hall of Characters</h1>
     <div className="hall-modes">
       <button aria-pressed={!wall} onClick={()=>toggle(false)}>Character Network</button>
-      <button aria-pressed={wall} onClick={()=>toggle(true)}>Character Wall</button>
+      <button aria-pressed={wall} onClick={()=>{setWallOpened(true);toggle(true)}}>Character Wall</button>
     </div>
     <div className="star-search" onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget))search('')}}>
-      <input type="search" value={query} onChange={e=>{search(e.target.value);choose(0)}}
+      <input type="text" value={query} onChange={e=>{search(e.target.value);choose(0)}}
         aria-label="Search characters" placeholder="Search characters…" autoComplete="off"
-        role="combobox" aria-expanded={!!term} aria-controls="matches" aria-activedescendant={results[choice]?'suggest-'+choice:undefined}
+        role="combobox" aria-autocomplete="list" aria-expanded={results.length>0} aria-controls="matches" aria-activedescendant={results[choice]?'suggest-'+choice:undefined}
         onKeyDown={e=>{
           if(e.key==='Escape'&&query){e.preventDefault();e.stopPropagation();search('')}
           if(!results.length)return
@@ -130,19 +136,17 @@ export default function Hall({back,initialPerson}:{back:()=>void;initialPerson?:
           }
           if(e.key==='Enter'){e.preventDefault();find(results[choice])}
         }}/>
-      <div id="matches" role="listbox" hidden={!term}>
+      <div id="matches" className="hall-suggestions" role="listbox" aria-label="Matching characters" hidden={!results.length}>
         {results.map((p,i)=><button role="option" aria-selected={choice===i} id={'suggest-'+i} key={p.id} tabIndex={-1}
           onMouseDown={e=>e.preventDefault()} onClick={()=>find(p)}><Portrait p={p}/>{p.name}</button>)}
-        {!results.length&&<p>No matches</p>}
       </div>
+      <div className="hall-suggestions" role="status" hidden={!term||!!results.length}>No matches</div>
     </div>
     <section className="universe">
       <div hidden={wall} className="network-wrap">
         <Network destination={destination} detail={detail} visit={visit}/>
       </div>
-      <div hidden={!wall} className="portrait-wall">
-        {list.map(p=><button key={p.id} id={'wall-'+p.id} className="tile" onClick={()=>visit(p)}><Portrait p={p}/><b>{p.name}</b></button>)}
-      </div>
+      {wallOpened&&<PortraitWall list={list} visit={visit} hidden={!wall}/>}
     </section>
     <dialog ref={panel} className={'archive-panel'+(wall?'':' beside')} onCancel={e=>{e.preventDefault();leave()}} aria-labelledby="person-name">
       <div className="panel-controls"><button onClick={leave}>← Back</button><button aria-label="Close profile" onClick={()=>initialPerson ? back() : setStack([])}>×</button></div>

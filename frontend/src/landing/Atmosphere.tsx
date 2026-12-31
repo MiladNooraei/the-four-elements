@@ -15,6 +15,7 @@ export function Atmosphere() {
     }))
     let w = 0, h = 0, frame = 0, tx = 0, ty = 0, x = 0, y = 0
     let last = 0
+    let parallaxX = 0, parallaxY = 0
     function resize() {
       const scale = Math.min(devicePixelRatio, 1.6)
       w = el.clientWidth
@@ -35,8 +36,15 @@ export function Atmosphere() {
       last = now
       x += (tx - x) * .075
       y += (ty - y) * .075
-      parent.style.setProperty('--px', x.toFixed(3))
-      parent.style.setProperty('--py', y.toFixed(3))
+      const nextX = Math.round(x * 1000), nextY = Math.round(y * 1000)
+      if (nextX !== parallaxX) {
+        parallaxX = nextX
+        parent.style.setProperty('--px', String(nextX / 1000))
+      }
+      if (nextY !== parallaxY) {
+        parallaxY = nextY
+        parent.style.setProperty('--py', String(nextY / 1000))
+      }
       const t = now / 1000
       const tall = w / h <= .65
       const c = ctx!
@@ -112,6 +120,7 @@ export function Atmosphere() {
         ctx!.clearRect(0,0,w,h)
         parent.style.removeProperty('--px')
         parent.style.removeProperty('--py')
+        x = y = parallaxX = parallaxY = 0
         reset()
       }
     }

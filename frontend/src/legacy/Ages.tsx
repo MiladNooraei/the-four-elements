@@ -65,9 +65,9 @@ export function Ages({data, onEvidence}: {data: LegacyData; onEvidence: (evidenc
             note: `${event.when}. ${event.after.length ? 'Follows ' + event.after.map(id => data.events.find(item => item.id === id)?.title).join(', ') + '.' : ''}`,
           })}>Sources ↗</button>
         </div>
-        <div className="ages-event-nav" aria-label="Browse historical events">
+        <div className="ages-event-nav" role="group" aria-label="Browse historical events">
           <button className="legacy-round" aria-label="Previous historical event" disabled={index === 0} onClick={() => visit(index - 1)}>←</button>
-          <div aria-label="Events in this era">{eventsInEra.map(item => <button key={item.id} className="ages-tick"
+          <div role="group" aria-label="Events in this era">{eventsInEra.map(item => <button key={item.id} className="ages-tick"
             title={item.title} aria-label={item.title} aria-pressed={event.id === item.id} onClick={() => jump(item.id)}/>)}</div>
           <button className="legacy-round" aria-label="Next historical event" disabled={index === data.events.length - 1} onClick={() => visit(index + 1)}>→</button>
           <span className="legacy-visually-hidden" aria-live="polite">{event.title}</span>

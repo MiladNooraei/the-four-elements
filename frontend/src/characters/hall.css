@@ -80,7 +80,7 @@
 .life p {margin:0 0 .9em;font-weight:400;line-height:1.6}
 .hall-origin {color:var(--aura)}
 .hall-skill {font-size:.93em;margin-top:.25em;text-transform:capitalize}
-.life h3 {margin:1em 0 .55em}
+.life h2 {margin:1em 0 .55em}
 .moment {padding-left:.86em;border-left:1px solid #e2b45e;margin-bottom:.68em;font-size:.92em}
 .moment span,.moment a {display:block}
 .moment a {text-decoration:none;margin-bottom:.18em}
@@ -251,7 +251,8 @@
 .archive-panel .bond-list button{overflow-wrap:anywhere}
 .star-search{position:relative;z-index:4;width:min(330px,86vw)}
 .archive .star-search input{width:100%;padding:.45em 1.2em;border-radius:24px;font-size:16px}
-#matches{position:absolute;width:100%;top:105%;padding:6px;background:#041a2bf7;border:1px solid #daab66;border-radius:14px;max-height:55dvh;overflow:auto;box-shadow:0 14px 38px #000a}
+.hall-suggestions{position:absolute;width:100%;top:105%;padding:6px;background:#041a2bf7;border:1px solid #daab66;border-radius:14px;max-height:55dvh;overflow:auto;box-shadow:0 14px 38px #000a}
+.hall-suggestions[role=status]{padding:1em}
 #matches button{width:100%;display:flex;align-items:center;gap:12px;border:0;background:none;text-align:left;border-radius:12px}
 #matches button[aria-selected=true]{background:#98693855}
 #matches .likeness{width:38px;height:38px;border-radius:50%;object-fit:cover;border:1px solid var(--gold);flex:none}

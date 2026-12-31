@@ -117,7 +117,10 @@ export function Wisdom({data, onEvidence}: {data: LegacyData; onEvidence: (evide
         <div className="wisdom-reading">
           <button className="legacy-round" aria-label="Previous reflection" onClick={() => move(previous)}>←</button>
           <div className="wisdom-reading-links">
-            <span className="wisdom-counter" aria-label={`Reflection ${index + 1} of ${entries.length}`}>{index + 1}/{entries.length}</span>
+            <span className="wisdom-counter" aria-live="polite">
+              <span className="legacy-visually-hidden">Reflection {index + 1} of {entries.length}</span>
+              <span aria-hidden="true">{index + 1}/{entries.length}</span>
+            </span>
             <button className="legacy-text-button" onClick={() => open(entry, false)}>Episode & sources ↗</button>
           </div>
           <button className="legacy-round" aria-label="Next reflection" onClick={() => move(next)}>→</button>

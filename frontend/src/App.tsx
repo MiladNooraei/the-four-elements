@@ -54,9 +54,16 @@ export function App() {
   }, [destination])
 
   useEffect(() => {
-    if (screen === previous.current) return
+    const from = previous.current
+    if (screen === from) return
     previous.current = screen
-    document.querySelector<HTMLElement>(screen === 'world' ? '#atlas-title' : screen === 'hub' ? '#hub-title' : '.invitation button')?.focus({preventScroll:true})
+    if (screen === 'hub') {
+      const returnTarget = document.getElementById('path-'+from) ?? document.getElementById('hub-title')
+      returnTarget?.focus({preventScroll:true})
+    }
+    if (screen === 'landing' || screen === 'world') {
+      document.querySelector<HTMLElement>(screen === 'world' ? '#atlas-title' : '.invitation button')?.focus({preventScroll:true})
+    }
   }, [screen])
 
   return <>

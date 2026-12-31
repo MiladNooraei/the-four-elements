@@ -105,7 +105,7 @@ export default function World({back}:{back:()=>void}) {
         <Atmosphere scene={scene}/>
         {scene==='world' && era==='LOK' && <div className="republic-zone"/>}
       </Camera>
-      {place && chapter && <aside key={place.id} className="atlas-story" data-side={place.x>70?'left':'right'} data-edge={place.y>68?'top':'bottom'} aria-labelledby="place-title">
+      {place && chapter && <section key={place.id} className="atlas-story" data-side={place.x>70?'left':'right'} data-edge={place.y>68?'top':'bottom'} aria-labelledby="place-title">
         <button className="story-close" ref={close} aria-label="Close location" onClick={()=>select(null)}>×</button>
         <small>{place.region}</small>
         {scene==='world' && !place.stories[era] && <small>Earlier history · Aang</small>}
@@ -123,7 +123,7 @@ export default function World({back}:{back:()=>void}) {
         })}
         {place.id==='republic' && <button className="enter-city" onClick={()=>visit('city')}>Enter Republic City →</button>}
         {place.id==='portal' && <button className="enter-city" onClick={()=>visit('spirit')}>Enter Spirit World →</button>}
-      </aside>}
+      </section>}
     </section>
     <footer>
       {scene==='world' ? <>
