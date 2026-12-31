@@ -1,85 +1,161 @@
 # The Four Elements
 
-An independent study of how dialogue shifts across the three books of *Avatar: The Last Airbender* and the four books of *The Legend of Korra*. The analytical foundation is complete. This repository contains Python workflows, source records, validation results and compact aggregate datasets. The React frontend includes the interactive world atlas, enchanted library, [Character Chronicles](docs/character_chronicles.md), [Master the Elements](docs/master_the_elements.md), [Echoes Across Generations](docs/echoes_spirit_world.md) and [The Avatar Legacy](docs/avatar_legacy_research.md).
+**An interactive journey through the world, stories, and characters of Avatar.**
 
-[Full analytical report](docs/phase4_report.md) · [Aggregate data](data/public/analysis.json) · [Field guide](data/public/README.md) · [Source audit](docs/data_source_audit.md)
+![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-NLP-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![React 19](https://img.shields.io/badge/React-19-087EA4?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite 8](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-## Local preview
+[Explore the experience](#explore-the-experience) · [The project in numbers](#the-project-in-numbers) · [Behind the experience](#behind-the-experience) · [Getting started](#getting-started)
 
-Run `npm ci` in `frontend/`, then `npm run dev`. Use `npm run build` to check TypeScript and produce the static bundle. No private dialogue files are needed for the interface.
+I’ve always loved the Avatar universe, especially *Avatar: The Last Airbender* and *The Legend of Korra*. I’m fascinated by the ways their characters grow into and out of the roles they inherit, by how bending shapes everything from everyday life to politics, and by the questions the two series ask about power, responsibility, and forgiveness. There is a lot to return to in those stories, even when I already know how they end.
 
-Choose **Character Chronicles** from the hub to explore 261 profiles and 345 documented or editorially classified relationships. Search either view by name. The network supports orbit, pan and zoom, while the continuous portrait wall provides a keyboard-friendly alternative. [Implementation notes](docs/character_chronicles.md) describe the evidence, original artwork, navigation and limitations.
+I built **The Four Elements** to bring that interest together with my background in data science, research, and interactive development. I wanted the structure of the project to invite curiosity. A map could lead to an episode, an episode could change how I read a character, and that character could lead to a connection I’d missed. That idea became a place to explore at your own pace, with the research available wherever a finding raises another question.
 
-Choose **Master the Elements** to explore the four elemental trees, Energybending and the Avatar State. The five trees connect 41 entries to episode examples and practitioner profiles. **Across generations** compares the people featured in those examples. It cannot establish how common an ability is. The separate Avatar State gateway follows seven named Avatars from Wan to Korra and explains the role of Raava.
+![Choose Your Path hub showing six illustrated gateways for the world atlas, books, characters, bending, personality comparisons, and Avatar history](docs/readme/experience-hub.jpeg)
 
-Choose **Echoes Across Generations** for two Spirit World portals. **Personality DNA** compares the complete-series profiles of 50 characters through named traits and episode-backed examples. **Discover Your Avatar Identity** builds a profile from selected traits, actions, and values. Its optional follow-ups and character matching run locally in the browser. The results distinguish supported and exploratory matches and can leave ties unresolved. See the [matching methodology and held-out comparisons](docs/build_your_personality.md).
+*The six gateways as captured in the local preview. The project is currently available to run locally.*
 
-Choose **The Avatar Legacy** for three temple exhibits. **The Avatar Cycle** covers 14 documented Avatars. Eight appear on the rotating wheel, which marks the gap after Wan, and six appear in **Other Known Avatars**, including Luyu. Only six links assert direct succession. **Through the Ages** connects 46 events across six eras, including Wan closing the spirit portals and Korra reopening them. **Words of Wisdom** offers 32 original reflections across eight themes. Browse them through the Sanctuary and daily reveal or through the complete, filterable **All Wisdom** gallery.
+## Explore the experience
 
-The Legacy sources include the two animated series, Avatar Studios, published novels and comics, and production evidence from the adult Aang film. The exhibit distinguishes well-documented events, original interpretations and gaps in the record. Explore the [source audit and implementation notes](docs/avatar_legacy_research.md), [artwork provenance](docs/avatar_legacy_artwork.md) and [static dataset](data/public/avatar_legacy.json).
+### Explore the World
 
-## Coverage
+Travel between the nations on an illustrated atlas, switch between Aang’s and Korra’s eras, then look closer at Republic City or enter the Spirit World. Select a place to see the characters, episodes, and events that give it meaning. The atlas follows **21 curated locations** across the world map, city, and spirit scenes. Pan and zoom controls keep the focus on the illustration while location records connect back to the shared episode and character data. The coastlines, borders, and distances are illustrative. [Atlas research and artwork](docs/world_atlas.md)
 
-| Animated series | Books | Episodes with substantial dialogue | Speaker-labelled rows | Word tokens |
-|---|---:|---:|---:|---:|
-| Avatar: The Last Airbender | 3 | 61/61 | 9,992 | 115,289 |
-| The Legend of Korra | 4 | 52/52 | 8,444 | 109,923 |
-| **Total** | **7** | **113/113** | **18,436** | **225,212** |
+![Illustrated world atlas in Korra’s era showing the nations, Republic City, and selectable locations](docs/readme/explore-the-world.jpeg)
 
-Five Korra chapters initially contained only a recap. The recovery workflow matched each opening to its existing record and incorporated the main transcript table once. The current JSON supersedes the 108-episode screening results in the historical CSVs. All 113 episode IDs have substantial text, but full fidelity to the recordings remains unverified. Seven Havens is deferred.
+### Journey Through the Books
 
-## Findings
+Open one of **seven illustrated books** in the enchanted library and watch its cover become the reader. Each book combines original summaries for its episodes with views of whose dialogue carries the story and what language stands out. Across **113 chapters**, you can move from a single episode’s word totals to a character’s share of an entire book. Distinctive vocabulary and exploratory topic clusters give you ways to follow patterns across chapters. [Reader design and analytical methods](docs/journey_through_the_books.md)
 
-- Zuko's share of spoken words rose from 4.43% in Earth to 14.37% in Fire. Tenzin's fell from 10.11% in Air to 2.80% in Balance. Both changes persisted in episode-level resampling.
-- Aang and Korra accounted for 15.42% and 15.54% of their respective series' words. Dialogue volume measures speech, not popularity, screen time or character development.
-- *City of Walls and Secrets* and *The Earth Queen* were the closest cross-series pair by TF-IDF cosine similarity. Similarity measures shared vocabulary and can suggest chapters worth comparing.
-- The five-component topic model was the most stable of three tested resolutions. Sentiment agreement with contextual stage cues was too weak to support emotional trajectories.
+![Enchanted library presenting the seven illustrated book covers in Aang’s and Korra’s collections](docs/readme/journey-through-the-books.jpeg)
 
-## Methods and limits
+### Character Chronicles
 
-The pipeline maps episode keys, separates stage directions, resolves aliases by series and episode, and preserves ambiguous and collective labels. Provisional character IDs cover 82.5% of ATLA rows and 87.1% of Korra rows. Shares retain unresolved speakers in the denominator. Recaps, transcription conventions and differing episode lengths can affect comparisons.
+Explore **261 character profiles** on a continuous illustrated Character Wall or follow **345 curated relationships** in an orbitable 3D constellation. Search for a character in either view and open a profile to see their biography, connections, episode references, and dialogue journey where the evidence supports one. The links are classified through story research and episode evidence. The constellation keeps unconnected characters discoverable, and the wall offers a readable route through the same collection with a keyboard. [Character coverage, relationship evidence, and network design](docs/character_chronicles.md)
 
-Analyses include episode-block bootstrapping, expected vocabulary diversity at 200 words, distinctive term rates, six concept dictionaries, TF-IDF similarity, truncated SVD, nonnegative matrix factorization and VADER diagnostics. The two-dimensional projection lost most local neighbors, so the dataset uses full-space links. See [model checks](data/processed/model_checks.json) and [contrast intervals](data/processed/contrasts.json).
+![Hall of Characters relationship constellation with illustrated portraits linked around Aang and Korra](docs/readme/character-chronicles.jpeg)
 
-## Reproduction
+### Master the Elements
 
-Run from the repository root. Tested with Python 3.13.2 on macOS. Keep Python assertions enabled. These commands install dependencies and check the distributed snapshots without fetching transcripts.
+Follow the four elemental trees from foundational disciplines to specialised techniques, then explore Energybending, spiritual practices, and the separate Avatar State chamber. The catalogue contains **41 ability entries** and **53 distinct featured practitioners** across episode-linked examples. Compare how a technique appears across generations, such as metalbending’s journey from Toph’s discovery to a taught discipline. The classifications distinguish techniques, spiritual abilities, and non-bending skills, while the Avatar State chamber traces the role of Raava through seven portraits and their stories. [Bending catalogue, classifications, and sources](docs/master_the_elements.md)
+
+![Illustrated gateways for Water, Earth, Fire, and Air above the Energybending and Avatar State entrances](docs/readme/master-the-elements.jpeg)
+
+### Echoes Across Generations
+
+Enter two Spirit World portals. **Personality DNA** compares **50 researched characters** through named traits, inferred motivations, and episode-backed examples. **Discover Your Avatar Identity** lets you choose traits, actions, and values, answer up to three optional follow-ups, and see up to five character matches with explanations tied to your choices. The matching runs locally in the browser and can report a tie, an exploratory match, or insufficient evidence. The profiles are evidence-informed interpretations of fictional behaviour. The project includes computational checks against held-out scene evidence, and human playtesting is still outstanding. These experiences have no scientific or clinical validation as psychological assessments. [Personality research](docs/personality_echoes_final.md) · [Matching methodology and validation](docs/build_your_personality.md)
+
+![Personality DNA comparing Aang and Korra through their portraits, trait chart, and shared and contrasting behaviours](docs/readme/echoes-across-generations.jpeg)
+
+### The Avatar Legacy
+
+Turn an illuminated reincarnation wheel, visit the **14 documented Avatar profiles**, and meet the six **Other Known Avatars** whose exact positions in the cycle remain uncertain. **Through the Ages** follows **46 historical events across six eras**, from Wan closing the spirit portals to Korra’s decision to leave them open. In the lantern-lit Sanctuary, **Words of Wisdom** offers **32 original reflections across eight themes**, including loss, identity, and forgiveness. Browse the full gallery or reveal the day’s reflection and follow its source back to the scene that inspired it. [Historical research, succession evidence, and publication review](docs/avatar_legacy_research.md)
+
+![Avatar Cycle reincarnation wheel with Wan’s profile, the historical gap, and six Other Known Avatars cards](docs/readme/the-avatar-legacy.jpeg)
+
+## The project in numbers
+
+| World and story | Characters and abilities | History and research |
+| :--- | :--- | :--- |
+| **2** animated series | **261** character profiles | **14** documented Avatars |
+| **7** books | **345** curated relationships | **46** historical events |
+| **113** episodes | **41** ability entries | **32** original wisdom reflections |
+| **225,212** dialogue word tokens analysed | **53** featured practitioners | **62** automated tests |
+
+Coverage spans 61 episodes of *Avatar: The Last Airbender* and 52 of *The Legend of Korra*. The history also draws on selected canonical extensions. The numbers describe the project’s corpus and curated records. The test total is **45 Python tests and 17 Node.js tests**. [Episode index](frontend/src/books/chapters.json) · [Analytical export](data/public/analysis.json) · [Test suites](tests/)
+
+## Behind the experience
+
+### Turning a fragmented record into something explorable
+
+The project began with source comparison. Episode metadata, dialogue tables, character indexes, and published story references disagree in structure and detail. I used stable episode and character IDs so the same person or event could carry evidence across different experiences. Cleaning classified stage directions separately, reconciled aliases in episode context, and kept group speech and unresolved labels visible in the totals. Five Korra episode records initially contained only recaps. Matching their openings against pinned wiki revisions made it possible to recover the main dialogue tables without counting the recaps twice. The resulting corpus has substantial dialogue for every episode. It has not been checked line by line against the recordings. [Data source audit](docs/data_source_audit.md) · [Corpus recovery and identity checks](docs/phase4_report.md)
+
+### Testing what the dialogue can tell us
+
+Character dialogue shares are useful for following how a story allocates speech. Zuko’s share rises from **4.43% in Earth to 14.37% in Fire**, while Tenzin’s falls from **10.11% in Air to 2.80% in Balance**. Both shifts persist when episodes are resampled. I used equal-volume vocabulary comparisons to reduce the effect of text length, TF-IDF to look for episodes with shared vocabulary, and nonnegative matrix factorisation to explore lexical clusters. Topic stability was tested across different seeds and subsets of episodes. A separate sentiment experiment agreed too weakly with contextual cues to support emotional trajectories, so I left them out of the experience. [NLP methodology](docs/nlp_methodology.md) · [Results and sensitivity checks](docs/phase4_report.md)
+
+### Giving different kinds of evidence their own place
+
+Family ties, rivalries, and mentorships are curated from story evidence. The graph layout uses those connections to organise the view, and the distance between two portraits is a visual choice. Personality comparisons use a separate archive with **282 coded observations** across **16 behavioural dimensions**. Matching weighs the traits supported on both sides, keeps missing evidence open, and records ties and conflicting signals. Legacy records distinguish direct succession, relative precedence, and uncertain placement. Those distinctions matter because an attractive visual can otherwise make a tentative claim look settled. [Relationship sources](docs/character_chronicles.md#sources-and-interpretation) · [Personality scoring](docs/build_your_personality.md) · [Chronology and sources](docs/avatar_legacy_research.md)
+
+### Building a browser experience around the research
+
+Python and Node.js process the source ledgers offline and produce small, reproducible exports. In the browser, React and TypeScript load experiences on demand and share character keys, episode references, and curated data. Component state tracks the current exhibit, selection, and return path. The frontend runs as a static site. It needs no account, live source API, or application server.
+
+The character constellation calculates a deterministic 3D layout and projects it through an orbit camera. Canvas draws its connections, while interactive portrait controls stay in the document. Distant nodes simplify as the camera moves, and redraws are queued when the view changes. Illustrated WebP scenes, SVG emblems, and CSS motion give each room a distinct look. Responsive layouts, focus restoration, touch controls, keyboard navigation, and reduced-motion alternatives keep the exhibits usable without relying on a single input or animation. [Constellation implementation](frontend/src/characters/Network.tsx) · [Main app navigation](frontend/src/App.tsx)
+
+## Technology stack
+
+| Area | Used in the project |
+| :--- | :--- |
+| **Data science and processing** | ![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-NLP-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) Python, NumPy, SciPy, and scikit-learn for corpus analysis. Requests and mwparserfromhell support the source and recovery workflows. |
+| **Frontend development** | ![React](https://img.shields.io/badge/React-19-087EA4?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) React, TypeScript, and CSS for the interface and local application state. Fontsource serves Cinzel, Inter, and Cormorant Garamond from the app’s own assets. |
+| **Visualization and animation** | Canvas 2D and custom 3D projection for the relationship network. SVG, CSS transitions, and browser animation frames for atlas controls, book openings, and atmosphere. |
+| **Testing and validation** | Python’s `unittest`, Node’s `node:test`, TypeScript checks, byte-for-byte export checks, and Chrome interaction reviews. |
+| **Development and delivery** | ![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white) Git and GitHub for version control, npm with a lockfile, and Vite for local development and static builds. The site has not been deployed. |
+
+[Python dependency pins](requirements-phase4.txt) · [Frontend dependencies and scripts](frontend/package.json) · [Vite configuration](frontend/vite.config.ts)
+
+## Sources, interpretation, and publication
+
+| Source | Role |
+| :--- | :--- |
+| **Official Avatar material** | The original animated episodes are the primary story references. The Avatar Studios timeline, novels such as *The Dawn of Yangchen* and *The Reckoning of Roku*, and Dark Horse comics such as *The Rift* and *Turf Wars* support selected historical claims. The adult Aang film’s production records help identify some earlier Avatars. [Official timeline](https://www.avatarstudiosofficial.com/timeline/) · [Legacy source audit](docs/avatar_legacy_research.md) |
+| **Episode and identity metadata** | TVmaze episode and cast metadata was selected and normalised under CC BY-SA 4.0. Wikidata’s CC0 structured claims were used as leads and cross-checked against other evidence. [TVmaze licensing](https://www.tvmaze.com/api#licensing) · [Wikidata licensing](https://www.wikidata.org/wiki/Wikidata:Licensing) · [Metadata attribution and transformations](data/README.md) |
+| **Dialogue sources** | Avery Robbins’s Appa data via TidyTuesday supplied Aang’s dialogue. BrunoBVR’s projectATLA supplied Korra’s dialogue and a cross-check for Aang. Avatar Wiki contributors supplied five pinned recovery revisions. [Appa](https://github.com/averyrobbins1/appa) · [TidyTuesday dataset](https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-08-11) · [projectATLA](https://github.com/BrunoBVR/projectATLA) · [Recovery manifest](data/phase4_sources.json) |
+
+- **Evidence and interpretation.** Episode references and source ledgers make the joins traceable. Conflicting identities and gaps in canon are surfaced or left unassigned. Relationship categories, personality readings, and the interpretation of historical events involve editorial judgment. Wisdom entries use original wording inspired by specific scenes, with episode links for context. They contain no verbatim dialogue.
+- **Dialogue and privacy.** The public repository and browser build use non-reconstructive aggregates and original editorial text. Raw transcripts and line-level intermediates are excluded because access to a community transcript or a dataset licence does not grant redistribution rights in the underlying scripts. Word share measures observed speech in the corpus. It cannot establish screen time, popularity, or a character’s emotional state. [Dialogue rights assessment](docs/dialogue_decision.md) · [Public data contract](data/public/README.md)
+- **Artwork and typography.** The environments and portraits are original project illustrations that include AI-assisted work. The screenshot above comes from the local interface. It shows project artwork and contains no frames from the series. The exhibit notes document the artwork’s creation and reuse. Self-hosted fonts include their SIL Open Font License notices. [Portrait provenance](docs/character_chronicles.md) · [Legacy artwork and prompts](docs/avatar_legacy_artwork.md) · [Font licences](frontend/public/licenses/)
+
+*The Four Elements is an unofficial fan project. It is independent of Avatar Studios, Nickelodeon, and Paramount. Rights in the Avatar franchise remain with their respective owners.*
+
+## Getting started
+
+### Clone and run locally
+
+Use **Node.js 24 with npm** for the frontend and JavaScript tests, and **Python 3.13** for the data workflows and Python tests. The checked workflow runs on Node.js 24.14.0 and Python 3.13.2. The frontend builds from the checked-in datasets and works without private dialogue.
+
+```sh
+git clone https://github.com/MiladNooraei/the-four-elements.git
+cd the-four-elements
+npm --prefix frontend ci
+npm --prefix frontend run dev
+```
+
+Open the local URL printed by Vite.
+
+### Run tests and build the static site
+
+Run from the repository root. The shell commands below use a POSIX virtual environment.
 
 ```sh
 python3.13 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-phase4.txt
-python -m pip check
 python scripts/validate.py
-python scripts/phase3.py
+python scripts/avatar_legacy.py --check
 PYTHONPATH=scripts python -m unittest discover -s tests
 node --test tests/*.mjs
-python scripts/avatar_legacy.py --check
 npm --prefix frontend run build
 ```
 
-The Phase 3 command rebuilds synopsis coverage only. The tests check the saved Phase 4 aggregates and use synthetic parser fixtures. All requirements for the analytical workflow are in [requirements-phase4.txt](requirements-phase4.txt), which includes [requirements.txt](requirements.txt).
+The build writes to `frontend/dist/`. Use `npm --prefix frontend run preview` to inspect the production build locally.
 
-### Private rebuild
+### Rebuild public exports
 
-Full reproduction requires separate lawful access to the exact private inputs. Keep them in a protected, non-synced workspace. The repository does not include transcripts, line-level reviews, serialized dialogue objects, caches or fitted model files. Do not run external pickles.
-
-With authorised access only, the acquisition helpers are `scripts/fetch_local.py` for the pinned source files and `scripts/recover.py` for the five MediaWiki revisions. Skip network retrieval when the private caches are present. Run the following offline sequence with the virtual environment active.
+Run these commands from the repository root. They use checked-in records and can run offline.
 
 ```sh
-python scripts/local_study.py
-python scripts/prepare4.py
-python scripts/analysis4.py
-python scripts/check4.py
-PYTHONPATH=scripts python -m unittest discover -s tests
+python scripts/phase3.py                           # Metadata-only coverage table
+python scripts/avatar_legacy.py                   # Avatar profiles, timeline, and wisdom
+node scripts/adaptive/build.mjs                   # Personality archive from curated evidence
+node scripts/identity-builder/validate.mjs        # Matching validation results
 ```
 
-The first command creates a private audit directory and refreshes the historical coverage tables. Preparation checks episode and revision alignment. The last two analysis scripts regenerate the JSON and diagnostics. Source availability, package versions and numerical libraries can affect reproducibility. Historical metadata refresh instructions are in the [data guide](data/README.md).
+Recomputing the dialogue totals, vocabulary results, or reader aggregates requires separately authorised access to the pinned private inputs. The public snapshots are sufficient to run the app and verify the exported results. [Full analytical reproduction and input boundaries](docs/phase4_report.md) · [Data workflow guide](data/README.md)
 
-## Attribution and distribution
+## Final Reflection
 
-- [Avery Robbins' Appa](https://github.com/averyrobbins1/appa) via [TidyTuesday](https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-08-11) supplied Aang dialogue. [BrunoBVR/projectATLA](https://github.com/BrunoBVR/projectATLA) supplied Korra dialogue and an Aang cross-check. See [input hashes](data/dialogue_sources.json).
-- Avatar Wiki contributors supplied the five [recovered revisions](data/phase4_sources.json). The wiki reports CC BY-SA for eligible contributions.
-- [TVmaze](https://www.tvmaze.com/api#licensing) episode and cast metadata were selected, normalized and aggregated under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikidata contributors](https://www.wikidata.org/wiki/Wikidata:Licensing) supplied CC0 structured claims. See [metadata provenance](data/provenance.json), [secondary evidence](data/phase2b.json) and [attribution notes](data/README.md).
+I started with questions about dialogue and ended up making something that brought together Avatar, data science, software development, visual storytelling, and interactive design. I could spend one afternoon checking which episodes supported a detail and the next deciding where a visitor might encounter it in a constellation, an atlas, or a book. Both kinds of work changed how I understood the material.
 
-Repository and software licences, attribution and public access do not clear underlying television rights. The [rights assessment](docs/dialogue_decision.md) documents unresolved questions. The public bundle contains non-reconstructive analytical outputs and original editorial text. Words of Wisdom presents original scene summaries and reflections with episode and source links. Review source terms and output rights separately before release. Never serve the repository, private inputs or intermediate files.
+What matters most to me is that someone can follow their own curiosity through a world I’ve loved for years. They might come to look up one character and leave with an episode they want to revisit, a connection they hadn’t considered, or a reflection they’ll think about later. Giving people room to make those discoveries is what made building The Four Elements worth it.
