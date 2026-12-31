@@ -4,6 +4,8 @@
 
 ![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-NLP-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![React 19](https://img.shields.io/badge/React-19-087EA4?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite 8](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)
 
+[**Explore the Live Experience**](https://miladnooraei.github.io/the-four-elements/) · [![Live website](https://img.shields.io/badge/Website-Live-23775C?style=flat-square)](https://miladnooraei.github.io/the-four-elements/)
+
 [Explore the experience](#explore-the-experience) · [The project in numbers](#the-project-in-numbers) · [Behind the experience](#behind-the-experience) · [Getting started](#getting-started)
 
 I’ve always loved the Avatar universe, especially *Avatar: The Last Airbender* and *The Legend of Korra*. I’m fascinated by the ways their characters grow into and out of the roles they inherit, by how bending shapes everything from everyday life to politics, and by the questions the two series ask about power, responsibility, and forgiveness. There is a lot to return to in those stories, even when I already know how they end.
@@ -12,7 +14,7 @@ I built **The Four Elements** to bring that interest together with my background
 
 ![Choose Your Path hub showing six illustrated gateways for the world atlas, books, characters, bending, personality comparisons, and Avatar history](docs/readme/experience-hub.jpeg)
 
-*The six gateways as captured in the local preview. The project is currently available to run locally.*
+*The six gateways as captured in the local preview.*
 
 ## Explore the experience
 
@@ -91,7 +93,7 @@ The character constellation calculates a deterministic 3D layout and projects it
 | **Frontend development** | ![React](https://img.shields.io/badge/React-19-087EA4?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) React, TypeScript, and CSS for the interface and local application state. Fontsource serves Cinzel, Inter, and Cormorant Garamond from the app’s own assets. |
 | **Visualization and animation** | Canvas 2D and custom 3D projection for the relationship network. SVG, CSS transitions, and browser animation frames for atlas controls, book openings, and atmosphere. |
 | **Testing and validation** | Python’s `unittest`, Node’s `node:test`, TypeScript checks, byte-for-byte export checks, and Chrome interaction reviews. |
-| **Development and delivery** | ![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white) Git and GitHub for version control, npm with a lockfile, and Vite for local development and static builds. The site has not been deployed. |
+| **Development and delivery** | ![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white) Git and GitHub for version control, npm with a lockfile, Vite for local development and static builds, and GitHub Actions and GitHub Pages for deployment. |
 
 [Python dependency pins](requirements-phase4.txt) · [Frontend dependencies and scripts](frontend/package.json) · [Vite configuration](frontend/vite.config.ts)
 
@@ -140,6 +142,10 @@ npm --prefix frontend run build
 ```
 
 The build writes to `frontend/dist/`. Use `npm --prefix frontend run preview` to inspect the production build locally.
+
+### Deployment
+
+Pushes to `main` trigger GitHub Actions. The workflow runs both test suites, installs locked frontend dependencies with `npm ci` on Node.js 24.14.0, and builds Vite with the `/the-four-elements/` base path. After the build succeeds, GitHub Pages publishes `frontend/dist/`. [Deployment workflow](.github/workflows/deploy-pages.yml)
 
 ### Rebuild public exports
 
